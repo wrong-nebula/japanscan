@@ -1,8 +1,8 @@
 # Japan Scan — Nationwide Historical Cartography & Bare-Earth LiDAR Discovery Pipeline
 
-Private research repository containing the Japan-wide archaeological and historical-site discovery pipeline, methodology, exact-coordinate catalogs, human ground-truth labels, national coverage ledger, research synthesis dossiers, and interactive review tools.
+Research repository containing the Japan-wide archaeological and historical-site discovery pipeline, methodology, exact-coordinate catalogs, human ground-truth labels, national coverage ledger, research synthesis dossiers, and interactive review tools.
 
-> **Coordinate notice:** This private repository retains exact site coordinates for internal QA and field verification. Use `viewer/publish/round_public_coords.py` and `viewer/publish/redact_code_coords.py` before exporting any data or scripts to a public mirror.
+> **Coordinate notice:** This repository retains exact site coordinates for QA, reproducibility, and verification. Use `viewer/publish/round_public_coords.py` and `viewer/publish/redact_code_coords.py` if you want to generate a `~1 km` coarsened export.
 
 ---
 
