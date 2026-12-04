@@ -161,7 +161,7 @@ def check_dem_artifact_quality(
         reasons.append(f"dem_quality:upsampled_low_sharpness(d2_d1={d2_d1_ratio:.3f})")
     if detr_std >= 0.06 and axis_stripe_ratio > max_axis_stripe_ratio and axis_spike_ratio > max_axis_spike_ratio:
         reasons.append(f"dem_quality:scanline_striping(fft_axis={axis_stripe_ratio:.1f},spike={axis_spike_ratio:.1f})")
-    if detr_std >= 0.08 and seam_jump_m >= 0.45 and seam_q25_m >= 0.25 and seam_z > max_seam_zscore:
+    if detr_std >= 0.08 and seam_jump_m >= 0.85 and seam_q25_m >= 0.65 and seam_z > max_seam_zscore:
         reasons.append(f"dem_quality:grid_seam_discontinuity(z={seam_z:.1f},step={seam_jump_m:.2f}m)")
     if sloped_terrain and quant_01_frac > max_quant_step_frac:
         reasons.append(f"dem_quality:vertical_quantization_01m(frac={quant_01_frac:.2f})")

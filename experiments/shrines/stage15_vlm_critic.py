@@ -149,19 +149,19 @@ def _draw_reticle_and_label(im: Image.Image, label: str) -> Image.Image:
 
 
 def _lookup_kj_region_simple(kj_index: dict[str, Any], lat: float, lon: float) -> tuple[str, str]:
-    """Find best pre-war kjmapw region/epoch covering (lat, lon) without importing sweep scripts."""
-    regions = kj_index.get("regions", kj_index) if isinstance(kj_index, dict) else {}
-    if isinstance(regions, dict):
-        for rf, meta in regions.items():
-            if not isinstance(meta, dict):
+    """Find best pre-war kjmapw region/epoch covering (lat, lon) using kjmap_index.json sheet bounds."""
+    if not isinstance(kj_index, dict):
+        return "gsi_std", "std"
+    for preferred in (("2man", "00"), ("01", "02")):
+        for rf, eps in kj_index.items():
+            if not isinstance(eps, list):
                 continue
-            bb = meta.get("bbox") or meta.get("bounds")
-            if bb and len(bb) == 4:
-                min_lo, min_la, max_lo, max_la = bb
-                if min_la <= lat <= max_la and min_lo <= lon <= max_lo:
-                    eps = meta.get("epochs") or ["00"]
-                    ep = eps[0] if isinstance(eps, list) and eps else "00"
-                    return str(rf), str(ep)
+            for e in eps:
+                if e.get("ep") in preferred:
+                    for sh in e.get("sheets", []):
+                        _, la0, la1, lo0, lo1 = sh[:5]
+                        if la0 <= lat <= la1 and lo0 <= lon <= lo1:
+                            return str(rf), str(e["ep"])
     return "gsi_std", "std"
 
 
@@ -247,6 +247,19 @@ def _image_to_b64_jpeg(im: Image.Image) -> str:
     return base64.b64encode(buf.getvalue()).decode("ascii")
 
 
+def _parse_json_lenient(txt: str) -> dict[str, Any]:
+    s = txt.strip()
+    if s.startswith("```"):
+        s = s.split("\n", 1)[1] if "\n" in s else s[3:]
+        if s.endswith("```"):
+            s = s[:-3]
+        s = s.strip()
+    i, j = s.find("{"), s.rfind("}")
+    if i >= 0 and j > i:
+        s = s[i : j + 1]
+    return json.loads(s)
+
+
 def call_vlm_gemini(im: Image.Image, prompt: str, model: str, api_key: str) -> dict[str, Any]:
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
     payload = {
@@ -271,7 +284,7 @@ def call_vlm_gemini(im: Image.Image, prompt: str, model: str, api_key: str) -> d
     with urllib.request.urlopen(req, timeout=60) as resp:
         body = json.loads(resp.read().decode("utf-8"))
     txt = body["candidates"][0]["content"]["parts"][0]["text"]
-    return json.loads(txt)
+    return _parse_json_lenient(txt)
 
 
 def call_vlm_openai(im: Image.Image, prompt: str, model: str, api_key: str, base_url: str) -> dict[str, Any]:
@@ -295,13 +308,17 @@ def call_vlm_openai(im: Image.Image, prompt: str, model: str, api_key: str, base
     req = urllib.request.Request(
         url,
         data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"},
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {api_key}",
+            "User-Agent": "JapanScanResearch/1.0",
+        },
         method="POST",
     )
     with urllib.request.urlopen(req, timeout=60) as resp:
         body = json.loads(resp.read().decode("utf-8"))
     txt = body["choices"][0]["message"]["content"]
-    return json.loads(txt)
+    return _parse_json_lenient(txt)
 
 
 def load_candidates(path: Path) -> list[dict[str, Any]]:
