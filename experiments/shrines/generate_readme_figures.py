@@ -472,35 +472,29 @@ def make_coverage_and_findings_breakdown():
 
 
 def make_discovery_showcase():
-    # Source cards from main workspace if available
+    # Export crisp web-optimized individual discovery cards for the README gallery
     src_cards = Path(os.environ.get("PALIMPSEST_CARDS_DIR", str(REPO_ROOT / "viewer/public/cards")))
     chosen = [
-        "01_MM6-040.png",  # Fukuoka pre-war coal mine portal (1m LiDAR + pre-war map)
-        "05_W3-003.png",   # Yamagata unmapped sub-canopy mountain castle
-        "30_W8-001.png",   # Niigata vanished ridge-spur shrine
-        "33_W8-019.png",   # Kagawa unmapped sub-canopy circular kofun mound
+        ("08_W4-041.png", "w4_041_chiba_moated_kofun.jpg"),
+        ("02_W2-029.png", "w2_029_fukuoka_yamajiro_castle.jpg"),
+        ("29_W7-002.png", "w7_002_tokyo_vanished_temple.jpg"),
+        ("27_W6-003.png", "w6_003_hyogo_shoboji_temple.jpg"),
+        ("31_W8-017.png", "w8_017_yamaguchi_sunken_mine_pits.jpg"),
+        ("12_W3-030.png", "w3_030_nagasaki_coal_adit.jpg"),
+        ("23_W5-004.png", "w5_004_miyagi_tiered_summit_shrine.jpg"),
+        ("33_W8-019.png", "w8_019_kagawa_circular_kofun.jpg"),
     ]
-    paths = [src_cards / name for name in chosen]
-    if not all(p.exists() for p in paths):
-        print("Skipping showcase: cards not found in", src_cards)
-        return
-
-    tile_w, tile_h = 1120, 630
-    gap = 24
-    canvas = Image.new("RGB", (tile_w * 2 + gap * 3, tile_h * 2 + gap * 3), (15, 23, 42))
-    positions = [
-        (gap, gap),
-        (tile_w + gap * 2, gap),
-        (gap, tile_h + gap * 2),
-        (tile_w + gap * 2, tile_h + gap * 2),
-    ]
-    for p, (px, py) in zip(paths, positions):
-        im = Image.open(p).convert("RGB").resize((tile_w, tile_h), Image.Resampling.LANCZOS)
-        canvas.paste(im, (px, py))
-
-    out = FIG_DIR / "discoveries_showcase.jpg"
-    canvas.save(out, format="JPEG", quality=88, optimize=True, progressive=True)
-    print("Wrote", out, f"({out.stat().st_size / 1e3:.0f} KB)")
+    out_dir = FIG_DIR / "findings"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for src_name, dst_name in chosen:
+        p = src_cards / src_name
+        if not p.exists():
+            print("Missing card:", p)
+            continue
+        im = Image.open(p).convert("RGB").resize((1440, 810), Image.Resampling.LANCZOS)
+        out = out_dir / dst_name
+        im.save(out, format="JPEG", quality=88, optimize=True, progressive=True)
+        print("Wrote", out, f"({out.stat().st_size / 1e3:.0f} KB)")
 
 
 if __name__ == "__main__":

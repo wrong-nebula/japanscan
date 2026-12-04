@@ -10,22 +10,33 @@ Research repository containing the Japan-wide archaeological and historical-site
 
 ![Geographic Map of 161 Verified Archaeological & Historical Discoveries Across Japan](docs/figures/japan_findings_map.png)
 
-*`161` double-QA-verified vanished and sub-canopy sites across `24` prefectures and `9` classes overlaid on the `399,422`-cell national coverage ledger (`55,418 km²` scanned at `1 m` bare-earth LiDAR so far, with zoomed insets for Shizuoka/Enshū, Northern Kyūshū/Chikuhō, and Okinawa).*
+*`161` double-QA-verified vanished and sub-canopy sites across `24` prefectures and `9` classes overlaid on the `399,422`-cell national coverage ledger (`55,418 km²` scanned at `1 m` bare-earth LiDAR so far, with zoomed insets for Shizuoka/Enshū, Northern Kyūshū/Chikuhō, and Okinawa). Note: the high count in Shizuoka (`82`) and Fukuoka (`29`) reflects early exhaustive symbol-labeling rounds (R1–R6) focused in those two training regions rather than higher true site density; see `docs/japan_full_coverage_plan.md` for nationwide scaling.*
 
 ---
 
-## Selected Multimodal Discoveries
+## Highlighted Sub-Canopy & Vanished Discoveries
 
-Each verified candidate fuses `1 m` bare-earth airborne LiDAR shaded relief / Red Relief (`dem1a_png@z17`), modern canopy orthophotos (`seamlessphoto`), and pre-war Imperial Land Survey maps (`ktgis.net/kjmapw`) or modern GSI topos:
+Each card pairs **`1 m` bare-earth airborne LiDAR shaded relief** (`dem1a_png@z17`, left) with the **modern forest canopy orthophoto** (top right) and the **pre-war Imperial / Meiji map or modern GSI topo** (bottom right). Click any image to inspect at full resolution.
 
-![Selected Multimodal Discoveries Showcase](docs/figures/discoveries_showcase.jpg)
+| Moated Circular Kofun — Ichihara, Chiba (`W4-041`) | Unmapped Mountain Castle (*Yamajiro*) — Sasaguri, Fukuoka (`W2-029`) |
+|---|---|
+| ![W4-041 Chiba Moated Circular Kofun](docs/figures/findings/w4_041_chiba_moated_kofun.jpg) | ![W2-029 Fukuoka Sub-Canopy Yamajiro](docs/figures/findings/w2_029_fukuoka_yamajiro_castle.jpg) |
+| `+5.3 m` circular burial mound with a visible encircling moat ring under dense forest canopy, paired with the full-color 1880s *Kanto Rapid* French-style survey map. | `+8.1 m` fortified summit *kuruwa* bailey with steep `35.4°` *kirigishi* defensive scarps hidden beneath continuous woods and unprinted on pre-war maps. |
 
-| Card | Region | Class | Visual Evidence |
-|---|---|---|---|
-| **Top-Left (`MM6-040`)** | Miyawaka, Fukuoka | Pre-war Coal Mine (`⚒`) | Twin V-notched inclined adit portals preserved under a narrow forest buffer next to golf fairways, matching pre-war `⚒` map glyphs. |
-| **Top-Right (`W3-003`)** | Yamagata, Yamagata | Mountain Castle (`⛫`) | Flat-topped Sengoku *kuruwa* bailey and scarp completely unprinted on Meiji maps, crisp beneath dense canopy in `1 m` bare-earth LiDAR. |
-| **Bottom-Left (`W8-001`)** | Gosen, Niigata | Vanished Shrine (`⛩`) | Ridge-spur earthen platform beneath mature conifer canopy matching a Meiji/Taishō `⛩` torii symbol absent from modern maps. |
-| **Bottom-Right (`W8-019`)** | Takamatsu, Kagawa | Burial Mound (`∴`) | Unmapped `+6.8 m` concentric circular *kofun* dome hidden under forest canopy, absent from modern GSI topographic sheets. |
+| Vanished Mountain Temple Terrace — Hachiōji, Tokyo (`W7-002`) | Shōbōji Vanished Mountain Temple — Miki, Hyōgo (`W6-003`) |
+|---|---|
+| ![W7-002 Tokyo Vanished Temple Terrace](docs/figures/findings/w7_002_tokyo_vanished_temple.jpg) | ![W6-003 Hyogo Vanished Mountain Temple](docs/figures/findings/w6_003_hyogo_shoboji_temple.jpg) |
+| Razor-sharp flat rectangular terrace carved cleanly into a forested hillside in western Tokyo, invisible in modern ortho, matching a Meiji/Taishō `卍` symbol. | Multi-stepped rectangular mountain temple platform (`+1.8 m`) cut into a dense ridge slope, matching the vanished Meiji `卍` temple site. |
+
+| Collapsed Coal-Mine Shaft Craters — San'yō-Onoda, Yamaguchi (`W8-017`) | Hokusatsu Coalfield Adit Cut — Sasebo, Nagasaki (`W3-030`) |
+|---|---|
+| ![W8-017 Yamaguchi Sunken Mine Pits](docs/figures/findings/w8_017_yamaguchi_sunken_mine_pits.jpg) | ![W3-030 Nagasaki Pre-War Coal Adit](docs/figures/findings/w3_030_nagasaki_coal_adit.jpg) |
+| Paired and clustered sunken portal collapse pits (`7.9 m` cut) punched into the forested slope directly at a Meiji `⚒` mine-symbol cluster. | Dramatic `14.5 m` portal bench cut beneath forest canopy, directly corroborated by the Taishō/pre-war map labeled `せきたん ⚒` ("coal mine"). |
+
+| Multi-Tiered Concentric Summit Shrine — Taiwa, Miyagi (`W5-004`) | Unmapped Circular Kofun Mound — Takamatsu, Kagawa (`W8-019`) |
+|---|---|
+| ![W5-004 Miyagi Tiered Summit Shrine](docs/figures/findings/w5_004_miyagi_tiered_summit_shrine.jpg) | ![W8-019 Kagawa Sub-Canopy Kofun](docs/figures/findings/w8_019_kagawa_circular_kofun.jpg) |
+| Concentric stepped hilltop earthworks (`+3.4 m`, `88.6 m` peak) completely veiled by mature forest, matching a vanished Meiji/Taishō `⛩` shrine. | Unrecorded `+6.8 m` concentric circular *kofun* dome hidden under thick woods and absent from modern GSI topographic maps. |
 
 ---
 
