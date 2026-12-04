@@ -1,0 +1,1885 @@
+{
+  "votes_by_code": {
+    "V301": {
+      "vote": "T",
+      "lat": 34.794546,
+      "lon": 137.985921,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:44:22Z"
+    },
+    "V302": {
+      "vote": "T",
+      "lat": 35.87775,
+      "lon": 139.302263,
+      "target_kind": "torii",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:44:32Z"
+    },
+    "V303": {
+      "vote": "U",
+      "lat": 34.852728,
+      "lon": 137.926526,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:44:41Z"
+    },
+    "V304": {
+      "vote": "N",
+      "lat": 35.251402,
+      "lon": 136.274242,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:44:51Z"
+    },
+    "V305": {
+      "vote": "N",
+      "lat": 34.688504,
+      "lon": 135.763679,
+      "target_kind": "torii",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:44:59Z"
+    },
+    "V306": {
+      "vote": "N",
+      "lat": 35.869386,
+      "lon": 139.304259,
+      "target_kind": "torii",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:45:04Z"
+    },
+    "V307": {
+      "vote": "N",
+      "lat": 34.849822,
+      "lon": 137.946739,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:45:06Z"
+    },
+    "V308": {
+      "vote": "N",
+      "lat": 35.252103,
+      "lon": 136.273942,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:45:13Z"
+    },
+    "V309": {
+      "vote": "N",
+      "lat": 34.694785,
+      "lon": 135.764129,
+      "target_kind": "torii",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:45:28Z"
+    },
+    "V310": {
+      "vote": "N",
+      "lat": 35.873142,
+      "lon": 139.299603,
+      "target_kind": "torii",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:45:29Z"
+    },
+    "V311": {
+      "vote": "N",
+      "lat": 34.849135,
+      "lon": 137.937598,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:45:31Z"
+    },
+    "V312": {
+      "vote": "N",
+      "lat": 35.250789,
+      "lon": 136.285636,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:45:32Z"
+    },
+    "V313": {
+      "vote": "N",
+      "lat": 34.678747,
+      "lon": 135.767026,
+      "target_kind": "torii",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:45:33Z"
+    },
+    "V314": {
+      "vote": "N",
+      "lat": 35.880792,
+      "lon": 139.301319,
+      "target_kind": "torii",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:45:35Z"
+    },
+    "V315": {
+      "vote": "N",
+      "lat": 34.835786,
+      "lon": 137.923908,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:45:36Z"
+    },
+    "V316": {
+      "vote": "N",
+      "lat": 35.244042,
+      "lon": 136.286902,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:45:38Z"
+    },
+    "V317": {
+      "vote": "N",
+      "lat": 34.681217,
+      "lon": 135.757735,
+      "target_kind": "torii",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:45:38Z"
+    },
+    "V318": {
+      "vote": "N",
+      "lat": 35.873299,
+      "lon": 139.304881,
+      "target_kind": "torii",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:45:38Z"
+    },
+    "V319": {
+      "vote": "T",
+      "lat": 34.837125,
+      "lon": 137.931826,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:45:49Z"
+    },
+    "V320": {
+      "vote": "N",
+      "lat": 35.252699,
+      "lon": 136.274564,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:45:50Z"
+    },
+    "V321": {
+      "vote": "N",
+      "lat": 34.678217,
+      "lon": 135.765073,
+      "target_kind": "torii",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:45:51Z"
+    },
+    "V322": {
+      "vote": "N",
+      "lat": 35.873299,
+      "lon": 139.301984,
+      "target_kind": "torii",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:45:52Z"
+    },
+    "V323": {
+      "vote": "N",
+      "lat": 34.839573,
+      "lon": 137.939379,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:45:53Z"
+    },
+    "V324": {
+      "vote": "N",
+      "lat": 35.242798,
+      "lon": 136.283383,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:45:54Z"
+    },
+    "V325": {
+      "vote": "N",
+      "lat": 34.680846,
+      "lon": 135.752671,
+      "target_kind": "torii",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:45:54Z"
+    },
+    "V326": {
+      "vote": "N",
+      "lat": 35.88081,
+      "lon": 139.30501,
+      "target_kind": "torii",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:45:55Z"
+    },
+    "V327": {
+      "vote": "N",
+      "lat": 34.847744,
+      "lon": 137.931118,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:45:56Z"
+    },
+    "V328": {
+      "vote": "N",
+      "lat": 35.24285,
+      "lon": 136.292739,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:00Z"
+    },
+    "V329": {
+      "vote": "N",
+      "lat": 34.688592,
+      "lon": 135.757499,
+      "target_kind": "torii",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:46:00Z"
+    },
+    "V330": {
+      "vote": "N",
+      "lat": 35.876341,
+      "lon": 139.298916,
+      "target_kind": "torii",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:01Z"
+    },
+    "V331": {
+      "vote": "N",
+      "lat": 34.845437,
+      "lon": 137.927792,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:02Z"
+    },
+    "V332": {
+      "vote": "N",
+      "lat": 35.239503,
+      "lon": 136.272376,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:03Z"
+    },
+    "V333": {
+      "vote": "N",
+      "lat": 34.682152,
+      "lon": 135.764709,
+      "target_kind": "torii",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:46:04Z"
+    },
+    "V334": {
+      "vote": "N",
+      "lat": 35.866309,
+      "lon": 139.295161,
+      "target_kind": "torii",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:05Z"
+    },
+    "V335": {
+      "vote": "N",
+      "lat": 34.852111,
+      "lon": 137.930603,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:05Z"
+    },
+    "V336": {
+      "vote": "N",
+      "lat": 35.246232,
+      "lon": 136.272097,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:06Z"
+    },
+    "V337": {
+      "vote": "N",
+      "lat": 34.838234,
+      "lon": 137.927084,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:07Z"
+    },
+    "V338": {
+      "vote": "N",
+      "lat": 35.250403,
+      "lon": 136.27538,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:08Z"
+    },
+    "V339": {
+      "vote": "N",
+      "lat": 34.84468,
+      "lon": 137.929401,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:08Z"
+    },
+    "V340": {
+      "vote": "N",
+      "lat": 35.239678,
+      "lon": 136.290464,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:46:09Z"
+    },
+    "V341": {
+      "vote": "N",
+      "lat": 34.852939,
+      "lon": 137.944701,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:10Z"
+    },
+    "V342": {
+      "vote": "N",
+      "lat": 35.243797,
+      "lon": 136.271431,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:11Z"
+    },
+    "V343": {
+      "vote": "N",
+      "lat": 34.845525,
+      "lon": 137.929144,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:11Z"
+    },
+    "V344": {
+      "vote": "N",
+      "lat": 35.243236,
+      "lon": 136.281259,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:46:12Z"
+    },
+    "V345": {
+      "vote": "N",
+      "lat": 34.837565,
+      "lon": 137.937877,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:13Z"
+    },
+    "V346": {
+      "vote": "N",
+      "lat": 35.248791,
+      "lon": 136.290078,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:46:13Z"
+    },
+    "V347": {
+      "vote": "N",
+      "lat": 34.841316,
+      "lon": 137.939615,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:14Z"
+    },
+    "V348": {
+      "vote": "N",
+      "lat": 35.239433,
+      "lon": 136.29364,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:46:14Z"
+    },
+    "V349": {
+      "vote": "N",
+      "lat": 34.852059,
+      "lon": 137.923908,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:15Z"
+    },
+    "V350": {
+      "vote": "N",
+      "lat": 35.246863,
+      "lon": 136.294584,
+      "target_kind": "torii",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:16Z"
+    },
+    "V351": {
+      "vote": "N",
+      "lat": 34.853009,
+      "lon": 137.933264,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:16Z"
+    },
+    "V352": {
+      "vote": "N",
+      "lat": 34.850984,
+      "lon": 137.937062,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:17Z"
+    },
+    "V353": {
+      "vote": "N",
+      "lat": 34.843606,
+      "lon": 137.92556,
+      "target_kind": "torii",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:17Z"
+    },
+    "V354": {
+      "vote": "U",
+      "lat": 34.763879,
+      "lon": 137.983217,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:28Z"
+    },
+    "V355": {
+      "vote": "M",
+      "lat": 35.248581,
+      "lon": 136.280186,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:31Z"
+    },
+    "V356": {
+      "vote": "M",
+      "lat": 34.678288,
+      "lon": 135.747499,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:46:32Z"
+    },
+    "V357": {
+      "vote": "N",
+      "lat": 34.835047,
+      "lon": 137.926784,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:34Z"
+    },
+    "V358": {
+      "vote": "N",
+      "lat": 35.863596,
+      "lon": 139.302499,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:35Z"
+    },
+    "V359": {
+      "vote": "M",
+      "lat": 34.755083,
+      "lon": 137.916076,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:37Z"
+    },
+    "V360": {
+      "vote": "N",
+      "lat": 35.237312,
+      "lon": 136.281152,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:38Z"
+    },
+    "V361": {
+      "vote": "N",
+      "lat": 34.675535,
+      "lon": 135.76503,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:46:39Z"
+    },
+    "V362": {
+      "vote": "N",
+      "lat": 34.842391,
+      "lon": 137.937706,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:40Z"
+    },
+    "V363": {
+      "vote": "N",
+      "lat": 35.877141,
+      "lon": 139.301705,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:41Z"
+    },
+    "V364": {
+      "vote": "M",
+      "lat": 34.791585,
+      "lon": 137.964549,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:43Z"
+    },
+    "V365": {
+      "vote": "N",
+      "lat": 35.246373,
+      "lon": 136.277075,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:44Z"
+    },
+    "V366": {
+      "vote": "N",
+      "lat": 34.683176,
+      "lon": 135.744538,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:45Z"
+    },
+    "V367": {
+      "vote": "N",
+      "lat": 34.847286,
+      "lon": 137.927599,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:45Z"
+    },
+    "V368": {
+      "vote": "N",
+      "lat": 35.872951,
+      "lon": 139.302778,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:46Z"
+    },
+    "V369": {
+      "vote": "N",
+      "lat": 34.793118,
+      "lon": 137.997615,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:48Z"
+    },
+    "V370": {
+      "vote": "N",
+      "lat": 35.245812,
+      "lon": 136.277697,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:49Z"
+    },
+    "V371": {
+      "vote": "N",
+      "lat": 34.693903,
+      "lon": 135.763893,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:46:49Z"
+    },
+    "V372": {
+      "vote": "N",
+      "lat": 34.850333,
+      "lon": 137.93777,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:50Z"
+    },
+    "V373": {
+      "vote": "N",
+      "lat": 35.8685,
+      "lon": 139.294431,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:51Z"
+    },
+    "V374": {
+      "vote": "M",
+      "lat": 34.817591,
+      "lon": 137.99371,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:52Z"
+    },
+    "V375": {
+      "vote": "N",
+      "lat": 35.241886,
+      "lon": 136.281302,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:53Z"
+    },
+    "V376": {
+      "vote": "N",
+      "lat": 34.692509,
+      "lon": 135.762413,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:46:54Z"
+    },
+    "V377": {
+      "vote": "N",
+      "lat": 34.841017,
+      "lon": 137.935131,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:54Z"
+    },
+    "V378": {
+      "vote": "N",
+      "lat": 35.873925,
+      "lon": 139.301856,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:55Z"
+    },
+    "V379": {
+      "vote": "M",
+      "lat": 34.799691,
+      "lon": 137.980278,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:46:56Z"
+    },
+    "V380": {
+      "vote": "N",
+      "lat": 35.241273,
+      "lon": 136.27156,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:46:57Z"
+    },
+    "V381": {
+      "vote": "U",
+      "lat": 34.694485,
+      "lon": 135.750632,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:47:02Z"
+    },
+    "V382": {
+      "vote": "N",
+      "lat": 34.834078,
+      "lon": 137.926848,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:04Z"
+    },
+    "V383": {
+      "vote": "U",
+      "lat": 35.874829,
+      "lon": 139.30413,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:07Z"
+    },
+    "V384": {
+      "vote": "M",
+      "lat": 34.808254,
+      "lon": 137.946482,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:14Z"
+    },
+    "V385": {
+      "vote": "N",
+      "lat": 35.248563,
+      "lon": 136.275637,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:15Z"
+    },
+    "V386": {
+      "vote": "N",
+      "lat": 34.679435,
+      "lon": 135.74765,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:15Z"
+    },
+    "V387": {
+      "vote": "N",
+      "lat": 34.83945,
+      "lon": 137.935624,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:16Z"
+    },
+    "V388": {
+      "vote": "N",
+      "lat": 35.864257,
+      "lon": 139.300847,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:16Z"
+    },
+    "V389": {
+      "vote": "M",
+      "lat": 34.797982,
+      "lon": 137.993903,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:17Z"
+    },
+    "V390": {
+      "vote": "N",
+      "lat": 35.238557,
+      "lon": 136.270831,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:47:18Z"
+    },
+    "V391": {
+      "vote": "N",
+      "lat": 34.678994,
+      "lon": 135.748723,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:47:19Z"
+    },
+    "V392": {
+      "vote": "N",
+      "lat": 34.838428,
+      "lon": 137.937169,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:19Z"
+    },
+    "V393": {
+      "vote": "N",
+      "lat": 35.879314,
+      "lon": 139.301877,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:20Z"
+    },
+    "V394": {
+      "vote": "M",
+      "lat": 34.771512,
+      "lon": 137.92732,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:22Z"
+    },
+    "V395": {
+      "vote": "N",
+      "lat": 35.246776,
+      "lon": 136.279907,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:23Z"
+    },
+    "V396": {
+      "vote": "N",
+      "lat": 34.694979,
+      "lon": 135.744109,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:23Z"
+    },
+    "V397": {
+      "vote": "N",
+      "lat": 34.842884,
+      "lon": 137.939787,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:24Z"
+    },
+    "V398": {
+      "vote": "N",
+      "lat": 35.880271,
+      "lon": 139.303079,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:24Z"
+    },
+    "V399": {
+      "vote": "M",
+      "lat": 34.761358,
+      "lon": 137.92335,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:26Z"
+    },
+    "V400": {
+      "vote": "N",
+      "lat": 35.247669,
+      "lon": 136.274049,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:26Z"
+    },
+    "V401": {
+      "vote": "N",
+      "lat": 34.675641,
+      "lon": 135.757821,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:47:27Z"
+    },
+    "V402": {
+      "vote": "N",
+      "lat": 34.833303,
+      "lon": 137.924595,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:27Z"
+    },
+    "V403": {
+      "vote": "N",
+      "lat": 35.868273,
+      "lon": 139.299088,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:29Z"
+    },
+    "V404": {
+      "vote": "M",
+      "lat": 34.799726,
+      "lon": 137.965043,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:30Z"
+    },
+    "V405": {
+      "vote": "N",
+      "lat": 35.249159,
+      "lon": 136.278362,
+      "target_kind": "manji",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:31Z"
+    },
+    "V406": {
+      "vote": "N",
+      "lat": 34.677459,
+      "lon": 135.749538,
+      "target_kind": "manji",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:31Z"
+    },
+    "V407": {
+      "vote": "N",
+      "lat": 34.837847,
+      "lon": 137.935109,
+      "target_kind": "manji",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:32Z"
+    },
+    "V408": {
+      "vote": "N",
+      "lat": 35.873785,
+      "lon": 139.30413,
+      "target_kind": "manji",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:33Z"
+    },
+    "V409": {
+      "vote": "B",
+      "lat": 34.753831,
+      "lon": 137.960987,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:39Z"
+    },
+    "V410": {
+      "vote": "B",
+      "lat": 34.838375,
+      "lon": 137.926269,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:41Z"
+    },
+    "V411": {
+      "vote": "N",
+      "lat": 35.241956,
+      "lon": 136.27332,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:47Z"
+    },
+    "V412": {
+      "vote": "N",
+      "lat": 34.677688,
+      "lon": 135.75134,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:47:48Z"
+    },
+    "V413": {
+      "vote": "N",
+      "lat": 35.870569,
+      "lon": 139.302971,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:50Z"
+    },
+    "V414": {
+      "vote": "B",
+      "lat": 34.733642,
+      "lon": 137.898202,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:53Z"
+    },
+    "V415": {
+      "vote": "N",
+      "lat": 34.83399,
+      "lon": 137.945173,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:54Z"
+    },
+    "V416": {
+      "vote": "N",
+      "lat": 35.243726,
+      "lon": 136.273856,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:55Z"
+    },
+    "V417": {
+      "vote": "N",
+      "lat": 34.681693,
+      "lon": 135.748658,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:47:56Z"
+    },
+    "V418": {
+      "vote": "N",
+      "lat": 35.881644,
+      "lon": 139.301963,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:58Z"
+    },
+    "V419": {
+      "vote": "N",
+      "lat": 34.788678,
+      "lon": 137.985792,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:47:59Z"
+    },
+    "V420": {
+      "vote": "N",
+      "lat": 34.839837,
+      "lon": 137.936954,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:00Z"
+    },
+    "V421": {
+      "vote": "N",
+      "lat": 35.23782,
+      "lon": 136.275101,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:01Z"
+    },
+    "V422": {
+      "vote": "N",
+      "lat": 34.68397,
+      "lon": 135.749152,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:48:01Z"
+    },
+    "V423": {
+      "vote": "N",
+      "lat": 35.86876,
+      "lon": 139.2975,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:02Z"
+    },
+    "V424": {
+      "vote": "B",
+      "lat": 34.811813,
+      "lon": 137.901249,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:03Z"
+    },
+    "V425": {
+      "vote": "N",
+      "lat": 34.845208,
+      "lon": 137.944272,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:05Z"
+    },
+    "V426": {
+      "vote": "N",
+      "lat": 35.247459,
+      "lon": 136.271152,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:05Z"
+    },
+    "V427": {
+      "vote": "N",
+      "lat": 34.693797,
+      "lon": 135.744517,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:06Z"
+    },
+    "V428": {
+      "vote": "N",
+      "lat": 35.866865,
+      "lon": 139.297929,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:07Z"
+    },
+    "V429": {
+      "vote": "N",
+      "lat": 34.768586,
+      "lon": 137.996306,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:08Z"
+    },
+    "V430": {
+      "vote": "U",
+      "lat": 34.847533,
+      "lon": 137.926505,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:12Z"
+    },
+    "V431": {
+      "vote": "N",
+      "lat": 35.237242,
+      "lon": 136.277075,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:12Z"
+    },
+    "V432": {
+      "vote": "N",
+      "lat": 34.683758,
+      "lon": 135.756726,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:48:13Z"
+    },
+    "V433": {
+      "vote": "N",
+      "lat": 35.878063,
+      "lon": 139.29868,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:14Z"
+    },
+    "V434": {
+      "vote": "N",
+      "lat": 34.799356,
+      "lon": 137.96236,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:15Z"
+    },
+    "V435": {
+      "vote": "N",
+      "lat": 34.844416,
+      "lon": 137.925475,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:16Z"
+    },
+    "V436": {
+      "vote": "N",
+      "lat": 35.246635,
+      "lon": 136.270916,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:17Z"
+    },
+    "V437": {
+      "vote": "N",
+      "lat": 34.683758,
+      "lon": 135.76546,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:48:17Z"
+    },
+    "V438": {
+      "vote": "N",
+      "lat": 35.873038,
+      "lon": 139.298766,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:18Z"
+    },
+    "V439": {
+      "vote": "B",
+      "lat": 34.794898,
+      "lon": 137.977145,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:48:20Z"
+    },
+    "V440": {
+      "vote": "N",
+      "lat": 34.842831,
+      "lon": 137.933071,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:21Z"
+    },
+    "V441": {
+      "vote": "N",
+      "lat": 35.239643,
+      "lon": 136.274993,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:21Z"
+    },
+    "V442": {
+      "vote": "N",
+      "lat": 34.67857,
+      "lon": 135.746062,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:22Z"
+    },
+    "V443": {
+      "vote": "N",
+      "lat": 35.869421,
+      "lon": 139.299924,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:23Z"
+    },
+    "V444": {
+      "vote": "B",
+      "lat": 34.748524,
+      "lon": 137.96648,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:24Z"
+    },
+    "V445": {
+      "vote": "N",
+      "lat": 34.84667,
+      "lon": 137.925775,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:24Z"
+    },
+    "V446": {
+      "vote": "N",
+      "lat": 35.242622,
+      "lon": 136.274929,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:48:25Z"
+    },
+    "V447": {
+      "vote": "N",
+      "lat": 34.69482,
+      "lon": 135.745482,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:26Z"
+    },
+    "V448": {
+      "vote": "N",
+      "lat": 35.882131,
+      "lon": 139.299989,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:26Z"
+    },
+    "V449": {
+      "vote": "N",
+      "lat": 34.754395,
+      "lon": 137.982616,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:27Z"
+    },
+    "V450": {
+      "vote": "N",
+      "lat": 34.843659,
+      "lon": 137.940023,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:28Z"
+    },
+    "V451": {
+      "vote": "N",
+      "lat": 35.245111,
+      "lon": 136.282675,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:28Z"
+    },
+    "V452": {
+      "vote": "N",
+      "lat": 34.685999,
+      "lon": 135.743208,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:29Z"
+    },
+    "V453": {
+      "vote": "N",
+      "lat": 35.881522,
+      "lon": 139.303186,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:29Z"
+    },
+    "V454": {
+      "vote": "N",
+      "lat": 34.734295,
+      "lon": 137.962489,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:30Z"
+    },
+    "V455": {
+      "vote": "N",
+      "lat": 34.839696,
+      "lon": 137.928436,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:30Z"
+    },
+    "V456": {
+      "vote": "N",
+      "lat": 35.233737,
+      "lon": 136.279564,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:48:31Z"
+    },
+    "V457": {
+      "vote": "N",
+      "lat": 34.688451,
+      "lon": 135.755525,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:48:32Z"
+    },
+    "V458": {
+      "vote": "N",
+      "lat": 35.87928,
+      "lon": 139.298744,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:32Z"
+    },
+    "V459": {
+      "vote": "N",
+      "lat": 34.728264,
+      "lon": 137.970986,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-100km2",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:48:33Z"
+    },
+    "V460": {
+      "vote": "N",
+      "lat": 34.840137,
+      "lon": 137.941761,
+      "target_kind": "bun",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:33Z"
+    },
+    "V461": {
+      "vote": "N",
+      "lat": 35.239853,
+      "lon": 136.27362,
+      "target_kind": "bun",
+      "region_folder": "omi",
+      "region_short": "Shiga-Omi",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:34Z"
+    },
+    "V462": {
+      "vote": "N",
+      "lat": 34.68127,
+      "lon": 135.745697,
+      "target_kind": "bun",
+      "region_folder": "keihansin",
+      "region_short": "Nara-Ikoma",
+      "epoch": "2man",
+      "updated_utc": "2026-11-25T17:48:35Z"
+    },
+    "V463": {
+      "vote": "N",
+      "lat": 35.881036,
+      "lon": 139.299045,
+      "target_kind": "bun",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:35Z"
+    },
+    "V464": {
+      "vote": "N",
+      "lat": 34.850755,
+      "lon": 137.924316,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:36Z"
+    },
+    "V465": {
+      "vote": "N",
+      "lat": 35.879975,
+      "lon": 139.29971,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:36Z"
+    },
+    "V466": {
+      "vote": "N",
+      "lat": 34.850738,
+      "lon": 137.943177,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:37Z"
+    },
+    "V467": {
+      "vote": "N",
+      "lat": 35.866848,
+      "lon": 139.302757,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:37Z"
+    },
+    "V468": {
+      "vote": "N",
+      "lat": 34.844997,
+      "lon": 137.938521,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:38Z"
+    },
+    "V469": {
+      "vote": "N",
+      "lat": 35.869751,
+      "lon": 139.301383,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:38Z"
+    },
+    "V470": {
+      "vote": "N",
+      "lat": 34.839661,
+      "lon": 137.946117,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:39Z"
+    },
+    "V471": {
+      "vote": "N",
+      "lat": 35.87815,
+      "lon": 139.300547,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:39Z"
+    },
+    "V472": {
+      "vote": "N",
+      "lat": 34.833708,
+      "lon": 137.935023,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:40Z"
+    },
+    "V473": {
+      "vote": "N",
+      "lat": 35.870186,
+      "lon": 139.297671,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:40Z"
+    },
+    "V474": {
+      "vote": "N",
+      "lat": 34.834201,
+      "lon": 137.946782,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:41Z"
+    },
+    "V475": {
+      "vote": "N",
+      "lat": 35.883383,
+      "lon": 139.305096,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:42Z"
+    },
+    "V476": {
+      "vote": "N",
+      "lat": 34.834184,
+      "lon": 137.942212,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:42Z"
+    },
+    "V477": {
+      "vote": "N",
+      "lat": 35.871682,
+      "lon": 139.302263,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:43Z"
+    },
+    "V478": {
+      "vote": "N",
+      "lat": 34.848678,
+      "lon": 137.926269,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:43Z"
+    },
+    "V479": {
+      "vote": "N",
+      "lat": 35.866465,
+      "lon": 139.294174,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:44Z"
+    },
+    "V480": {
+      "vote": "N",
+      "lat": 34.848149,
+      "lon": 137.942061,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:44Z"
+    },
+    "V481": {
+      "vote": "N",
+      "lat": 35.882566,
+      "lon": 139.299088,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:45Z"
+    },
+    "V482": {
+      "vote": "N",
+      "lat": 34.851231,
+      "lon": 137.930045,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:45Z"
+    },
+    "V483": {
+      "vote": "N",
+      "lat": 35.870082,
+      "lon": 139.304581,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:46Z"
+    },
+    "V484": {
+      "vote": "N",
+      "lat": 34.851477,
+      "lon": 137.924852,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:47Z"
+    },
+    "V485": {
+      "vote": "N",
+      "lat": 35.872412,
+      "lon": 139.30207,
+      "target_kind": "mine",
+      "region_folder": "tokyo50",
+      "region_short": "Hanno-Chichibu",
+      "epoch": "01",
+      "updated_utc": "2026-11-25T17:48:48Z"
+    },
+    "V486": {
+      "vote": "N",
+      "lat": 34.834131,
+      "lon": 137.932727,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:49Z"
+    },
+    "V487": {
+      "vote": "N",
+      "lat": 34.838234,
+      "lon": 137.948048,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:49Z"
+    },
+    "V488": {
+      "vote": "N",
+      "lat": 34.837953,
+      "lon": 137.939014,
+      "target_kind": "mine",
+      "region_folder": "hamamatsu",
+      "region_short": "Shizuoka-Haruno",
+      "epoch": "00",
+      "updated_utc": "2026-11-25T17:48:51Z"
+    }
+  },
+  "updated_utc": "2026-11-28T06:51:56Z"
+}

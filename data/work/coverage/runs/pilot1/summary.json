@@ -1,0 +1,78 @@
+{
+  "run": "pilot1",
+  "cells_scanned": 500,
+  "cells_failed": 0,
+  "verified_candidates": 11,
+  "stages": [
+    {
+      "t": "done",
+      "detector": "w5s2_mound_bailey_v1",
+      "cells": 250,
+      "scanned_now": 250,
+      "peaks": 181,
+      "shortlist": 113,
+      "forest": 63,
+      "map_veto": 37,
+      "verified": 8,
+      "http": 1390,
+      "elapsed_s": 43.6
+    },
+    {
+      "t": "done",
+      "detector": "w5s2_mound_bailey_v1",
+      "cells": 250,
+      "scanned_now": 250,
+      "peaks": 181,
+      "shortlist": 113,
+      "forest": 63,
+      "map_veto": 37,
+      "verified": 8,
+      "http": 1390,
+      "elapsed_s": 43.6
+    },
+    {
+      "t": "done",
+      "detector": "w5s2_mound_bailey_v1",
+      "cells": 250,
+      "scanned_now": 250,
+      "peaks": 180,
+      "shortlist": 109,
+      "forest": 59,
+      "map_veto": 38,
+      "verified": 3,
+      "http": 1299,
+      "elapsed_s": 54.2
+    },
+    {
+      "t": "done",
+      "detector": "w5s2_mound_bailey_v1",
+      "cells": 250,
+      "scanned_now": 250,
+      "peaks": 180,
+      "shortlist": 109,
+      "forest": 59,
+      "map_veto": 38,
+      "verified": 3,
+      "http": 1299,
+      "elapsed_s": 54.2
+    }
+  ],
+  "shard_meta": [
+    {
+      "shard": 0,
+      "elapsed_s": 81.2,
+      "cu_before": 2313.28,
+      "cu_after": 2313.28,
+      "cu_delta_account": 0.0
+    },
+    {
+      "shard": 1,
+      "elapsed_s": 88.9,
+      "cu_before": 2313.28,
+      "cu_after": 2313.28,
+      "cu_delta_account": 0.0
+    }
+  ],
+  "cu_spent_sum": 0,
+  "elapsed_s_sum": 170.1
+}

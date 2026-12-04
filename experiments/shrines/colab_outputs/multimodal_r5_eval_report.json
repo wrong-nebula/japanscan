@@ -1,0 +1,463 @@
+{
+  "schema": "palimpsest_multimodal_r5_eval_v1",
+  "dataset_summary": {
+    "total_labeled": 627,
+    "confirmed_positives": 308,
+    "confirmed_hard_negatives": 319,
+    "spatial_clusters_100m": 558,
+    "dem1a_1m_samples": 596,
+    "positive_targets_per_class": {
+      "shrine_torii": 70,
+      "temple_manji": 41,
+      "school_bun": 49,
+      "mine_quarry": 79,
+      "castle_ruin": 21,
+      "burial_mound": 49
+    }
+  },
+  "learned_modality_gate_map_weights_by_class": {
+    "shrine_torii": 0.9994,
+    "temple_manji": 0.9991,
+    "school_bun": 0.999,
+    "mine_quarry": 0.9994,
+    "castle_ruin": 0.4084,
+    "burial_mound": 0.0028
+  },
+  "ablation_5fold_spatial_cv": {
+    "1_branch_a_map_only": {
+      "macro_roc_auc": 0.9565,
+      "macro_pr_auc": 0.7644,
+      "macro_best_f1": 0.7777,
+      "any_site_vs_hard_neg_roc_auc": 0.9465,
+      "any_site_vs_hard_neg_pr_auc": 0.9418,
+      "per_class": {
+        "shrine_torii": {
+          "positives": 70,
+          "evaluated_n": 627,
+          "roc_auc": 0.961,
+          "pr_auc": 0.9324,
+          "best_f1": 0.9231,
+          "best_threshold": 0.6011
+        },
+        "temple_manji": {
+          "positives": 41,
+          "evaluated_n": 627,
+          "roc_auc": 0.9915,
+          "pr_auc": 0.947,
+          "best_f1": 0.9211,
+          "best_threshold": 0.4655
+        },
+        "school_bun": {
+          "positives": 49,
+          "evaluated_n": 627,
+          "roc_auc": 0.9953,
+          "pr_auc": 0.9787,
+          "best_f1": 0.9485,
+          "best_threshold": 0.4129
+        },
+        "mine_quarry": {
+          "positives": 79,
+          "evaluated_n": 627,
+          "roc_auc": 0.9999,
+          "pr_auc": 0.9995,
+          "best_f1": 0.9936,
+          "best_threshold": 0.5592
+        },
+        "castle_ruin": {
+          "positives": 21,
+          "evaluated_n": 622,
+          "roc_auc": 0.8623,
+          "pr_auc": 0.166,
+          "best_f1": 0.2927,
+          "best_threshold": 0.1367
+        },
+        "burial_mound": {
+          "positives": 49,
+          "evaluated_n": 627,
+          "roc_auc": 0.9292,
+          "pr_auc": 0.5625,
+          "best_f1": 0.5872,
+          "best_threshold": 0.4783
+        }
+      }
+    },
+    "2_branch_b_1m_lidar_only": {
+      "macro_roc_auc": 0.8461,
+      "macro_pr_auc": 0.5201,
+      "macro_best_f1": 0.567,
+      "any_site_vs_hard_neg_roc_auc": 0.8029,
+      "any_site_vs_hard_neg_pr_auc": 0.8077,
+      "per_class": {
+        "shrine_torii": {
+          "positives": 70,
+          "evaluated_n": 627,
+          "roc_auc": 0.7028,
+          "pr_auc": 0.2394,
+          "best_f1": 0.3574,
+          "best_threshold": 0.1256
+        },
+        "temple_manji": {
+          "positives": 41,
+          "evaluated_n": 627,
+          "roc_auc": 0.7449,
+          "pr_auc": 0.2144,
+          "best_f1": 0.3291,
+          "best_threshold": 0.3102
+        },
+        "school_bun": {
+          "positives": 49,
+          "evaluated_n": 627,
+          "roc_auc": 0.781,
+          "pr_auc": 0.4648,
+          "best_f1": 0.4536,
+          "best_threshold": 0.1148
+        },
+        "mine_quarry": {
+          "positives": 79,
+          "evaluated_n": 627,
+          "roc_auc": 0.8837,
+          "pr_auc": 0.5915,
+          "best_f1": 0.6,
+          "best_threshold": 0.4472
+        },
+        "castle_ruin": {
+          "positives": 21,
+          "evaluated_n": 622,
+          "roc_auc": 0.9735,
+          "pr_auc": 0.6674,
+          "best_f1": 0.7727,
+          "best_threshold": 0.4571
+        },
+        "burial_mound": {
+          "positives": 49,
+          "evaluated_n": 627,
+          "roc_auc": 0.9908,
+          "pr_auc": 0.9428,
+          "best_f1": 0.8889,
+          "best_threshold": 0.4171
+        }
+      }
+    },
+    "3_naive_unmasked_fusion": {
+      "macro_roc_auc": 0.9894,
+      "macro_pr_auc": 0.892,
+      "macro_best_f1": 0.8895,
+      "any_site_vs_hard_neg_roc_auc": 0.9798,
+      "any_site_vs_hard_neg_pr_auc": 0.9779,
+      "per_class": {
+        "shrine_torii": {
+          "positives": 70,
+          "evaluated_n": 627,
+          "roc_auc": 0.9767,
+          "pr_auc": 0.9392,
+          "best_f1": 0.9275,
+          "best_threshold": 0.5269
+        },
+        "temple_manji": {
+          "positives": 41,
+          "evaluated_n": 627,
+          "roc_auc": 0.9919,
+          "pr_auc": 0.9595,
+          "best_f1": 0.9211,
+          "best_threshold": 0.533
+        },
+        "school_bun": {
+          "positives": 49,
+          "evaluated_n": 627,
+          "roc_auc": 0.9949,
+          "pr_auc": 0.9787,
+          "best_f1": 0.9691,
+          "best_threshold": 0.347
+        },
+        "mine_quarry": {
+          "positives": 79,
+          "evaluated_n": 627,
+          "roc_auc": 1.0,
+          "pr_auc": 0.9998,
+          "best_f1": 0.9937,
+          "best_threshold": 0.4484
+        },
+        "castle_ruin": {
+          "positives": 21,
+          "evaluated_n": 622,
+          "roc_auc": 0.9784,
+          "pr_auc": 0.5214,
+          "best_f1": 0.6275,
+          "best_threshold": 0.2356
+        },
+        "burial_mound": {
+          "positives": 49,
+          "evaluated_n": 627,
+          "roc_auc": 0.9944,
+          "pr_auc": 0.9535,
+          "best_f1": 0.898,
+          "best_threshold": 0.5172
+        }
+      }
+    },
+    "4_dual_branch_neural_only": {
+      "macro_roc_auc": 0.9828,
+      "macro_pr_auc": 0.8785,
+      "macro_best_f1": 0.8811,
+      "any_site_vs_hard_neg_roc_auc": 0.9656,
+      "any_site_vs_hard_neg_pr_auc": 0.9674,
+      "per_class": {
+        "shrine_torii": {
+          "positives": 70,
+          "evaluated_n": 627,
+          "roc_auc": 0.9722,
+          "pr_auc": 0.9179,
+          "best_f1": 0.9209,
+          "best_threshold": 0.9442
+        },
+        "temple_manji": {
+          "positives": 41,
+          "evaluated_n": 627,
+          "roc_auc": 0.9793,
+          "pr_auc": 0.9367,
+          "best_f1": 0.9091,
+          "best_threshold": 0.8613
+        },
+        "school_bun": {
+          "positives": 49,
+          "evaluated_n": 627,
+          "roc_auc": 0.9852,
+          "pr_auc": 0.9633,
+          "best_f1": 0.9362,
+          "best_threshold": 0.8264
+        },
+        "mine_quarry": {
+          "positives": 79,
+          "evaluated_n": 627,
+          "roc_auc": 0.9998,
+          "pr_auc": 0.9985,
+          "best_f1": 0.9937,
+          "best_threshold": 0.8915
+        },
+        "castle_ruin": {
+          "positives": 21,
+          "evaluated_n": 622,
+          "roc_auc": 0.9689,
+          "pr_auc": 0.5104,
+          "best_f1": 0.6154,
+          "best_threshold": 0.1258
+        },
+        "burial_mound": {
+          "positives": 49,
+          "evaluated_n": 627,
+          "roc_auc": 0.9912,
+          "pr_auc": 0.9441,
+          "best_f1": 0.9111,
+          "best_threshold": 0.9122
+        }
+      }
+    },
+    "5_proposed_modality_aware_dual_branch": {
+      "macro_roc_auc": 0.9811,
+      "macro_pr_auc": 0.8968,
+      "macro_best_f1": 0.9031,
+      "any_site_vs_hard_neg_roc_auc": 0.9769,
+      "any_site_vs_hard_neg_pr_auc": 0.9799,
+      "per_class": {
+        "shrine_torii": {
+          "positives": 70,
+          "evaluated_n": 627,
+          "roc_auc": 0.9595,
+          "pr_auc": 0.9262,
+          "best_f1": 0.9333,
+          "best_threshold": 0.6665
+        },
+        "temple_manji": {
+          "positives": 41,
+          "evaluated_n": 627,
+          "roc_auc": 0.9697,
+          "pr_auc": 0.9246,
+          "best_f1": 0.9211,
+          "best_threshold": 0.6829
+        },
+        "school_bun": {
+          "positives": 49,
+          "evaluated_n": 627,
+          "roc_auc": 0.9827,
+          "pr_auc": 0.9709,
+          "best_f1": 0.9348,
+          "best_threshold": 0.6551
+        },
+        "mine_quarry": {
+          "positives": 79,
+          "evaluated_n": 627,
+          "roc_auc": 0.9999,
+          "pr_auc": 0.9995,
+          "best_f1": 0.9937,
+          "best_threshold": 0.7588
+        },
+        "castle_ruin": {
+          "positives": 21,
+          "evaluated_n": 622,
+          "roc_auc": 0.9803,
+          "pr_auc": 0.6023,
+          "best_f1": 0.7347,
+          "best_threshold": 0.0712
+        },
+        "burial_mound": {
+          "positives": 49,
+          "evaluated_n": 627,
+          "roc_auc": 0.9943,
+          "pr_auc": 0.9571,
+          "best_f1": 0.9011,
+          "best_threshold": 0.5548
+        }
+      }
+    }
+  },
+  "modality_and_compound_site_audit": [
+    {
+      "id": "R5-C729",
+      "site_name": "西方城",
+      "confirmed_class": "castle_ruin",
+      "secondary_classes": [],
+      "evidence_modality": "lidar_relief",
+      "oof_branch_a_prob": 0.0587,
+      "oof_branch_b_prob": 0.8322,
+      "oof_proposed_prob": 0.6986,
+      "oof_secondary_probs": {}
+    },
+    {
+      "id": "R5-C735",
+      "site_name": "大柳館",
+      "confirmed_class": "castle_ruin",
+      "secondary_classes": [],
+      "evidence_modality": "lidar_relief",
+      "oof_branch_a_prob": 0.339,
+      "oof_branch_b_prob": 0.0089,
+      "oof_proposed_prob": 0.0188,
+      "oof_secondary_probs": {}
+    },
+    {
+      "id": "R5-C739",
+      "site_name": "真篠砦",
+      "confirmed_class": "castle_ruin",
+      "secondary_classes": [],
+      "evidence_modality": "lidar_relief",
+      "oof_branch_a_prob": 0.2412,
+      "oof_branch_b_prob": 0.8793,
+      "oof_proposed_prob": 0.8726,
+      "oof_secondary_probs": {}
+    },
+    {
+      "id": "R5-C740",
+      "site_name": "中山城",
+      "confirmed_class": "castle_ruin",
+      "secondary_classes": [],
+      "evidence_modality": "lidar_relief",
+      "oof_branch_a_prob": 0.1375,
+      "oof_branch_b_prob": 0.2927,
+      "oof_proposed_prob": 0.1665,
+      "oof_secondary_probs": {}
+    },
+    {
+      "id": "R5-C743",
+      "site_name": "室宮山古墳",
+      "confirmed_class": "burial_mound",
+      "secondary_classes": [
+        "shrine_torii"
+      ],
+      "evidence_modality": "map_symbol+lidar_relief",
+      "oof_branch_a_prob": 0.5735,
+      "oof_branch_b_prob": 0.9218,
+      "oof_proposed_prob": 0.9581,
+      "oof_secondary_probs": {
+        "shrine_torii": 0.0133
+      }
+    },
+    {
+      "id": "R5-C751",
+      "site_name": "東乗鞍古墳",
+      "confirmed_class": "burial_mound",
+      "secondary_classes": [],
+      "evidence_modality": "lidar_relief",
+      "oof_branch_a_prob": 0.6817,
+      "oof_branch_b_prob": 0.9001,
+      "oof_proposed_prob": 0.9655,
+      "oof_secondary_probs": {}
+    },
+    {
+      "id": "R5-C779",
+      "site_name": "天神山古墳",
+      "confirmed_class": "burial_mound",
+      "secondary_classes": [],
+      "evidence_modality": "lidar_relief",
+      "oof_branch_a_prob": 0.0834,
+      "oof_branch_b_prob": 0.4941,
+      "oof_proposed_prob": 0.3881,
+      "oof_secondary_probs": {}
+    },
+    {
+      "id": "R5-C783",
+      "site_name": "天王塚古墳",
+      "confirmed_class": "burial_mound",
+      "secondary_classes": [],
+      "evidence_modality": "lidar_relief",
+      "oof_branch_a_prob": 0.3817,
+      "oof_branch_b_prob": 0.5947,
+      "oof_proposed_prob": 0.2794,
+      "oof_secondary_probs": {}
+    }
+  ],
+  "meta_calibrator": {
+    "shrine_torii": {
+      "coef": [
+        3.122625,
+        2.844193,
+        3.409098,
+        1.205334
+      ],
+      "intercept": -4.792057
+    },
+    "temple_manji": {
+      "coef": [
+        3.746971,
+        1.737679,
+        3.310675,
+        1.127981
+      ],
+      "intercept": -4.697759
+    },
+    "school_bun": {
+      "coef": [
+        4.229391,
+        2.185714,
+        3.763359,
+        0.643116
+      ],
+      "intercept": -5.017382
+    },
+    "mine_quarry": {
+      "coef": [
+        4.626388,
+        2.105383,
+        3.559567,
+        1.227183
+      ],
+      "intercept": -5.666464
+    },
+    "castle_ruin": {
+      "coef": [
+        1.53845,
+        1.685927,
+        0.713838,
+        3.937539
+      ],
+      "intercept": -4.459705
+    },
+    "burial_mound": {
+      "coef": [
+        2.881027,
+        2.191911,
+        2.165794,
+        3.024589
+      ],
+      "intercept": -5.191641
+    }
+  }
+}

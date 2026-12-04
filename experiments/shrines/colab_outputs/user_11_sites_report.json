@@ -1,0 +1,786 @@
+{
+  "total_sites": 36,
+  "summary_by_category": {
+    "confirmed_shrine": {
+      "count": 5,
+      "median_bg_slope_deg": 19.4,
+      "median_pad_min_slope_deg": 0.4,
+      "median_terrace_benches_280m": 13.0
+    },
+    "verify_shrine": {
+      "count": 21,
+      "median_bg_slope_deg": 25.5,
+      "median_pad_min_slope_deg": 3.4,
+      "median_terrace_benches_280m": 6.0
+    },
+    "mine_shrine": {
+      "count": 2,
+      "median_bg_slope_deg": 33.5,
+      "median_pad_min_slope_deg": 9.0,
+      "median_terrace_benches_280m": 10.0
+    },
+    "haison_village": {
+      "count": 4,
+      "median_bg_slope_deg": 38.7,
+      "median_pad_min_slope_deg": 15.5,
+      "median_terrace_benches_280m": 9.5
+    },
+    "mine_haison": {
+      "count": 3,
+      "median_bg_slope_deg": 37.4,
+      "median_pad_min_slope_deg": 29.8,
+      "median_terrace_benches_280m": 5.0
+    }
+  },
+  "sites": [
+    {
+      "id": "C01_Kyoto_Inari",
+      "category": "confirmed_shrine",
+      "name_ja": "京都・稲荷山麓の廃社",
+      "lat": 34.974967,
+      "lon": 135.779256,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_USA10_1945",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 69.0,
+        "cell_m": 3.91,
+        "bg_slope_p75_deg": 27.9,
+        "center_min_slope_deg": 0.6,
+        "center_lrm_max_m": -0.53,
+        "terrace_bench_count_280m": 17
+      }
+    },
+    {
+      "id": "C02_Chiba_Chosei",
+      "category": "confirmed_shrine",
+      "name_ja": "千葉・長生一宮の廃神社",
+      "lat": 35.476391,
+      "lon": 140.385605,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 2.1,
+        "cell_m": 3.89,
+        "bg_slope_p75_deg": 2.1,
+        "center_min_slope_deg": 0.1,
+        "center_lrm_max_m": 0.46,
+        "terrace_bench_count_280m": 0
+      }
+    },
+    {
+      "id": "C03_Hiroshima_Hatsuka",
+      "category": "confirmed_shrine",
+      "name_ja": "広島・廿日市の廃神社",
+      "lat": 34.338972,
+      "lon": 132.026194,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 581.5,
+        "cell_m": 3.94,
+        "bg_slope_p75_deg": 39.1,
+        "center_min_slope_deg": 0.3,
+        "center_lrm_max_m": -0.88,
+        "terrace_bench_count_280m": 17
+      }
+    },
+    {
+      "id": "C04_Ibaraki_Hitachinaka",
+      "category": "confirmed_shrine",
+      "name_ja": "茨城・ひたちなかの廃神社",
+      "lat": 36.46798,
+      "lon": 140.58891,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 21.8,
+        "cell_m": 3.84,
+        "bg_slope_p75_deg": 1.4,
+        "center_min_slope_deg": 0.4,
+        "center_lrm_max_m": 0.12,
+        "terrace_bench_count_280m": 0
+      }
+    },
+    {
+      "id": "C05_Chiba_Katori",
+      "category": "confirmed_shrine",
+      "name_ja": "千葉・香取の廃神社",
+      "lat": 35.8896,
+      "lon": 140.43085,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 27.6,
+        "cell_m": 3.87,
+        "bg_slope_p75_deg": 19.4,
+        "center_min_slope_deg": 9.1,
+        "center_lrm_max_m": 3.15,
+        "terrace_bench_count_280m": 13
+      }
+    },
+    {
+      "id": "V01_Kyoto_Daigo",
+      "category": "verify_shrine",
+      "name_ja": "京都・醍醐山中の社跡",
+      "lat": 34.95157,
+      "lon": 135.79226,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_USA10_1945",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 164.2,
+        "cell_m": 3.92,
+        "bg_slope_p75_deg": 25.6,
+        "center_min_slope_deg": 11.0,
+        "center_lrm_max_m": 1.95,
+        "terrace_bench_count_280m": 9
+      }
+    },
+    {
+      "id": "V02_Ibaraki_Inashiki",
+      "category": "verify_shrine",
+      "name_ja": "茨城・稲敷の廃社候補",
+      "lat": 35.90331,
+      "lon": 140.40126,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 6.7,
+        "cell_m": 3.87,
+        "bg_slope_p75_deg": 3.5,
+        "center_min_slope_deg": 0.4,
+        "center_lrm_max_m": 1.36,
+        "terrace_bench_count_280m": 2
+      }
+    },
+    {
+      "id": "V03_Tengunotaki",
+      "category": "verify_shrine",
+      "name_ja": "天宮瀑神社 (山陽小野田)",
+      "lat": 34.03435,
+      "lon": 131.26879,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 20.8,
+        "cell_m": 3.96,
+        "bg_slope_p75_deg": 29.5,
+        "center_min_slope_deg": 9.0,
+        "center_lrm_max_m": 2.59,
+        "terrace_bench_count_280m": 20
+      }
+    },
+    {
+      "id": "V04_Hanawa_YamaJinja",
+      "category": "mine_shrine",
+      "name_ja": "山神社 (鹿角・花輪)",
+      "lat": 40.33951,
+      "lon": 140.75154,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 258.2,
+        "cell_m": 3.64,
+        "bg_slope_p75_deg": 28.0,
+        "center_min_slope_deg": 1.2,
+        "center_lrm_max_m": 4.56,
+        "terrace_bench_count_280m": 13
+      }
+    },
+    {
+      "id": "V05_Shiwamae_Inari",
+      "category": "verify_shrine",
+      "name_ja": "志和間稲荷神社 (鹿角)",
+      "lat": 40.13979,
+      "lon": 140.80859,
+      "coord_source": "exact_input",
+      "early_aerial": "none",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 178.7,
+        "cell_m": 3.65,
+        "bg_slope_p75_deg": 33.3,
+        "center_min_slope_deg": 15.5,
+        "center_lrm_max_m": -0.35,
+        "terrace_bench_count_280m": 12
+      }
+    },
+    {
+      "id": "V06_Kumamoto_Takamori",
+      "category": "verify_shrine",
+      "name_ja": "熊本・高森の廃神社候補",
+      "lat": 32.8538,
+      "lon": 131.1585,
+      "coord_source": "exact_input",
+      "early_aerial": "none",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 741.7,
+        "cell_m": 4.01,
+        "bg_slope_p75_deg": 35.0,
+        "center_min_slope_deg": 1.6,
+        "center_lrm_max_m": -1.8,
+        "terrace_bench_count_280m": 6
+      }
+    },
+    {
+      "id": "S07_Katsudachiyama",
+      "category": "verify_shrine",
+      "name_ja": "勝立山の廃神社 (大牟田)",
+      "lat": 33.01844,
+      "lon": 130.47607,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 81.7,
+        "cell_m": 4.01,
+        "bg_slope_p75_deg": 25.5,
+        "center_min_slope_deg": 0.1,
+        "center_lrm_max_m": 1.87,
+        "terrace_bench_count_280m": 28
+      }
+    },
+    {
+      "id": "S08_Seikoshi_Mine_Yama",
+      "category": "mine_shrine",
+      "name_ja": "山神社・旧清越鉱山跡 (伊豆)",
+      "lat": 34.90156,
+      "lon": 138.82171,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 218.0,
+        "cell_m": 3.92,
+        "bg_slope_p75_deg": 39.1,
+        "center_min_slope_deg": 16.9,
+        "center_lrm_max_m": 3.45,
+        "terrace_bench_count_280m": 7
+      }
+    },
+    {
+      "id": "S09_Tsukigase_Yama",
+      "category": "verify_shrine",
+      "name_ja": "月ヶ瀬の山神社 (伊豆)",
+      "lat": 34.914932,
+      "lon": 138.920258,
+      "coord_source": "approx_municipal",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 223.3,
+        "cell_m": 3.92,
+        "bg_slope_p75_deg": 37.9,
+        "center_min_slope_deg": 31.6,
+        "center_lrm_max_m": -0.8,
+        "terrace_bench_count_280m": 1
+      }
+    },
+    {
+      "id": "S10_Amatsu_Oyamazumi",
+      "category": "verify_shrine",
+      "name_ja": "大山祇神社 (鴨川市天津)",
+      "lat": 35.1455,
+      "lon": 140.1558,
+      "coord_source": "approx_municipal",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 120.3,
+        "cell_m": 3.91,
+        "bg_slope_p75_deg": 46.7,
+        "center_min_slope_deg": 5.2,
+        "center_lrm_max_m": 11.8,
+        "terrace_bench_count_280m": 2
+      }
+    },
+    {
+      "id": "S11_Ibara_Kojinja",
+      "category": "verify_shrine",
+      "name_ja": "荒神社 (井原金毘羅院近く)",
+      "lat": 34.606007,
+      "lon": 133.448822,
+      "coord_source": "approx_municipal",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 46.0,
+        "cell_m": 3.93,
+        "bg_slope_p75_deg": 3.7,
+        "center_min_slope_deg": 0.3,
+        "center_lrm_max_m": 0.05,
+        "terrace_bench_count_280m": 0
+      }
+    },
+    {
+      "id": "S12_Kusatsu_Hachiman",
+      "category": "verify_shrine",
+      "name_ja": "草津八幡宮 旧参道・境内 (広島)",
+      "lat": 34.3768,
+      "lon": 132.3982,
+      "coord_source": "approx_municipal",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 2.6,
+        "cell_m": 3.94,
+        "bg_slope_p75_deg": 2.1,
+        "center_min_slope_deg": 0.3,
+        "center_lrm_max_m": 0.31,
+        "terrace_bench_count_280m": 0
+      }
+    },
+    {
+      "id": "S13_Ukyo_Kamo_Jinja",
+      "category": "verify_shrine",
+      "name_ja": "賀茂神社 (京都市右京区梅ヶ畑)",
+      "lat": 35.056858,
+      "lon": 135.676987,
+      "coord_source": "approx_municipal",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 152.3,
+        "cell_m": 3.91,
+        "bg_slope_p75_deg": 38.4,
+        "center_min_slope_deg": 0.3,
+        "center_lrm_max_m": 2.84,
+        "terrace_bench_count_280m": 16
+      }
+    },
+    {
+      "id": "S14_Kusaki_Hotaka",
+      "category": "verify_shrine",
+      "name_ja": "武尊神社 旧鎮座地 (草木ダム)",
+      "lat": 36.530006,
+      "lon": 139.381897,
+      "coord_source": "approx_municipal",
+      "early_aerial": "none",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 679.2,
+        "cell_m": 3.84,
+        "bg_slope_p75_deg": 47.5,
+        "center_min_slope_deg": 14.9,
+        "center_lrm_max_m": 1.82,
+        "terrace_bench_count_280m": 1
+      }
+    },
+    {
+      "id": "S15_Tono_Yama_Ruins",
+      "category": "verify_shrine",
+      "name_ja": "山神社跡 (遠野)",
+      "lat": 39.34411,
+      "lon": 141.68299,
+      "coord_source": "exact_input",
+      "early_aerial": "none",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 590.8,
+        "cell_m": 3.69,
+        "bg_slope_p75_deg": 24.7,
+        "center_min_slope_deg": 3.4,
+        "center_lrm_max_m": -0.43,
+        "terrace_bench_count_280m": 24
+      }
+    },
+    {
+      "id": "S16_Hira_Juge_Ruins",
+      "category": "verify_shrine",
+      "name_ja": "比良樹下神社遺跡 (大津)",
+      "lat": 35.22431,
+      "lon": 135.93977,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 108.4,
+        "cell_m": 3.9,
+        "bg_slope_p75_deg": 4.9,
+        "center_min_slope_deg": 0.7,
+        "center_lrm_max_m": 0.1,
+        "terrace_bench_count_280m": 1
+      }
+    },
+    {
+      "id": "S17_Tateyama_Inari",
+      "category": "verify_shrine",
+      "name_ja": "稲荷神社跡 (館山)",
+      "lat": 34.97899,
+      "lon": 139.85843,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 22.1,
+        "cell_m": 3.91,
+        "bg_slope_p75_deg": 9.3,
+        "center_min_slope_deg": 3.6,
+        "center_lrm_max_m": 3.16,
+        "terrace_bench_count_280m": 6
+      }
+    },
+    {
+      "id": "S18_Koriyama_Sasahara",
+      "category": "verify_shrine",
+      "name_ja": "笹原神社跡 (郡山)",
+      "lat": 37.36278,
+      "lon": 140.3787,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 228.9,
+        "cell_m": 3.8,
+        "bg_slope_p75_deg": 3.9,
+        "center_min_slope_deg": 0.7,
+        "center_lrm_max_m": 0.58,
+        "terrace_bench_count_280m": 5
+      }
+    },
+    {
+      "id": "S19_Tanabe_Ogamahachiman",
+      "category": "verify_shrine",
+      "name_ja": "大鎌八幡神社跡 (田辺)",
+      "lat": 33.55038,
+      "lon": 135.625,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 190.9,
+        "cell_m": 3.98,
+        "bg_slope_p75_deg": 36.9,
+        "center_min_slope_deg": 4.8,
+        "center_lrm_max_m": 1.15,
+        "terrace_bench_count_280m": 15
+      }
+    },
+    {
+      "id": "S20_Numata_Oanakotohira",
+      "category": "verify_shrine",
+      "name_ja": "大穴金刀比羅神社跡 (水上/沼田)",
+      "lat": 36.79381,
+      "lon": 138.98034,
+      "coord_source": "exact_input",
+      "early_aerial": "none",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 582.2,
+        "cell_m": 3.83,
+        "bg_slope_p75_deg": 16.2,
+        "center_min_slope_deg": 11.4,
+        "center_lrm_max_m": 3.45,
+        "terrace_bench_count_280m": 16
+      }
+    },
+    {
+      "id": "S21_Hachinohe_Akasaka",
+      "category": "verify_shrine",
+      "name_ja": "赤坂神社跡 (八戸)",
+      "lat": 40.41508,
+      "lon": 141.47452,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 73.6,
+        "cell_m": 3.64,
+        "bg_slope_p75_deg": 23.5,
+        "center_min_slope_deg": 0.3,
+        "center_lrm_max_m": -1.45,
+        "terrace_bench_count_280m": 18
+      }
+    },
+    {
+      "id": "S22_Hanamaki_Inari",
+      "category": "verify_shrine",
+      "name_ja": "稲荷神社遺跡 (花巻)",
+      "lat": 39.50285,
+      "lon": 141.32471,
+      "coord_source": "exact_input",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 204.6,
+        "cell_m": 3.69,
+        "bg_slope_p75_deg": 16.1,
+        "center_min_slope_deg": 0.5,
+        "center_lrm_max_m": 0.04,
+        "terrace_bench_count_280m": 5
+      }
+    },
+    {
+      "id": "S23_Nemotoyama_Okumiya",
+      "category": "verify_shrine",
+      "name_ja": "根本山神社 奥宮本社 (桐生/佐野)",
+      "lat": 36.5968,
+      "lon": 139.4315,
+      "coord_source": "approx_municipal",
+      "early_aerial": "none",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 954.2,
+        "cell_m": 3.84,
+        "bg_slope_p75_deg": 38.5,
+        "center_min_slope_deg": 15.3,
+        "center_lrm_max_m": 9.51,
+        "terrace_bench_count_280m": 1
+      }
+    },
+    {
+      "id": "H01_Odairajuku_Suwa",
+      "category": "haison_village",
+      "name_ja": "大平宿・諏訪神社跡 (飯田市)",
+      "lat": 35.5349,
+      "lon": 137.7126,
+      "coord_source": "approx_municipal",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 1419.0,
+        "cell_m": 3.89,
+        "bg_slope_p75_deg": 38.1,
+        "center_min_slope_deg": 27.1,
+        "center_lrm_max_m": 3.23,
+        "terrace_bench_count_280m": 1
+      }
+    },
+    {
+      "id": "H02_Yamanaka_Hiyoshi",
+      "category": "haison_village",
+      "name_ja": "山中集落・日吉神社 (敦賀市)",
+      "lat": 35.5425,
+      "lon": 136.095352,
+      "coord_source": "approx_municipal",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {}
+    },
+    {
+      "id": "H03_Momohara_Haison",
+      "category": "haison_village",
+      "name_ja": "桃原集落・神社寺院跡 (多賀町)",
+      "lat": 35.242916,
+      "lon": 136.325378,
+      "coord_source": "approx_municipal",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 340.9,
+        "cell_m": 3.9,
+        "bg_slope_p75_deg": 18.8,
+        "center_min_slope_deg": 1.4,
+        "center_lrm_max_m": 1.63,
+        "terrace_bench_count_280m": 28
+      }
+    },
+    {
+      "id": "H04_Shiraiwa_Haison",
+      "category": "haison_village",
+      "name_ja": "白岩集落 (飯能市)",
+      "lat": 35.8955,
+      "lon": 139.1805,
+      "coord_source": "approx_municipal",
+      "early_aerial": "none",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 347.1,
+        "cell_m": 3.87,
+        "bg_slope_p75_deg": 39.3,
+        "center_min_slope_deg": 28.2,
+        "center_lrm_max_m": 0.98,
+        "terrace_bench_count_280m": 4
+      }
+    },
+    {
+      "id": "H05_Takayama_Chokai",
+      "category": "haison_village",
+      "name_ja": "高山集落 (由利本荘市鳥海)",
+      "lat": 39.153961,
+      "lon": 140.12381,
+      "coord_source": "exact_input",
+      "early_aerial": "none",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 325.2,
+        "cell_m": 3.7,
+        "bg_slope_p75_deg": 39.3,
+        "center_min_slope_deg": 3.9,
+        "center_lrm_max_m": 0.84,
+        "terrace_bench_count_280m": 15
+      }
+    },
+    {
+      "id": "H06_Yubari_Hiyoshi",
+      "category": "mine_haison",
+      "name_ja": "夕張・日吉炭鉱集落跡",
+      "lat": 43.031796,
+      "lon": 141.997818,
+      "coord_source": "approx_municipal",
+      "early_aerial": "ort_old10_1961",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 405.2,
+        "cell_m": 3.49,
+        "bg_slope_p75_deg": 37.4,
+        "center_min_slope_deg": 29.8,
+        "center_lrm_max_m": -0.04,
+        "terrace_bench_count_280m": 9
+      }
+    },
+    {
+      "id": "H07_Nichitsu_Mine",
+      "category": "mine_haison",
+      "name_ja": "日窒鉱山集落・神社 (秩父中津川)",
+      "lat": 36.0125,
+      "lon": 138.7656,
+      "coord_source": "approx_municipal",
+      "early_aerial": "none",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 1487.3,
+        "cell_m": 3.86,
+        "bg_slope_p75_deg": 45.1,
+        "center_min_slope_deg": 32.1,
+        "center_lrm_max_m": 9.13,
+        "terrace_bench_count_280m": 0
+      }
+    },
+    {
+      "id": "H08_Matsuo_Mine",
+      "category": "mine_haison",
+      "name_ja": "松尾鉱山 緑ヶ丘・鉱山神社 (岩手)",
+      "lat": 39.9415,
+      "lon": 140.9459,
+      "coord_source": "exact_input",
+      "early_aerial": "none",
+      "has_1974_aerial": true,
+      "has_gsi_ortho": true,
+      "has_esri_sat": true,
+      "dem_source": "dem5a_png@z15",
+      "dem_stats": {
+        "elev_m": 897.6,
+        "cell_m": 3.66,
+        "bg_slope_p75_deg": 11.1,
+        "center_min_slope_deg": 0.6,
+        "center_lrm_max_m": 1.58,
+        "terrace_bench_count_280m": 5
+      }
+    }
+  ]
+}

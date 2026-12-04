@@ -1,0 +1,554 @@
+{
+  "MM6-001": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-002": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-003": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-004": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [
+      "龜"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-005": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-007": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "伊平村",
+        "bbox": [
+          123.2,
+          56.0,
+          168.0,
+          190.4
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "伊平",
+        "bbox": [
+          73.9,
+          100.8,
+          121.0,
+          190.4
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [
+      "伊",
+      "平",
+      "村",
+      "伊平村",
+      "伊平"
+    ],
+    "center_overlapping_cjk": [
+      "伊",
+      "平",
+      "伊平"
+    ]
+  },
+  "MM6-021": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-022": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "尾横",
+        "bbox": [
+          161.3,
+          76.2,
+          215.0,
+          112.0
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [
+      "横尾",
+      "尾横"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-027": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [
+      "鳥掛",
+      "掛鳥",
+      "門"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-028": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "14",
+        "bbox": [
+          207.2,
+          2.2,
+          213.9,
+          10.1
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "14",
+        "bbox": [
+          211.7,
+          2.2,
+          218.4,
+          10.1
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "P",
+        "bbox": [
+          95.2,
+          39.2,
+          101.9,
+          45.9
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "40",
+        "bbox": [
+          95.2,
+          180.3,
+          101.9,
+          187.0
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "50",
+        "bbox": [
+          95.2,
+          196.0,
+          101.9,
+          202.7
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "9",
+        "bbox": [
+          95.2,
+          211.7,
+          101.9,
+          218.4
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-029": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-030": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "山尾花",
+        "bbox": [
+          0.0,
+          67.2,
+          98.6,
+          109.8
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "~ 3510",
+        "bbox": [
+          0.0,
+          109.8,
+          98.6,
+          123.2
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [
+      "花尾山",
+      "山尾花"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-031": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "山尾花",
+        "bbox": [
+          54.7,
+          47.9,
+          159.9,
+          101.7
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "~ 351.0",
+        "bbox": [
+          110.7,
+          99.5,
+          159.9,
+          121.9
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [
+      "花尾山",
+      "山尾花"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-034": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-036": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "んたきせX",
+        "bbox": [
+          28.0,
+          95.2,
+          122.1,
+          122.1
+        ],
+        "confidence": 0.92,
+        "matched_categories": [
+          "mine_quarry"
+        ]
+      }
+    ],
+    "cjk_tokens": [
+      "せきたん",
+      "んたきせ"
+    ],
+    "center_overlapping_cjk": [
+      "せきたん",
+      "んたきせ"
+    ]
+  },
+  "MM6-037": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-038": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "[illegible]",
+        "bbox": [
+          0.0,
+          0.0,
+          224.0,
+          11.2
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "△167,7",
+        "bbox": [
+          26.9,
+          100.8,
+          33.6,
+          112.0
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-040": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-041": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "んず",
+        "bbox": [
+          3.4,
+          3.4,
+          32.5,
+          32.5
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "せきたん X",
+        "bbox": [
+          54.9,
+          3.4,
+          63.8,
+          54.9
+        ],
+        "confidence": 0.92,
+        "matched_categories": [
+          "mine_quarry"
+        ]
+      },
+      {
+        "text": "こ",
+        "bbox": [
+          175.8,
+          160.2,
+          184.8,
+          169.1
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [
+      "んず",
+      "せきたん",
+      "こ"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-042": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "高 た 人 又",
+        "bbox": [
+          78.4,
+          17.9,
+          100.8,
+          100.8
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [
+      "高",
+      "た",
+      "人",
+      "又"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-044": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [
+      "上",
+      "コ",
+      "ク",
+      "ノ"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-045": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "1",
+        "bbox": [
+          207.2,
+          0.0,
+          218.4,
+          10.1
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "154.0",
+        "bbox": [
+          11.2,
+          22.4,
+          123.2,
+          33.6
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      },
+      {
+        "text": "X",
+        "bbox": [
+          190.4,
+          190.4,
+          212.8,
+          212.8
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-046": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [
+      "坑炭",
+      "又"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-048": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  },
+  "MM6-051": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "せきとん America",
+        "bbox": [
+          84.0,
+          0.0,
+          95.2,
+          22.4
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [
+      "せきとん"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-053": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "坑炭一第川",
+        "bbox": [
+          47.9,
+          159.9,
+          223.6,
+          220.9
+        ],
+        "confidence": 0.92,
+        "matched_categories": [
+          "mine_quarry"
+        ]
+      }
+    ],
+    "cjk_tokens": [
+      "坑炭一第川"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-054": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [
+      "高",
+      "江",
+      "成",
+      "坑",
+      "山",
+      "白",
+      "野",
+      "高江成坑",
+      "野白山高",
+      "高山白野"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-064": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [
+      {
+        "text": "红梅地",
+        "bbox": [
+          9.0,
+          123.2,
+          89.6,
+          152.3
+        ],
+        "confidence": 0.92,
+        "matched_categories": []
+      }
+    ],
+    "cjk_tokens": [
+      "红梅地"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-066": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [
+      "門芳女學校"
+    ],
+    "center_overlapping_cjk": []
+  },
+  "MM6-067": {
+    "model": "datalab-to/surya-ocr-2.5",
+    "spans": [],
+    "cjk_tokens": [],
+    "center_overlapping_cjk": []
+  }
+}

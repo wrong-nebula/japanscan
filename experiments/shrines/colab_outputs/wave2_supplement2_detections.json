@@ -1,0 +1,53 @@
+{
+  "schema": "palimpsest_wave2_supp2_v1",
+  "count": 1,
+  "candidates": [
+    {
+      "lat": 35.84214,
+      "lon": 139.981513,
+      "region_folder": "chiba",
+      "epoch": "kanto_rapid",
+      "hist_url_override": "kanto_rapid",
+      "cand_type": "shimosa_bilat",
+      "metrics": {
+        "elev_center_m": 21.31,
+        "linear_bank_m": 0.092,
+        "linear_trough_m": 0.071,
+        "linear_anisotropy": 1.15,
+        "jori_109m_snr": 7.58,
+        "annular_pit_m": -0.136,
+        "dog_spire_m": 0.237,
+        "dog_dome_m": 0.749,
+        "prominence_75m": 1.72,
+        "pad_slope_deg": 1.85,
+        "moat_arc_depth_m": 0.146,
+        "scarp_p90_deg": 6.14,
+        "dem1a_cov": 1.0,
+        "elev_m": 21.31,
+        "bilateral_crest_m": 1.14,
+        "forest_p90": 78.0
+      },
+      "score": 0.5409,
+      "predicted_class": "burial_mound",
+      "target_kind": "mound",
+      "sub_tier": "Wave2_KantoRapid_JinjaGoshi",
+      "region_label": "Shimōsa Flat-Plateau Forest Reserve (Chiba Blind Sweep)",
+      "region_short": "Shimōsa-W2",
+      "r8_probs": {
+        "shrine_torii": 0.0722,
+        "temple_manji": 0.0092,
+        "school_bun": 0.0035,
+        "mine_quarry": 0.0236,
+        "castle_ruin": 0.0063,
+        "burial_mound": 0.0818,
+        "linear_earthwork": 0.0649,
+        "megalith_iwakura": 0.0057,
+        "haison_industrial": 0.0464
+      },
+      "code": "W2-027",
+      "site_name": "柏市名戸ケ谷・下総台地平坦面 両側盛土(野馬土手/塚)候補",
+      "qa_status": "PENDING_QA",
+      "bucket_note": "R8=0.54 · 1mLiDAR dome=0.75m bank=0.09m prom=1.7m scarp=6.1° elev=21.3m"
+    }
+  ]
+}

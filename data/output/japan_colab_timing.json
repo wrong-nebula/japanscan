@@ -1,0 +1,81 @@
+{
+  "runtime": "Colab CPU",
+  "commit": "3b8fbe3fe22c751ef7425e92a689b15454c1fc63",
+  "samples": [
+    {
+      "tile": "08OC8800",
+      "download_unpack_s": 9.233991573000822,
+      "scan_s": 27.912178703998507,
+      "total_s": 37.14617027699933,
+      "scan": {
+        "source": "https://virtual-shizuoka.s3.ap-northeast-1.amazonaws.com/2021/LP/Original/08/OC/88/08OC8800.zip",
+        "source_file_sha256": "abc5a2a18a09bf43491d91c38b2f28335010f9a740856ff68e39008ad2578774",
+        "epsg": 6676,
+        "core_bounds": [
+          -47900,
+          -144245,
+          -47700,
+          -144055
+        ],
+        "halo_m": 50,
+        "returns_including_halo": 4140177,
+        "cell_m": 0.5,
+        "core_area_m2": 38000,
+        "supported_area_m2": 31580.25,
+        "leads": 2,
+        "peak_decimal_gb": 0.532729856,
+        "interpretation": "Exploratory. Raw confirmation required. Local sensitivity, modern land use and chronology unassessed."
+      }
+    },
+    {
+      "tile": "08OC8803",
+      "download_unpack_s": 9.466988665999452,
+      "scan_s": 24.261278895999567,
+      "total_s": 33.72826756199902,
+      "scan": {
+        "source": "https://virtual-shizuoka.s3.ap-northeast-1.amazonaws.com/2021/LP/Original/08/OC/88/08OC8803.zip",
+        "source_file_sha256": "36de057ae61096878b3684f4c1d8b35ea5008b50f3809e2f12c9d46920495844",
+        "epsg": 6676,
+        "core_bounds": [
+          -46700,
+          -144245,
+          -46500,
+          -144055
+        ],
+        "halo_m": 50,
+        "returns_including_halo": 4066529,
+        "cell_m": 0.5,
+        "core_area_m2": 38000,
+        "supported_area_m2": 33197.75,
+        "leads": 0,
+        "peak_decimal_gb": 0.495091712,
+        "interpretation": "Exploratory. Raw confirmation required. Local sensitivity, modern land use and chronology unassessed."
+      }
+    },
+    {
+      "tile": "08OC8805",
+      "download_unpack_s": 10.449328822998723,
+      "scan_s": 22.82671123900036,
+      "total_s": 33.27604006199908,
+      "scan": {
+        "source": "https://virtual-shizuoka.s3.ap-northeast-1.amazonaws.com/2021/LP/Original/08/OC/88/08OC8805.zip",
+        "source_file_sha256": "8155759714919525bf2fcb9c7526776f99c42f1d891c8cb9df6877919a0b2984",
+        "epsg": 6676,
+        "core_bounds": [
+          -45900,
+          -144245,
+          -45700,
+          -144055
+        ],
+        "halo_m": 50,
+        "returns_including_halo": 3893010,
+        "cell_m": 0.5,
+        "core_area_m2": 38000,
+        "supported_area_m2": 30988.0,
+        "leads": 2,
+        "peak_decimal_gb": 0.529555456,
+        "interpretation": "Exploratory. Raw confirmation required. Local sensitivity, modern land use and chronology unassessed."
+      }
+    }
+  ]
+}

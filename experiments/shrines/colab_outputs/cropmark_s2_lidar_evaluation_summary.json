@@ -1,0 +1,79 @@
+{
+  "schema": "palimpsest_japan_cropmark_moat_audit_v1",
+  "date": "2026-11-27",
+  "track_a_lowland_terrace_moats": {
+    "script": "experiments/shrines/sweep_buried_moats_usa10_lidar.py",
+    "corridors_tested": [
+      "okayama_kibi_soja",
+      "nara_kawai_umami",
+      "kyoto_nagaokakyo_otokuni",
+      "gunma_kamitsukeno_hodota",
+      "kumamoto_kikuchi_utena"
+    ],
+    "modalities": [
+      "1947 US Army aerial (ort_USA10@z16)",
+      "1975 GSI aerial (gazo1@z16)",
+      "GSI Meiji wetland/palaeochannel veto (swale@z16)",
+      "1 m Bare-Earth LiDAR ZNCC annular moat filter (dem1a_png@z17)"
+    ],
+    "round1_qa": {
+      "candidates_inspected": 8,
+      "pass": 0,
+      "fail": 8,
+      "primary_false_positive_mode": "Hojo-seibi (圃場整備) rectangular paddy step-terraces and farmyard/road-corner pads"
+    },
+    "round2_zncc_qa": {
+      "candidates_inspected": 5,
+      "pass": 0,
+      "fail": 5,
+      "diagnoses": {
+        "CM-A01": "FAIL: Modern road-corner rectangular earthfill pad bounded by asphalt roads",
+        "CM-A02": "FAIL: Whole-parcel raised dry-field plot (島畑) matching modern field edges",
+        "CM-A03": "FAIL: Rectilinear 圃場整備 parcel fill and ditch intersection south of farm road",
+        "CM-A04": "FAIL: Stepped 圃場整備 paddy-terrace staircase straddling parcel boundaries",
+        "CM-A05": "FAIL: Sharp rectilinear paddy-parcel elevation step bounded by modern irrigation ditches"
+      }
+    },
+    "round3_strict_single_parcel_trough_audit": {
+      "blind_unmapped_moats_surviving": 0,
+      "physical_finding": "Post-war 圃場整備 laser-leveling (30 cm–1.5 m cut-and-fill steps) erased <25 cm open-paddy micro-moats across surveyed lowland Jori basins while dominating unmasked radial triggers at parcel boundaries."
+    }
+  },
+  "track_b_upland_drought_cropmarks": {
+    "script": "experiments/shrines/sweep_cropmark_sentinel2_lidar.py",
+    "basins_tested": [
+      "tokachi_obihiro (Hokkaido)",
+      "iwate_takizawa (Tohoku)",
+      "kumamoto_kikuchi (Kyushu)"
+    ],
+    "modalities": [
+      "Sentinel-2 L2A 10 m green-vs-drought within-parcel Z-parch",
+      "GSI Meiji wetland/palaeochannel veto (swale@z16)",
+      "1 m Bare-Earth LiDAR 1st-order skirt-detrended micro-relief (dem1a_png@z17)"
+    ],
+    "round1_qa": {
+      "candidates_inspected": 10,
+      "pass": 0,
+      "fail": 10,
+      "primary_false_positive_mode": "Inter-parcel crop-boundary gradients, tractor headlands, and road-edge steps"
+    },
+    "round2_eroded_parcel_qa": {
+      "candidates_inspected": 6,
+      "pass": 0,
+      "fail": 6,
+      "diagnoses": {
+        "CM-B01": "FAIL: Narrow linear strip-field hollow between parallel N-S crop-strip ditches",
+        "CM-B02": "FAIL: 90-degree intersecting modern farm roads/ditches at parcel corner",
+        "CM-B03": "FAIL: NW-SE fluvial gravel-bar parch band on riverbank floodplain",
+        "CM-B04": "FAIL: Crisp WNW-ESE rectangular modern terraced field bunds without earthwork",
+        "CM-B05": "FAIL: Razor-sharp N-S modern drainage ditch bisecting natural hollow",
+        "CM-B06": "FAIL: North parcel headland streak over rectilinear leveled pad"
+      }
+    },
+    "round3_strict_30m_interior_audit": {
+      "deep_interior_s2_peaks_tested": 362,
+      "lidar_corroborated_sites": 0,
+      "physical_finding": "10 m Sentinel-2 resolution combined with small Japanese upland parcel sizes (0.5–3 ha) and high-moisture-retention volcanic Andosols (黒ボク土) yields zero verified sub-ploughzone earthwork cropmarks across 362 deep-interior parch peaks."
+    }
+  }
+}

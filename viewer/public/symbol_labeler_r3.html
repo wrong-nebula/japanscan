@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Palimpsest — Round 3 Active Voter &amp; Ground-Truth Dataset (⛩ · 卍 · 文 · ⛏)</title>
+<style>
+  :root {
+    --bg: #0c0f12;
+    --panel: #141920;
+    --panel-hi: #1c2430;
+    --border: #283342;
+    --text: #eef2f6;
+    --muted: #93a1b2;
+    --yes: #22c55e;
+    --no: #ef4444;
+    --unsure: #f59e0b;
+    --accent: #38bdf8;
+    --torii: #fb7185;
+    --manji: #c084fc;
+    --bun: #38bdf8;
+    --mine: #facc15;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.4;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(12, 15, 18, 0.96);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .top-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  h1 {
+    font-size: 15px;
+    margin: 0;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .nav-btn {
+    text-decoration: none;
+    background: var(--panel-hi);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .nav-btn:hover { border-color: var(--accent); color: #fff; }
+  .nav-btn.primary { background: #164e63; border-color: var(--accent); color: #e0f2fe; }
+  .gt-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background: #10161d;
+    border: 1px solid #22303f;
+    border-radius: 7px;
+    padding: 6px 11px;
+    font-size: 12px;
+  }
+  .gt-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+  }
+  .pill {
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+    border: 1px solid var(--border);
+    background: var(--panel);
+  }
+  .pill.t { color: var(--torii); border-color: rgba(251,113,133,0.4); }
+  .pill.m { color: var(--manji); border-color: rgba(192,132,252,0.4); }
+  .pill.b { color: var(--bun); border-color: rgba(56,189,248,0.4); }
+  .pill.k { color: var(--mine); border-color: rgba(250,204,21,0.4); }
+  .pill.n { color: #fca5a5; border-color: rgba(239,68,68,0.35); }
+  .sync-status {
+    font-size: 11px;
+    font-weight: 600;
+    color: #4ade80;
+  }
+  .sync-status.saving { color: #facc15; }
+  .sync-status.offline { color: #fb923c; }
+
+  main {
+    max-width: 1460px;
+    margin: 0 auto;
+    padding: 14px 18px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* Focus Inspector */
+  .focus-box {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .focus-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .focus-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .tag {
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .tag.torii { background: rgba(251,113,133,0.16); color: var(--torii); border: 1px solid rgba(251,113,133,0.4); }
+  .tag.manji { background: rgba(192,132,252,0.16); color: var(--manji); border: 1px solid rgba(192,132,252,0.4); }
+  .tag.bun { background: rgba(56,189,248,0.16); color: var(--bun); border: 1px solid rgba(56,189,248,0.4); }
+  .tag.mine { background: rgba(250,204,21,0.16); color: var(--mine); border: 1px solid rgba(250,204,21,0.4); }
+  .tag.confirmed { background: rgba(34,197,94,0.2); color: #86efac; border: 1px solid rgba(34,197,94,0.55); }
+  .tag.rejected { background: rgba(239,68,68,0.2); color: #fca5a5; border: 1px solid rgba(239,68,68,0.5); }
+
+  .panels-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(180px, 1fr));
+    gap: 12px;
+  }
+  @media (max-width: 920px) {
+    .panels-4 { grid-template-columns: repeat(2, 1fr); }
+  }
+  .img-card {
+    background: #0d1116;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: center;
+  }
+  .img-card span {
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .img-card img {
+    width: 100%;
+    max-width: 248px;
+    aspect-ratio: 1;
+    border-radius: 6px;
+    background: #f4f1e8;
+    object-fit: contain;
+  }
+  .img-card img.pixelated { image-rendering: pixelated; }
+
+  .vote-bar {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(110px, 1fr));
+    gap: 8px;
+  }
+  @media (max-width: 900px) {
+    .vote-bar { grid-template-columns: repeat(3, 1fr); }
+  }
+  .vbtn {
+    padding: 10px 8px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--panel-hi);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    transition: transform 0.06s ease, border-color 0.12s ease;
+  }
+  .vbtn small { font-size: 10px; font-weight: 500; color: var(--muted); }
+  .vbtn:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .vbtn.active-T { background: rgba(251,113,133,0.24); border-color: var(--torii); color: #fff; }
+  .vbtn.active-M { background: rgba(192,132,252,0.24); border-color: var(--manji); color: #fff; }
+  .vbtn.active-B { background: rgba(56,189,248,0.24); border-color: var(--bun); color: #fff; }
+  .vbtn.active-K { background: rgba(250,204,21,0.24); border-color: var(--mine); color: #fff; }
+  .vbtn.active-N { background: rgba(239,68,68,0.26); border-color: var(--no); color: #fff; }
+  .vbtn.active-U { background: rgba(245,158,11,0.24); border-color: var(--unsure); color: #fff; }
+
+  /* Filter & Grid */
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 9px 12px;
+  }
+  .filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  select, input[type="text"] {
+    background: var(--panel-hi);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 9px;
+    font-size: 12px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+    gap: 10px;
+  }
+  .gcard {
+    background: var(--panel);
+    border: 2px solid var(--border);
+    border-radius: 9px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .gcard.current { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .gcard.voted-pos { border-color: var(--yes); background: rgba(34,197,94,0.07); }
+  .gcard.voted-N { border-color: var(--no); background: rgba(239,68,68,0.06); }
+  .gcard.voted-U { border-color: var(--unsure); background: rgba(245,158,11,0.06); }
+  .gcard-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .gcard-imgs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+  }
+  .gcard-imgs img {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 4px;
+    background: #f4f1e8;
+    image-rendering: pixelated;
+  }
+  .gcard-quick {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 3px;
+  }
+  .gcard-quick button {
+    padding: 4px 0;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+    background: var(--panel-hi);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .gcard-quick button:hover { border-color: var(--accent); }
+  .gcard-quick button.sel-pos { background: var(--yes); color: #052e16; border-color: var(--yes); }
+  .gcard-quick button.sel-N { background: var(--no); color: #fff; border-color: var(--no); }
+
+  /* Confirmed Dataset Drawer */
+  details.gt-drawer {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 14px;
+  }
+  details.gt-drawer summary {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 13px;
+    color: #e2e8f0;
+  }
+  .gt-table-wrap {
+    max-height: 360px;
+    overflow: auto;
+    margin-top: 10px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+  }
+  th, td {
+    text-align: left;
+    padding: 6px 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: var(--muted); position: sticky; top: 0; background: var(--panel); }
+</style>
+</head>
+<body>
+<header>
+  <div class="top-row">
+    <h1>
+      <span>🗳 Palimpsest Round-3 Symbol Voter &amp; Ground-Truth Confirmations</span>
+      <span class="pill" id="r3-progress-pill">Round 3: 0 / 0 voted</span>
+    </h1>
+    <div class="nav-links">
+      <a class="nav-btn primary" href="/symbol_labeler_r4.html" style="border-color:rgba(250,204,21,0.65);color:#fef08a;background:rgba(250,204,21,0.16)">⚒ Open Round-4 Voter (Mines · Castles · Mounds) →</a>
+      <a class="nav-btn primary" href="/shrine_atlas.html">🗺 Open 30-Layer Synchronized Atlas</a>
+      <a class="nav-btn" href="/index.html">🌲 Open 20-Layer 3D WebGPU Bench</a>
+      <button class="nav-btn" id="btn-next-unvoted" type="button">⏭ Next Unvoted (Space)</button>
+      <button class="nav-btn" id="btn-copy-str" type="button">📋 Copy SYM_R3_V1 String</button>
+    </div>
+  </div>
+  <div class="gt-bar">
+    <div class="gt-badges" id="gt-badges">
+      <strong>Authoritative Dataset Ground Truth:</strong>
+      <span class="pill">Loading dataset...</span>
+    </div>
+    <div class="sync-status" id="sync-status">● Connected to live dataset API</div>
+  </div>
+</header>
+
+<main>
+  <section class="focus-box" id="focus-box">
+    <div class="focus-head">
+      <div class="focus-title" id="focus-title">Loading Round-3 Active-Learning Candidates...</div>
+      <div class="nav-links">
+        <button class="nav-btn" id="btn-prev" type="button">← Prev [A/←]</button>
+        <button class="nav-btn" id="btn-next" type="button">Next [D/→] →</button>
+        <a class="nav-btn primary" id="focus-atlas-link" href="/shrine_atlas.html" target="_blank" rel="noopener">🔍 Inspect in 30-Layer Atlas ↗</a>
+      </div>
+    </div>
+
+    <div class="panels-4">
+      <div class="img-card">
+        <span>1. 4× Imperial Glyph (Unobstructed)</span>
+        <img id="f-glyph" class="pixelated" alt="4x glyph" />
+      </div>
+      <div class="img-card">
+        <span id="f-ctx-lbl">2. Pre-War Map Context (~270 m)</span>
+        <img id="f-ctx" class="pixelated" alt="Historical context" />
+      </div>
+      <div class="img-card">
+        <span>3. Modern GSI 2026 Topo (Vanished Check)</span>
+        <img id="f-mod" alt="Modern GSI" />
+      </div>
+      <div class="img-card">
+        <span>4. Modern Aerial Orthophoto</span>
+        <img id="f-ort" alt="Modern Ortho" />
+      </div>
+    </div>
+
+    <div class="vote-bar">
+      <button class="vbtn" data-vote="T" type="button">
+        <span>⛩ Confirm Shrine</span>
+        <small>Key [T] or [1] → shrine_torii</small>
+      </button>
+      <button class="vbtn" data-vote="M" type="button">
+        <span>卍 Confirm Temple</span>
+        <small>Key [M] or [2] → temple_manji</small>
+      </button>
+      <button class="vbtn" data-vote="B" type="button">
+        <span>文 Confirm School</span>
+        <small>Key [B] or [3] → school_bun</small>
+      </button>
+      <button class="vbtn" data-vote="K" type="button">
+        <span>⛏ Confirm Mine</span>
+        <small>Key [K] or [4] → mine_quarry</small>
+      </button>
+      <button class="vbtn" data-vote="N" type="button">
+        <span>✕ Not a Symbol</span>
+        <small>Key [N] or [5] → negative</small>
+      </button>
+      <button class="vbtn" data-vote="U" type="button">
+        <span>? Unsure / Skip</span>
+        <small>Key [U] or [6] → unsure</small>
+      </button>
+    </div>
+  </section>
+
+  <section class="filters">
+    <div class="filter-group">
+      <label style="font-size:12px;color:var(--muted);font-weight:600;">Proposed Class:</label>
+      <select id="flt-kind">
+        <option value="all">All Symbols</option>
+        <option value="torii">⛩ Shrine Proposals</option>
+        <option value="manji">卍 Temple Proposals</option>
+        <option value="bun">文 School Proposals</option>
+        <option value="mine">⛏ Mine Proposals</option>
+      </select>
+
+      <label style="font-size:12px;color:var(--muted);font-weight:600;">Status:</label>
+      <select id="flt-status">
+        <option value="all">All Cards</option>
+        <option value="unvoted">Unvoted Only</option>
+        <option value="vanished">Vanished / Closed (廃社・廃寺・廃校) Priority</option>
+        <option value="confirmed">Confirmed Positives (⛩/卍/文/⛏)</option>
+        <option value="rejected">Rejected (✕)</option>
+      </select>
+
+      <label style="font-size:12px;color:var(--muted);font-weight:600;">Region:</label>
+      <select id="flt-region">
+        <option value="all">All Regions</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <span id="flt-showing" style="font-size:12px;color:var(--muted);">Showing 0 cards</span>
+      <label style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;">
+        <input type="checkbox" id="chk-autoadvance" checked /> Auto-advance on vote
+      </label>
+    </div>
+  </section>
+
+  <section class="grid" id="card-grid"></section>
+
+  <details class="gt-drawer" id="gt-drawer">
+    <summary>📚 Inspect / Reclassify All Confirmed Ground-Truth Records in Dataset (R1 + R2 + R3 + Atlas)</summary>
+    <div class="gt-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Round</th>
+            <th>Confirmed Label (Ground Truth)</th>
+            <th>Region / Epoch</th>
+            <th>Modern Status</th>
+            <th>Coordinates</th>
+            <th>Override Class</th>
+          </tr>
+        </thead>
+        <tbody id="gt-tbody"></tbody>
+      </table>
+    </div>
+  </details>
+</main>
+
+<script>
+const STORAGE_KEY = "palimpsest_symbol_r3_votes_v1";
+const VOTE_LABELS = {
+  T: { text: "⛩ CONFIRMED SHRINE", cls: "confirmed" },
+  M: { text: "卍 CONFIRMED TEMPLE", cls: "confirmed" },
+  B: { text: "文 CONFIRMED SCHOOL", cls: "confirmed" },
+  K: { text: "⛏ CONFIRMED MINE", cls: "confirmed" },
+  N: { text: "✕ REJECTED", cls: "rejected" },
+  U: { text: "? UNSURE", cls: "" }
+};
+
+let candidates = [];
+let filteredIdx = [];
+let currentPos = 0;
+let votes = {};
+try { votes = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch (_) { votes = {}; }
+
+const elSync = document.getElementById("sync-status");
+
+function setSyncState(msg, cls = "") {
+  elSync.textContent = msg;
+  elSync.className = "sync-status" + (cls ? " " + cls : "");
+}
+
+function renderDatasetSummary(summary) {
+  if (!summary) return;
+  const byC = summary.counts_by_class || {};
+  const el = document.getElementById("gt-badges");
+  el.innerHTML = `
+    <strong>Authoritative Dataset Ground Truth (${summary.total_votes || 0} votes saved):</strong>
+    <span class="pill t">⛩ Shrines: ${byC.shrine_torii || 0}</span>
+    <span class="pill m">卍 Temples: ${byC.temple_manji || 0}</span>
+    <span class="pill b">文 Schools: ${byC.school_bun || 0}</span>
+    <span class="pill k">⚒ Mines: ${byC.mine_quarry || 0}</span>
+    <span class="pill">⛫ Castles: ${byC.castle_ruin || 0}</span>
+    <span class="pill">∴ Mounds: ${byC.burial_mound || 0}</span>
+    <span class="pill n">✕ Rejected: ${byC.negative || 0}</span>
+  `;
+}
+
+async function refreshConfirmedTable() {
+  try {
+    const r = await fetch(`/data/confirmed_human_dataset.json?t=${Date.now()}`);
+    if (!r.ok) return;
+    const ds = await r.json();
+    renderDatasetSummary(ds);
+    const tbody = document.getElementById("gt-tbody");
+    const rows = [...(ds.confirmed_sites || [])].reverse();
+    tbody.innerHTML = rows.slice(0, 220).map(item => `
+      <tr>
+        <td><code>${item.id}</code></td>
+        <td>${item.round}</td>
+        <td><strong>${item.confirmed_label}</strong></td>
+        <td>${item.region_short || item.region_folder} · ${item.epoch || ""}</td>
+        <td>${item.modern_status || ""}</td>
+        <td><a style="color:var(--accent)" href="/shrine_atlas.html#17/${item.lat}/${item.lon}" target="_blank">${item.lat.toFixed(5)}, ${item.lon.toFixed(5)} ↗</a></td>
+        <td>
+          <button type="button" onclick="overrideRecord('${item.code}','${item.round === 'R3' ? 'r3' : 'atlas'}','T',${item.lat},${item.lon},'${item.region_folder}')">⛩</button>
+          <button type="button" onclick="overrideRecord('${item.code}','${item.round === 'R3' ? 'r3' : 'atlas'}','M',${item.lat},${item.lon},'${item.region_folder}')">卍</button>
+          <button type="button" onclick="overrideRecord('${item.code}','${item.round === 'R3' ? 'r3' : 'atlas'}','B',${item.lat},${item.lon},'${item.region_folder}')">文</button>
+          <button type="button" onclick="overrideRecord('${item.code}','${item.round === 'R3' ? 'r3' : 'atlas'}','K',${item.lat},${item.lon},'${item.region_folder}')">⛏</button>
+          <button type="button" onclick="overrideRecord('${item.code}','${item.round === 'R3' ? 'r3' : 'atlas'}','N',${item.lat},${item.lon},'${item.region_folder}')">✕</button>
+        </td>
+      </tr>
+    `).join("");
+  } catch (_) {}
+}
+
+window.overrideRecord = async function(code, source, vote, lat, lon, region_folder) {
+  setSyncState("● Saving override to dataset...", "saving");
+  try {
+    const res = await fetch("/api/vote", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ source, code, vote, lat, lon, region_folder })
+    });
+    const js = await res.json();
+    if (js.ok) {
+      if (code.startsWith("V")) {
+        votes[code] = vote;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(votes));
+        renderAll();
+      }
+      renderDatasetSummary(js.summary);
+      await refreshConfirmedTable();
+      setSyncState(`✓ Confirmed ${code} → ${vote} saved to dataset`);
+    }
+  } catch (_) {
+    setSyncState("⚠ Local cache saved (API unreachable)", "offline");
+  }
+};
+
+async function persistVoteToDisk(cand, vote) {
+  setSyncState(`● Saving ${cand.code} → ${vote} to dataset...`, "saving");
+  try {
+    const res = await fetch("/api/vote", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        source: "r3",
+        code: cand.code,
+        vote: vote || "CLEAR",
+        lat: cand.lat,
+        lon: cand.lon,
+        target_kind: cand.target_kind,
+        region_folder: cand.region_folder,
+        region_short: cand.region_short,
+        epoch: cand.epoch
+      })
+    });
+    const js = await res.json();
+    if (js.ok) {
+      renderDatasetSummary(js.summary);
+      setSyncState(`✓ Saved ${cand.code} (${VOTE_LABELS[vote]?.text || "cleared"}) to confirmed_human_dataset.json`);
+      refreshConfirmedTable();
+    }
+  } catch (_) {
+    setSyncState("⚠ Saved in browser (run serve_ui_and_votes.py for live disk sync)", "offline");
+  }
+}
+
+function updateProgressPill() {
+  const nVoted = candidates.filter(c => votes[c.code]).length;
+  document.getElementById("r3-progress-pill").textContent = `Round 3: ${nVoted} / ${candidates.length} voted`;
+}
+
+function applyFilters(keepCode = null) {
+  const fk = document.getElementById("flt-kind").value;
+  const fs = document.getElementById("flt-status").value;
+  const fr = document.getElementById("flt-region").value;
+
+  filteredIdx = [];
+  candidates.forEach((c, idx) => {
+    if (fk !== "all" && c.target_kind !== fk) return;
+    if (fr !== "all" && c.region_short !== fr) return;
+    const v = votes[c.code];
+    if (fs === "unvoted" && v) return;
+    if (fs === "vanished" && !(c.bucket_note || "").match(/Vanished|Closed/i)) return;
+    if (fs === "confirmed" && !["T", "M", "B", "K"].includes(v)) return;
+    if (fs === "rejected" && v !== "N") return;
+    filteredIdx.push(idx);
+  });
+
+  document.getElementById("flt-showing").textContent = `Showing ${filteredIdx.length} / ${candidates.length} cards`;
+  if (keepCode) {
+    const found = filteredIdx.findIndex(i => candidates[i].code === keepCode);
+    if (found >= 0) currentPos = found;
+  }
+  if (currentPos >= filteredIdx.length) currentPos = Math.max(0, filteredIdx.length - 1);
+}
+
+function renderFocus() {
+  if (!filteredIdx.length) {
+    document.getElementById("focus-title").innerHTML = "No cards match current filter.";
+    return;
+  }
+  const c = candidates[filteredIdx[currentPos]];
+  const v = votes[c.code];
+  const symName = { torii: "⛩ Shrine?", manji: "卍 Temple?", bun: "文 School?", mine: "⛏ Mine?" }[c.target_kind] || c.target_kind;
+  const vBadge = v && VOTE_LABELS[v] ? `<span class="tag ${VOTE_LABELS[v].cls}">${VOTE_LABELS[v].text}</span>` : `<span class="pill">Unvoted</span>`;
+
+  document.getElementById("focus-title").innerHTML = `
+    <span>${c.code} (${currentPos + 1}/${filteredIdx.length})</span>
+    <span class="tag ${c.target_kind}">Proposed: ${symName}</span>
+    ${vBadge}
+    <span style="color:var(--muted);font-weight:500;">${c.region_label} · ${c.epoch_label} · score=${Number(c.score).toFixed(2)} · ${c.bucket_note || ""}</span>
+  `;
+  document.getElementById("f-ctx-lbl").textContent = `2. ${c.epoch_label} Context (~270 m)`;
+  document.getElementById("f-glyph").src = c.glyph_b64;
+  document.getElementById("f-ctx").src = c.ctx_b64;
+  document.getElementById("f-mod").src = c.mod_b64;
+  document.getElementById("f-ort").src = c.ort_b64 || c.mod_b64;
+  document.getElementById("focus-atlas-link").href = `/shrine_atlas.html#17/${c.lat}/${c.lon}`;
+
+  document.querySelectorAll(".vote-bar .vbtn").forEach(btn => {
+    const bv = btn.dataset.vote;
+    btn.className = "vbtn" + (v === bv ? ` active-${bv}` : "");
+  });
+}
+
+function renderGrid() {
+  const grid = document.getElementById("card-grid");
+  const activeCandIdx = filteredIdx[currentPos];
+  grid.innerHTML = filteredIdx.map((cIdx, posIdx) => {
+    const c = candidates[cIdx];
+    const v = votes[c.code];
+    const isPos = ["T", "M", "B", "K"].includes(v);
+    const cls = [
+      "gcard",
+      cIdx === activeCandIdx ? "current" : "",
+      isPos ? "voted-pos" : (v === "N" ? "voted-N" : (v === "U" ? "voted-U" : ""))
+    ].filter(Boolean).join(" ");
+    const vShort = v ? VOTE_LABELS[v]?.text.split(" ")[0] + " " + v : c.bucket_note || "";
+    return `
+      <div class="${cls}" data-pos="${posIdx}">
+        <div class="gcard-top">
+          <strong>${c.code} · ${{torii:"⛩",manji:"卍",bun:"文",mine:"⛏"}[c.target_kind] || ""} ${c.region_short}</strong>
+          <span>${vShort}</span>
+        </div>
+        <div class="gcard-imgs">
+          <img src="${c.glyph_b64}" alt="${c.code} glyph" loading="lazy" />
+          <img src="${c.mod_b64}" alt="${c.code} modern" loading="lazy" />
+        </div>
+        <div class="gcard-quick">
+          <button type="button" data-qvote="T" class="${v==='T'?'sel-pos':''}" title="Confirm Shrine (⛩)">⛩</button>
+          <button type="button" data-qvote="M" class="${v==='M'?'sel-pos':''}" title="Confirm Temple (卍)">卍</button>
+          <button type="button" data-qvote="B" class="${v==='B'?'sel-pos':''}" title="Confirm School (文)">文</button>
+          <button type="button" data-qvote="K" class="${v==='K'?'sel-pos':''}" title="Confirm Mine (⛏)">⛏</button>
+          <button type="button" data-qvote="N" class="${v==='N'?'sel-N':''}" title="Reject (Not Symbol)">✕</button>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  grid.querySelectorAll(".gcard").forEach(cardEl => {
+    const pos = Number(cardEl.dataset.pos);
+    cardEl.addEventListener("click", (ev) => {
+      const qbtn = ev.target.closest("button[data-qvote]");
+      if (qbtn) {
+        ev.stopPropagation();
+        currentPos = pos;
+        castVote(qbtn.dataset.qvote, false);
+        return;
+      }
+      currentPos = pos;
+      renderFocus();
+      renderGrid();
+    });
+  });
+}
+
+function renderAll(keepCode = null) {
+  updateProgressPill();
+  applyFilters(keepCode);
+  renderFocus();
+  renderGrid();
+}
+
+function castVote(v, allowAutoAdvance = true) {
+  if (!filteredIdx.length) return;
+  const c = candidates[filteredIdx[currentPos]];
+  if (votes[c.code] === v) {
+    delete votes[c.code];
+  } else {
+    votes[c.code] = v;
+  }
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(votes));
+  persistVoteToDisk(c, votes[c.code] || "");
+
+  const autoAdv = allowAutoAdvance && document.getElementById("chk-autoadvance").checked && votes[c.code];
+  const fs = document.getElementById("flt-status").value;
+  if (autoAdv && fs !== "unvoted" && currentPos + 1 < filteredIdx.length) {
+    currentPos += 1;
+  }
+  renderAll();
+}
+
+document.querySelectorAll(".vote-bar .vbtn").forEach(btn => {
+  btn.addEventListener("click", () => castVote(btn.dataset.vote, true));
+});
+document.getElementById("btn-prev").addEventListener("click", () => {
+  if (currentPos > 0) { currentPos -= 1; renderFocus(); renderGrid(); }
+});
+document.getElementById("btn-next").addEventListener("click", () => {
+  if (currentPos + 1 < filteredIdx.length) { currentPos += 1; renderFocus(); renderGrid(); }
+});
+document.getElementById("btn-next-unvoted").addEventListener("click", () => {
+  const nxt = filteredIdx.findIndex((cIdx, p) => p > currentPos && !votes[candidates[cIdx].code]);
+  const anyUnv = nxt >= 0 ? nxt : filteredIdx.findIndex(cIdx => !votes[candidates[cIdx].code]);
+  if (anyUnv >= 0) { currentPos = anyUnv; renderFocus(); renderGrid(); }
+});
+document.getElementById("btn-copy-str").addEventListener("click", async () => {
+  const s = "SYM_R3_V1:" + candidates.map(c => votes[c.code] || ".").join("");
+  await navigator.clipboard.writeText(s);
+  setSyncState(`✓ Copied ${s.slice(0, 26)}... (${Object.keys(votes).length} votes) to clipboard!`);
+});
+["flt-kind", "flt-status", "flt-region"].forEach(id => {
+  document.getElementById(id).addEventListener("change", () => { currentPos = 0; renderAll(); });
+});
+
+window.addEventListener("keydown", (ev) => {
+  if (["INPUT", "SELECT", "TEXTAREA"].includes(ev.target.tagName)) return;
+  const k = ev.key.toUpperCase();
+  if (k === "T" || k === "1") { ev.preventDefault(); castVote("T", true); }
+  else if (k === "M" || k === "2") { ev.preventDefault(); castVote("M", true); }
+  else if (k === "B" || k === "3") { ev.preventDefault(); castVote("B", true); }
+  else if (k === "K" || k === "4") { ev.preventDefault(); castVote("K", true); }
+  else if (k === "N" || k === "5") { ev.preventDefault(); castVote("N", true); }
+  else if (k === "U" || k === "6") { ev.preventDefault(); castVote("U", true); }
+  else if (ev.key === "ArrowRight" || k === "D") { if (currentPos + 1 < filteredIdx.length) { currentPos += 1; renderFocus(); renderGrid(); } }
+  else if (ev.key === "ArrowLeft" || k === "A") { if (currentPos > 0) { currentPos -= 1; renderFocus(); renderGrid(); } }
+  else if (ev.key === " ") { ev.preventDefault(); document.getElementById("btn-next-unvoted").click(); }
+});
+
+async function init() {
+  // Sync server votes first so disk & browser match 100%
+  try {
+    const apiRes = await fetch("/api/dataset");
+    if (apiRes.ok) {
+      const apiJs = await apiRes.json();
+      renderDatasetSummary(apiJs.summary);
+      const srvVotes = apiJs.r3_votes || {};
+      let pushBatch = [];
+      for (const [code, entry] of Object.entries(srvVotes)) {
+        const v = typeof entry === "object" ? entry.vote : entry;
+        if (v) votes[code] = v;
+      }
+      for (const [code, v] of Object.entries(votes)) {
+        if (!srvVotes[code] && v) pushBatch.push({ source: "r3", code, vote: v });
+      }
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(votes));
+      if (pushBatch.length) {
+        await fetch("/api/vote_batch", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ votes: pushBatch })
+        });
+      }
+    }
+  } catch (_) {
+    setSyncState("● Offline fallback mode (localStorage active)", "offline");
+  }
+
+  // Load Round-3 candidates (fall back gracefully to Round-2 if still generating)
+  let candUrl = `/data/symbol_r3_candidates.json?t=${Date.now()}`;
+  let r = await fetch(candUrl);
+  if (!r.ok) r = await fetch(`/data/symbol_r2_candidates.json?t=${Date.now()}`);
+  if (r.ok) {
+    const data = await r.json();
+    candidates = data.candidates || [];
+    const regs = [...new Set(candidates.map(c => c.region_short).filter(Boolean))];
+    const regSel = document.getElementById("flt-region");
+    regs.forEach(rg => {
+      const opt = document.createElement("option");
+      opt.value = rg;
+      opt.textContent = rg;
+      regSel.appendChild(opt);
+    });
+    renderAll();
+  }
+  await refreshConfirmedTable();
+}
+
+init();
+</script>
+</body>
+</html>

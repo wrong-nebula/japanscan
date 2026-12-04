@@ -1,0 +1,444 @@
+{
+  "schema": "palimpsest_multimodal_r7_eval_v1",
+  "dataset_summary": {
+    "total_examples": 759,
+    "pure_human_examples": 627,
+    "wide_area_hard_negatives_mm5_plus_mm6": 83,
+    "verified_aux_positives": 49,
+    "spatial_clusters_100m": 688,
+    "positives_by_class": {
+      "shrine_torii": 77,
+      "temple_manji": 43,
+      "school_bun": 49,
+      "mine_quarry": 91,
+      "castle_ruin": 51,
+      "burial_mound": 50
+    }
+  },
+  "learned_modality_gate_map_weights_by_class": {
+    "shrine_torii": 0.9997,
+    "temple_manji": 0.9996,
+    "school_bun": 0.9991,
+    "mine_quarry": 0.9912,
+    "castle_ruin": 0.0068,
+    "burial_mound": 0.0194
+  },
+  "ablation_5fold_spatial_cv_r7_expanded": {
+    "1_branch_a_map_only": {
+      "macro_roc_auc": 0.9508,
+      "macro_pr_auc": 0.7105,
+      "macro_best_f1": 0.7458,
+      "any_site_vs_hard_neg_roc_auc": 0.8616,
+      "any_site_vs_hard_neg_pr_auc": 0.7875,
+      "per_class": {
+        "shrine_torii": {
+          "positives": 77,
+          "evaluated_n": 759,
+          "roc_auc": 0.9578,
+          "pr_auc": 0.8493,
+          "best_f1": 0.863,
+          "best_threshold": 0.5558
+        },
+        "temple_manji": {
+          "positives": 43,
+          "evaluated_n": 759,
+          "roc_auc": 0.9715,
+          "pr_auc": 0.8925,
+          "best_f1": 0.878,
+          "best_threshold": 0.6111
+        },
+        "school_bun": {
+          "positives": 49,
+          "evaluated_n": 759,
+          "roc_auc": 0.9952,
+          "pr_auc": 0.925,
+          "best_f1": 0.9495,
+          "best_threshold": 0.5441
+        },
+        "mine_quarry": {
+          "positives": 91,
+          "evaluated_n": 759,
+          "roc_auc": 0.992,
+          "pr_auc": 0.9283,
+          "best_f1": 0.9231,
+          "best_threshold": 0.5848
+        },
+        "castle_ruin": {
+          "positives": 51,
+          "evaluated_n": 754,
+          "roc_auc": 0.899,
+          "pr_auc": 0.356,
+          "best_f1": 0.4379,
+          "best_threshold": 0.2584
+        },
+        "burial_mound": {
+          "positives": 50,
+          "evaluated_n": 759,
+          "roc_auc": 0.8896,
+          "pr_auc": 0.3118,
+          "best_f1": 0.4234,
+          "best_threshold": 0.5464
+        }
+      }
+    },
+    "2_branch_b_1m_lidar_only": {
+      "macro_roc_auc": 0.8414,
+      "macro_pr_auc": 0.4921,
+      "macro_best_f1": 0.5228,
+      "any_site_vs_hard_neg_roc_auc": 0.7421,
+      "any_site_vs_hard_neg_pr_auc": 0.7366,
+      "per_class": {
+        "shrine_torii": {
+          "positives": 77,
+          "evaluated_n": 759,
+          "roc_auc": 0.7167,
+          "pr_auc": 0.2377,
+          "best_f1": 0.3358,
+          "best_threshold": 0.1461
+        },
+        "temple_manji": {
+          "positives": 43,
+          "evaluated_n": 759,
+          "roc_auc": 0.7253,
+          "pr_auc": 0.1442,
+          "best_f1": 0.242,
+          "best_threshold": 0.1155
+        },
+        "school_bun": {
+          "positives": 49,
+          "evaluated_n": 759,
+          "roc_auc": 0.7766,
+          "pr_auc": 0.3877,
+          "best_f1": 0.4286,
+          "best_threshold": 0.1444
+        },
+        "mine_quarry": {
+          "positives": 91,
+          "evaluated_n": 759,
+          "roc_auc": 0.8793,
+          "pr_auc": 0.5151,
+          "best_f1": 0.5327,
+          "best_threshold": 0.3256
+        },
+        "castle_ruin": {
+          "positives": 51,
+          "evaluated_n": 754,
+          "roc_auc": 0.9795,
+          "pr_auc": 0.8019,
+          "best_f1": 0.7677,
+          "best_threshold": 0.6633
+        },
+        "burial_mound": {
+          "positives": 50,
+          "evaluated_n": 759,
+          "roc_auc": 0.9712,
+          "pr_auc": 0.8661,
+          "best_f1": 0.8298,
+          "best_threshold": 0.4953
+        }
+      }
+    },
+    "3_dual_branch_neural_only": {
+      "macro_roc_auc": 0.9743,
+      "macro_pr_auc": 0.8686,
+      "macro_best_f1": 0.863,
+      "any_site_vs_hard_neg_roc_auc": 0.9385,
+      "any_site_vs_hard_neg_pr_auc": 0.9058,
+      "per_class": {
+        "shrine_torii": {
+          "positives": 77,
+          "evaluated_n": 759,
+          "roc_auc": 0.9453,
+          "pr_auc": 0.7648,
+          "best_f1": 0.8188,
+          "best_threshold": 0.9128
+        },
+        "temple_manji": {
+          "positives": 43,
+          "evaluated_n": 759,
+          "roc_auc": 0.9668,
+          "pr_auc": 0.873,
+          "best_f1": 0.8667,
+          "best_threshold": 0.8353
+        },
+        "school_bun": {
+          "positives": 49,
+          "evaluated_n": 759,
+          "roc_auc": 0.998,
+          "pr_auc": 0.9763,
+          "best_f1": 0.9388,
+          "best_threshold": 0.9713
+        },
+        "mine_quarry": {
+          "positives": 91,
+          "evaluated_n": 759,
+          "roc_auc": 0.996,
+          "pr_auc": 0.9645,
+          "best_f1": 0.9399,
+          "best_threshold": 0.9358
+        },
+        "castle_ruin": {
+          "positives": 51,
+          "evaluated_n": 754,
+          "roc_auc": 0.9697,
+          "pr_auc": 0.7503,
+          "best_f1": 0.7826,
+          "best_threshold": 0.731
+        },
+        "burial_mound": {
+          "positives": 50,
+          "evaluated_n": 759,
+          "roc_auc": 0.9701,
+          "pr_auc": 0.8825,
+          "best_f1": 0.8315,
+          "best_threshold": 0.9277
+        }
+      }
+    },
+    "4_proposed_r7_modality_aware_dual_branch": {
+      "macro_roc_auc": 0.9783,
+      "macro_pr_auc": 0.8876,
+      "macro_best_f1": 0.8688,
+      "any_site_vs_hard_neg_roc_auc": 0.9325,
+      "any_site_vs_hard_neg_pr_auc": 0.9077,
+      "per_class": {
+        "shrine_torii": {
+          "positives": 77,
+          "evaluated_n": 759,
+          "roc_auc": 0.957,
+          "pr_auc": 0.8476,
+          "best_f1": 0.863,
+          "best_threshold": 0.4531
+        },
+        "temple_manji": {
+          "positives": 43,
+          "evaluated_n": 759,
+          "roc_auc": 0.9657,
+          "pr_auc": 0.8873,
+          "best_f1": 0.878,
+          "best_threshold": 0.4804
+        },
+        "school_bun": {
+          "positives": 49,
+          "evaluated_n": 759,
+          "roc_auc": 0.9961,
+          "pr_auc": 0.9308,
+          "best_f1": 0.9167,
+          "best_threshold": 0.5073
+        },
+        "mine_quarry": {
+          "positives": 91,
+          "evaluated_n": 759,
+          "roc_auc": 0.9969,
+          "pr_auc": 0.9783,
+          "best_f1": 0.929,
+          "best_threshold": 0.5083
+        },
+        "castle_ruin": {
+          "positives": 51,
+          "evaluated_n": 754,
+          "roc_auc": 0.9813,
+          "pr_auc": 0.8115,
+          "best_f1": 0.7872,
+          "best_threshold": 0.7384
+        },
+        "burial_mound": {
+          "positives": 50,
+          "evaluated_n": 759,
+          "roc_auc": 0.973,
+          "pr_auc": 0.8701,
+          "best_f1": 0.8387,
+          "best_threshold": 0.5629
+        }
+      }
+    }
+  },
+  "strict_human_benchmark_oof": {
+    "macro_roc_auc": 0.9823,
+    "macro_pr_auc": 0.8906,
+    "macro_best_f1": 0.889,
+    "any_site_vs_hard_neg_roc_auc": 0.9605,
+    "any_site_vs_hard_neg_pr_auc": 0.9439,
+    "per_class": {
+      "shrine_torii": {
+        "positives": 70,
+        "evaluated_n": 627,
+        "roc_auc": 0.975,
+        "pr_auc": 0.9406,
+        "best_f1": 0.9323,
+        "best_threshold": 0.4531
+      },
+      "temple_manji": {
+        "positives": 41,
+        "evaluated_n": 627,
+        "roc_auc": 0.965,
+        "pr_auc": 0.9376,
+        "best_f1": 0.9136,
+        "best_threshold": 0.3764
+      },
+      "school_bun": {
+        "positives": 49,
+        "evaluated_n": 627,
+        "roc_auc": 0.9969,
+        "pr_auc": 0.9754,
+        "best_f1": 0.9263,
+        "best_threshold": 0.5073
+      },
+      "mine_quarry": {
+        "positives": 79,
+        "evaluated_n": 627,
+        "roc_auc": 0.9992,
+        "pr_auc": 0.9947,
+        "best_f1": 0.9689,
+        "best_threshold": 0.4668
+      },
+      "castle_ruin": {
+        "positives": 21,
+        "evaluated_n": 622,
+        "roc_auc": 0.9755,
+        "pr_auc": 0.5731,
+        "best_f1": 0.7111,
+        "best_threshold": 0.4693
+      },
+      "burial_mound": {
+        "positives": 49,
+        "evaluated_n": 627,
+        "roc_auc": 0.9822,
+        "pr_auc": 0.9224,
+        "best_f1": 0.8817,
+        "best_threshold": 0.3913
+      }
+    }
+  },
+  "wide_area_fp_suppression_oof": {
+    "suppressed_at_sweep_threshold": 69,
+    "suppressed_at_p50": 59,
+    "total_wide_area_fps": 83,
+    "suppression_rate_sweep_threshold": 0.8313,
+    "suppression_rate_p50": 0.7108,
+    "by_original_fp_class": {
+      "mine_quarry": "14/14",
+      "school_bun": "1/2",
+      "shrine_torii": "4/5",
+      "burial_mound": "32/35",
+      "castle_ruin": "14/23",
+      "temple_manji": "4/4"
+    }
+  },
+  "meta_calibrator_weights": {
+    "shrine_torii": {
+      "mode": "nested_simplex_modality_routing_v7",
+      "components": [
+        "nn_fused",
+        "nn_map",
+        "nn_lidar",
+        "tab_map",
+        "tab_lidar",
+        "tab_joint"
+      ],
+      "weights": [
+        0.332,
+        0.03,
+        0.0,
+        0.32,
+        0.03,
+        0.288
+      ]
+    },
+    "temple_manji": {
+      "mode": "nested_simplex_modality_routing_v7",
+      "components": [
+        "nn_fused",
+        "nn_map",
+        "nn_lidar",
+        "tab_map",
+        "tab_lidar",
+        "tab_joint"
+      ],
+      "weights": [
+        0.326,
+        0.04,
+        0.0,
+        0.31,
+        0.04,
+        0.284
+      ]
+    },
+    "school_bun": {
+      "mode": "nested_simplex_modality_routing_v7",
+      "components": [
+        "nn_fused",
+        "nn_map",
+        "nn_lidar",
+        "tab_map",
+        "tab_lidar",
+        "tab_joint"
+      ],
+      "weights": [
+        0.39,
+        0.04,
+        0.0,
+        0.31,
+        0.0,
+        0.26
+      ]
+    },
+    "mine_quarry": {
+      "mode": "nested_simplex_modality_routing_v7",
+      "components": [
+        "nn_fused",
+        "nn_map",
+        "nn_lidar",
+        "tab_map",
+        "tab_lidar",
+        "tab_joint"
+      ],
+      "weights": [
+        0.376,
+        0.056,
+        0.0,
+        0.32,
+        0.0,
+        0.248
+      ]
+    },
+    "castle_ruin": {
+      "mode": "nested_simplex_modality_routing_v7",
+      "components": [
+        "nn_fused",
+        "nn_map",
+        "nn_lidar",
+        "tab_map",
+        "tab_lidar",
+        "tab_joint"
+      ],
+      "weights": [
+        0.178,
+        0.0,
+        0.308,
+        0.0,
+        0.452,
+        0.062
+      ]
+    },
+    "burial_mound": {
+      "mode": "nested_simplex_modality_routing_v7",
+      "components": [
+        "nn_fused",
+        "nn_map",
+        "nn_lidar",
+        "tab_map",
+        "tab_lidar",
+        "tab_joint"
+      ],
+      "weights": [
+        0.216,
+        0.0,
+        0.344,
+        0.0,
+        0.38,
+        0.06
+      ]
+    }
+  }
+}

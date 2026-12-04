@@ -1,0 +1,77 @@
+{
+  "votes_by_code": {
+    "W2-029": {
+      "vote": "U",
+      "lat": 33.617944,
+      "lon": 130.543149,
+      "target_kind": "castle",
+      "sub_tier": "Wave2_Kasuya_ClosedMound",
+      "site_name": "篠栗町大字篠栗・樹林下 8方位完全閉合マウンド(古墳/山城主郭)候補",
+      "region_folder": "fukuoka",
+      "region_short": "Kasuya-W2",
+      "epoch": "01",
+      "updated_utc": "2026-11-28T06:51:24Z"
+    },
+    "W2-030": {
+      "vote": "U",
+      "lat": 33.629397,
+      "lon": 130.533364,
+      "target_kind": "mound",
+      "sub_tier": "Wave2_Kasuya_ClosedMound",
+      "site_name": "篠栗町大字高田・樹林下 8方位完全閉合マウンド(古墳/山城主郭)候補",
+      "region_folder": "fukuoka",
+      "region_short": "Kasuya-W2",
+      "epoch": "01",
+      "updated_utc": "2026-11-28T06:51:26Z"
+    },
+    "W2-002": {
+      "vote": "U",
+      "lat": 33.814003,
+      "lon": 130.661963,
+      "target_kind": "mound",
+      "sub_tier": "Wave2_Onga_SubCanopyMound",
+      "site_name": "鞍手町大字古門・竹林・樹林下 独立丘陵マウンド候補",
+      "region_folder": "fukuoka",
+      "region_short": "Chikuhō-W2",
+      "epoch": "01",
+      "updated_utc": "2026-11-28T06:51:27Z"
+    },
+    "W2-003": {
+      "vote": "U",
+      "lat": 33.778803,
+      "lon": 130.643764,
+      "target_kind": "mound",
+      "sub_tier": "Wave2_Onga_SubCanopyMound",
+      "site_name": "宮若市倉久・竹林・樹林下 独立丘陵マウンド候補",
+      "region_folder": "fukuoka",
+      "region_short": "Chikuhō-W2",
+      "epoch": "01",
+      "updated_utc": "2026-11-28T06:51:29Z"
+    },
+    "W2-004": {
+      "vote": "U",
+      "lat": 33.78134,
+      "lon": 130.696236,
+      "target_kind": "mound",
+      "sub_tier": "Wave2_Onga_SubCanopyMound",
+      "site_name": "鞍手町大字中山・竹林・樹林下 独立丘陵マウンド候補",
+      "region_folder": "fukuoka",
+      "region_short": "Chikuhō-W2",
+      "epoch": "01",
+      "updated_utc": "2026-11-28T06:51:31Z"
+    },
+    "W2-006": {
+      "vote": "U",
+      "lat": 33.785403,
+      "lon": 130.693383,
+      "target_kind": "mound",
+      "sub_tier": "Wave2_Onga_SubCanopyMound",
+      "site_name": "鞍手町大字中山・竹林・樹林下 独立丘陵マウンド候補",
+      "region_folder": "fukuoka",
+      "region_short": "Chikuhō-W2",
+      "epoch": "01",
+      "updated_utc": "2026-11-28T06:51:32Z"
+    }
+  },
+  "updated_utc": "2026-11-28T06:51:56Z"
+}

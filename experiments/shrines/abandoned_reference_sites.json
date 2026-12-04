@@ -1,0 +1,1251 @@
+[
+  {
+    "id": "C1_Kyoto_Higashiyama_Inari",
+    "status": "confirmed",
+    "lat": 34.9749674690983,
+    "lon": 135.77925624993142,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 68.7,
+    "bg_slope_deg": 18.3,
+    "pad_min_slope_deg": 6.6,
+    "hist_rasters": [
+      "ort_USA10",
+      "ort_old10",
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": true,
+    "modern_gsi_stone_stairs_85m": 2,
+    "modern_gsi_bldg_30m": 29,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 2.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 2.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 11.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 11.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 15.9,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 15.9,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 16.4,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 16.4,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 16.4,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 16.4,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "C2_Chiba_Chosei_Mobara",
+    "status": "confirmed",
+    "lat": 35.47639080009615,
+    "lon": 140.38560465456507,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 2.05,
+    "bg_slope_deg": 1.6,
+    "pad_min_slope_deg": 0.2,
+    "hist_rasters": [
+      "ort_old10",
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": true,
+    "modern_gsi_stone_stairs_85m": 0,
+    "modern_gsi_bldg_30m": 6,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 4.3,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 4.3,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 5.7,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3102,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 5.7,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3102,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 9.8,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201,
+          "orgMapSc": 2500
+        }
+      },
+      {
+        "dist_m": 10.4,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2221,
+          "orgMapSc": 2500
+        }
+      },
+      {
+        "dist_m": 10.4,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2221,
+          "orgMapSc": 2500
+        }
+      },
+      {
+        "dist_m": 10.6,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 10.6,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 11.2,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "C3_Hiroshima_Hatsukaichi",
+    "status": "confirmed",
+    "lat": 34.338972222222225,
+    "lon": 132.02619444444446,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 581.43,
+    "bg_slope_deg": 38.8,
+    "pad_min_slope_deg": 0.3,
+    "hist_rasters": [
+      "ort_old10",
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": true,
+    "modern_gsi_stone_stairs_85m": 0,
+    "modern_gsi_bldg_30m": 2,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 8.2,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 8.2,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 37.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 37.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 37.9,
+        "layer": "symbol",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3231
+        }
+      },
+      {
+        "dist_m": 47.9,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2721,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 0
+        }
+      },
+      {
+        "dist_m": 65.8,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 70.9,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 1,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 75.9,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 76.3,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 1,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "C4_Ibaraki_Hitachinaka",
+    "status": "confirmed",
+    "lat": 36.46798,
+    "lon": 140.58891,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 21.81,
+    "bg_slope_deg": 1.0,
+    "pad_min_slope_deg": 0.4,
+    "hist_rasters": [
+      "ort_old10",
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": true,
+    "modern_gsi_stone_stairs_85m": 0,
+    "modern_gsi_bldg_30m": 6,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 1.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 1.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 10.5,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 10.5,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 13.6,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 16.4,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 1,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 18.8,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 23.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 23.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 26.6,
+        "layer": "symbol",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3231
+        }
+      }
+    ]
+  },
+  {
+    "id": "C5_Chiba_Katori",
+    "status": "confirmed",
+    "lat": 35.8896,
+    "lon": 140.43085,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 25.47,
+    "bg_slope_deg": 26.9,
+    "pad_min_slope_deg": 27.6,
+    "hist_rasters": [
+      "ort_old10",
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": true,
+    "modern_gsi_stone_stairs_85m": 0,
+    "modern_gsi_bldg_30m": 4,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 8.6,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 8.6,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 10.6,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2221
+        }
+      },
+      {
+        "dist_m": 16.6,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 18.4,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 20.1,
+        "layer": "symbol",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3231
+        }
+      },
+      {
+        "dist_m": 20.6,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 25.7,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 27.2,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 27.2,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "V1_Kyoto_Fushimi_Daigo",
+    "status": "to_verify",
+    "lat": 34.95157,
+    "lon": 135.79226,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 164.18,
+    "bg_slope_deg": 17.5,
+    "pad_min_slope_deg": 11.0,
+    "hist_rasters": [
+      "ort_USA10",
+      "ort_old10",
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": true,
+    "modern_gsi_stone_stairs_85m": 0,
+    "modern_gsi_bldg_30m": 8,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 6.8,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 6.8,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 11.7,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 11.7,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 15.0,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2221
+        }
+      },
+      {
+        "dist_m": 15.8,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2711,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 22.2,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 22.2,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 28.6,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 28.6,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "V2_Ibaraki_Inashiki_Katori",
+    "status": "to_verify",
+    "lat": 35.90331,
+    "lon": 140.40126,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 6.8,
+    "bg_slope_deg": 17.9,
+    "pad_min_slope_deg": 7.3,
+    "hist_rasters": [
+      "ort_old10",
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": false,
+    "modern_gsi_stone_stairs_85m": 0,
+    "modern_gsi_bldg_30m": 6,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 6.6,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 10.1,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 10.1,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 10.1,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 10.6,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 17.4,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 17.4,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 21.3,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 21.3,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 24.0,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "V3_Yamaguchi_Ube",
+    "status": "to_verify",
+    "lat": 34.03435,
+    "lon": 131.26879,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 20.0,
+    "bg_slope_deg": 39.0,
+    "pad_min_slope_deg": 28.8,
+    "hist_rasters": [
+      "ort_old10",
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": false,
+    "modern_gsi_stone_stairs_85m": 0,
+    "modern_gsi_bldg_30m": 0,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 10.5,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2721,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 0
+        }
+      },
+      {
+        "dist_m": 10.5,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 10.5,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2721,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 0
+        }
+      },
+      {
+        "dist_m": 15.6,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 16.0,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 16.0,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 16.3,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 35.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 35.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 40.8,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "V4_Akita_Kazuno_Kosaka",
+    "status": "to_verify",
+    "lat": 40.33951,
+    "lon": 140.75154,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 258.15,
+    "bg_slope_deg": 30.4,
+    "pad_min_slope_deg": 1.2,
+    "hist_rasters": [
+      "ort_old10",
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": true,
+    "modern_gsi_stone_stairs_85m": 1,
+    "modern_gsi_bldg_30m": 6,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 1.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 1.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 13.5,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2221
+        }
+      },
+      {
+        "dist_m": 14.5,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 14.5,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 15.2,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2711,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 15.3,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 15.3,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 23.5,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2731,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 30.4,
+        "layer": "symbol",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3231
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5_Akita_Kazuno_Hachimantai",
+    "status": "to_verify",
+    "lat": 40.13979,
+    "lon": 140.80859,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 178.59,
+    "bg_slope_deg": 34.7,
+    "pad_min_slope_deg": 20.0,
+    "hist_rasters": [
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": false,
+    "modern_gsi_stone_stairs_85m": 0,
+    "modern_gsi_bldg_30m": 4,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 2.3,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3102,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 2.3,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 3102,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 6.7,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 6.7,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 6.7,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 0,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 0
+        }
+      },
+      {
+        "dist_m": 7.0,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 9.7,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 13.8,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 14.0,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2201
+        }
+      },
+      {
+        "dist_m": 18.2,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "2500",
+          "ftCode": 2701,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 2,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "V6_Kumamoto_Aso_Takamori",
+    "status": "to_verify",
+    "lat": 32.8538,
+    "lon": 131.1585,
+    "dem_src": "dem5a_png@z15",
+    "z_m": 742.62,
+    "bg_slope_deg": 25.4,
+    "pad_min_slope_deg": 14.2,
+    "hist_rasters": [
+      "gazo1"
+    ],
+    "modern_gsi_has_3231": false,
+    "modern_gsi_stone_stairs_85m": 1,
+    "modern_gsi_bldg_30m": 2,
+    "near_gsi_vectors": [
+      {
+        "dist_m": 2.2,
+        "layer": "label",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 100,
+          "annoCtg": 661,
+          "knj": "熊野座神社",
+          "kana": "くまのざじんじゃ",
+          "arrng": 3,
+          "arrngAgl": 0
+        }
+      },
+      {
+        "dist_m": 3.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 3.9,
+        "layer": "building",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 3101,
+          "lvOrder": 0
+        }
+      },
+      {
+        "dist_m": 24.0,
+        "layer": "road",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 2731,
+          "rdCtg": 2,
+          "lvOrder": 0,
+          "rnkWidth": 1,
+          "tollSect": 0,
+          "medSect": 0,
+          "motorway": 9
+        }
+      },
+      {
+        "dist_m": 61.1,
+        "layer": "symbol",
+        "props": {
+          "orgGILvl": "25000",
+          "ftCode": 6322
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Palimpsest — 100 Torii (⛩) Rapid Voter</title>
+<style>
+  :root {
+    --bg: #0f1210;
+    --panel: #171c19;
+    --panel-hi: #202723;
+    --border: #2c3630;
+    --text: #eceee9;
+    --muted: #9aa59d;
+    --yes: #25b865;
+    --no: #e04f44;
+    --unsure: #d99b26;
+    --accent: #56a8f5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.4;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(15, 18, 16, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand h1 {
+    font-size: 16px;
+    margin: 0;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+  }
+  .stats {
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+    align-items: center;
+  }
+  .pill {
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+  }
+  .pill.yes { border-color: rgba(37, 184, 101, 0.5); color: #7be6a6; }
+  .pill.no { border-color: rgba(224, 79, 68, 0.5); color: #ff9c94; }
+  .pill.unsure { border-color: rgba(217, 155, 38, 0.5); color: #ffd479; }
+  .toolbar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  button {
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: var(--panel-hi);
+    color: var(--text);
+    padding: 7px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: transform 0.06s ease, background 0.12s ease, border-color 0.12s ease;
+  }
+  button:hover { border-color: #4d5d53; background: #27302b; }
+  button:active { transform: scale(0.98); }
+  button.primary { background: #215a96; border-color: #3a7ec4; color: #fff; }
+  button.primary:hover { background: #286cb3; }
+  .progress-track {
+    width: 100%;
+    height: 4px;
+    background: #1d2420;
+  }
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--yes), var(--accent));
+    width: 0%;
+    transition: width 0.15s ease;
+  }
+  main {
+    max-width: 1260px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .focus-box {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 24px;
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 22px;
+    align-items: center;
+  }
+  @media (max-width: 860px) {
+    .focus-box { grid-template-columns: 1fr; }
+  }
+  .panels {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  .img-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+  .img-col span {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .img-glyph {
+    width: 176px;
+    height: 176px;
+    image-rendering: pixelated;
+    border-radius: 8px;
+    border: 2px solid #3c4a42;
+    background: #f5f2e9;
+  }
+  .img-ctx {
+    width: 176px;
+    height: 176px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: #f5f2e9;
+  }
+  .vote-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .meta-line {
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .meta-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 2px;
+  }
+  .big-btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 6px;
+  }
+  .btn-yes {
+    background: rgba(37, 184, 101, 0.16);
+    border-color: var(--yes);
+    color: #8bf0b3;
+    padding: 14px 12px;
+    font-size: 16px;
+  }
+  .btn-yes:hover, .btn-yes.active { background: var(--yes); color: #081a0f; }
+  .btn-no {
+    background: rgba(224, 79, 68, 0.16);
+    border-color: var(--no);
+    color: #ffa29b;
+    padding: 14px 12px;
+    font-size: 16px;
+  }
+  .btn-no:hover, .btn-no.active { background: var(--no); color: #fff; }
+  .btn-unsure {
+    background: rgba(217, 155, 38, 0.14);
+    border-color: var(--unsure);
+    color: #ffd884;
+    padding: 9px;
+    font-size: 13px;
+  }
+  .btn-unsure:hover, .btn-unsure.active { background: var(--unsure); color: #1b1202; }
+  .guide {
+    background: #131815;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .guide b { color: var(--text); }
+  .export-drawer {
+    display: none;
+    background: #141e28;
+    border: 1px solid #315a85;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+  }
+  .export-drawer.open { display: block; }
+  .export-drawer textarea {
+    width: 100%;
+    height: 58px;
+    margin-top: 8px;
+    background: #0c1117;
+    color: #bfe0ff;
+    border: 1px solid #2b4969;
+    border-radius: 6px;
+    padding: 8px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px;
+  }
+  .grid-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(154px, 1fr));
+    gap: 10px;
+  }
+  .card {
+    background: var(--panel);
+    border: 2px solid var(--border);
+    border-radius: 9px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    transition: border-color 0.1s ease;
+  }
+  .card.current { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .card.v-Y { border-color: var(--yes); background: rgba(37, 184, 101, 0.08); }
+  .card.v-N { border-color: var(--no); background: rgba(224, 79, 68, 0.07); }
+  .card.v-U { border-color: var(--unsure); background: rgba(217, 155, 38, 0.08); }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .card img {
+    width: 100%;
+    aspect-ratio: 1;
+    image-rendering: pixelated;
+    border-radius: 5px;
+    background: #f5f2e9;
+  }
+  .card-btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr 30px;
+    gap: 4px;
+  }
+  .card-btns button {
+    padding: 4px 0;
+    font-size: 11px;
+    border-radius: 5px;
+  }
+  .card.v-Y .mini-y { background: var(--yes); color: #07190e; border-color: var(--yes); }
+  .card.v-N .mini-n { background: var(--no); color: #fff; border-color: var(--no); }
+  .card.v-U .mini-u { background: var(--unsure); color: #191100; border-color: var(--unsure); }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>⛩ Pre-WWII Torii Active-Learning Voter (100 Patches)</h1>
+    <div class="stats">
+      <span class="pill" id="stProgress">0 / 100 voted</span>
+      <span class="pill yes" id="stYes">Yes: 0</span>
+      <span class="pill no" id="stNo">No: 0</span>
+      <span class="pill unsure" id="stUnsure">?: 0</span>
+    </div>
+  </div>
+  <div class="toolbar">
+    <button id="btnPrev" title="Left / Backspace">← Prev</button>
+    <button id="btnNext" title="Right">Next →</button>
+    <button class="primary" id="btnCopy">Copy Vote Code for Chat</button>
+    <button id="btnDownload">Download JSON</button>
+    <button id="btnReset">Reset</button>
+  </div>
+</header>
+<div class="progress-track"><div class="progress-bar" id="progBar"></div></div>
+
+<main>
+  <div class="export-drawer" id="exportDrawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+      <strong id="copyMsg">Copied! Paste this compact line directly into chat so I can train the supervised ⛩ detector:</strong>
+      <button onclick="document.getElementById('exportDrawer').classList.remove('open')">Close</button>
+    </div>
+    <textarea id="exportText" readonly onclick="this.select()"></textarea>
+  </div>
+
+  <section class="focus-box">
+    <div class="panels">
+      <div class="img-col">
+        <img id="fGlyph" class="img-glyph" alt="Zoomed glyph" />
+        <span>4× Crisp Glyph (center of red ticks)</span>
+      </div>
+      <div class="img-col">
+        <img id="fCtx" class="img-ctx" alt="Historical context" />
+        <span id="fEpochLbl">Historical Map Context</span>
+      </div>
+      <div class="img-col">
+        <img id="fMod" class="img-ctx" alt="Modern GSI" />
+        <span>Modern GSI 2026 (same spot)</span>
+      </div>
+    </div>
+
+    <div class="vote-controls">
+      <div>
+        <div class="meta-title" id="fTitle">T001 / 100</div>
+        <div class="meta-line" id="fMeta">Loading...</div>
+      </div>
+      <div class="big-btns">
+        <button class="btn-yes" id="btnVoteY">✓ YES — ⛩ Torii (Y)</button>
+        <button class="btn-no" id="btnVoteN">✕ NO — Not ⛩ (N)</button>
+      </div>
+      <button class="btn-unsure" id="btnVoteU">? Unsure / Cut-off (U or Space)</button>
+      <div class="guide">
+        <b>Keyboard rapid-fire:</b> Press <b>Y</b> (Yes ⛩), <b>N</b> (No), or <b>U</b> (Unsure) to vote &amp; auto-advance.<br/>
+        <b>Tip:</b> Real ⛩ has overhanging double top bar + two open bottom legs. Vote <b>N</b> on <b>文</b> (school), <b>╨</b> (rice-paddy tick), <b>○</b> (orchard), buildings, or numbers.
+      </div>
+    </div>
+  </section>
+
+  <div class="grid-header">
+    <strong style="font-size:14px;">All 100 Candidates (click any card to inspect or toggle Y / N directly)</strong>
+    <span style="font-size:12px;color:var(--muted);">Auto-saved in browser localStorage</span>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<script src="data/torii_100_candidates.js"></script>
+<script>
+(function() {
+  const DATA = (window.TORII_100_DATA && window.TORII_100_DATA.candidates) || [];
+  const STORAGE_KEY = "palimpsest_torii_100_votes_v1";
+  let votes = {};
+  try { votes = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch (_) {}
+  let cur = 0;
+
+  const gridEl = document.getElementById("grid");
+  const cardEls = [];
+
+  function save() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(votes)); } catch (_) {}
+  }
+
+  function buildVoteString() {
+    const chars = DATA.map(c => votes[c.code] || ".").join("");
+    let y = 0, n = 0, u = 0;
+    for (const c of DATA) {
+      const v = votes[c.code];
+      if (v === "Y") y++; else if (v === "N") n++; else if (v === "U") u++;
+    }
+    return `TORII100_V1:${chars} (Y=${y},N=${n},U=${u})`;
+  }
+
+  function updateHeaderAndFocus() {
+    let y = 0, n = 0, u = 0;
+    DATA.forEach((c, idx) => {
+      const v = votes[c.code] || "";
+      if (v === "Y") y++; else if (v === "N") n++; else if (v === "U") u++;
+      const el = cardEls[idx];
+      if (el) {
+        el.className = "card" + (idx === cur ? " current" : "") + (v ? " v-" + v : "");
+      }
+    });
+    const done = y + n + u;
+    document.getElementById("stProgress").textContent = `${done} / ${DATA.length} voted`;
+    document.getElementById("stYes").textContent = `Yes: ${y}`;
+    document.getElementById("stNo").textContent = `No: ${n}`;
+    document.getElementById("stUnsure").textContent = `?: ${u}`;
+    document.getElementById("progBar").style.width = DATA.length ? `${(done / DATA.length) * 100}%` : "0%";
+
+    const item = DATA[cur];
+    if (!item) return;
+    document.getElementById("fGlyph").src = item.glyph_b64;
+    document.getElementById("fCtx").src = item.ctx_b64;
+    document.getElementById("fMod").src = item.mod_b64;
+    document.getElementById("fEpochLbl").textContent = item.epoch_label;
+    document.getElementById("fTitle").textContent = `${item.code} (${cur + 1} / ${DATA.length})`;
+    document.getElementById("fMeta").textContent = `${item.epoch_label} · ${item.lat.toFixed(5)}, ${item.lon.toFixed(5)}`;
+    const cv = votes[item.code] || "";
+    document.getElementById("btnVoteY").classList.toggle("active", cv === "Y");
+    document.getElementById("btnVoteN").classList.toggle("active", cv === "N");
+    document.getElementById("btnVoteU").classList.toggle("active", cv === "U");
+    if (document.getElementById("exportDrawer").classList.contains("open")) {
+      document.getElementById("exportText").value = buildVoteString();
+    }
+  }
+
+  function castVote(idx, v, autoAdvance) {
+    const item = DATA[idx];
+    if (!item) return;
+    votes[item.code] = v;
+    save();
+    if (autoAdvance) {
+      // Jump to next unvoted if any, else next index
+      let nextIdx = -1;
+      for (let step = 1; step <= DATA.length; step++) {
+        const cand = (idx + step) % DATA.length;
+        if (!votes[DATA[cand].code]) { nextIdx = cand; break; }
+      }
+      if (nextIdx !== -1) cur = nextIdx;
+      else if (idx + 1 < DATA.length) cur = idx + 1;
+      else {
+        // All 100 voted! Automatically open the copy box!
+        const drawer = document.getElementById("exportDrawer");
+        drawer.classList.add("open");
+        document.getElementById("exportText").value = buildVoteString();
+      }
+    }
+    updateHeaderAndFocus();
+  }
+
+  DATA.forEach((c, idx) => {
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `
+      <div class="card-top"><span><b>${c.code}</b></span><span>${c.epoch}</span></div>
+      <img src="${c.glyph_b64}" alt="${c.code}" loading="lazy" />
+      <div class="card-btns">
+        <button class="mini-y" type="button">Yes</button>
+        <button class="mini-n" type="button">No</button>
+        <button class="mini-u" type="button">?</button>
+      </div>
+    `;
+    card.querySelector("img").addEventListener("click", () => {
+      cur = idx;
+      updateHeaderAndFocus();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    card.querySelector(".mini-y").addEventListener("click", (e) => { e.stopPropagation(); cur = idx; castVote(idx, "Y", false); });
+    card.querySelector(".mini-n").addEventListener("click", (e) => { e.stopPropagation(); cur = idx; castVote(idx, "N", false); });
+    card.querySelector(".mini-u").addEventListener("click", (e) => { e.stopPropagation(); cur = idx; castVote(idx, "U", false); });
+    gridEl.appendChild(card);
+    cardEls.push(card);
+  });
+
+  document.getElementById("btnVoteY").addEventListener("click", () => castVote(cur, "Y", true));
+  document.getElementById("btnVoteN").addEventListener("click", () => castVote(cur, "N", true));
+  document.getElementById("btnVoteU").addEventListener("click", () => castVote(cur, "U", true));
+  document.getElementById("btnPrev").addEventListener("click", () => { cur = (cur - 1 + DATA.length) % DATA.length; updateHeaderAndFocus(); });
+  document.getElementById("btnNext").addEventListener("click", () => { cur = (cur + 1) % DATA.length; updateHeaderAndFocus(); });
+
+  document.getElementById("btnCopy").addEventListener("click", async () => {
+    const codeStr = buildVoteString();
+    const drawer = document.getElementById("exportDrawer");
+    drawer.classList.add("open");
+    const ta = document.getElementById("exportText");
+    ta.value = codeStr;
+    ta.select();
+    try {
+      await navigator.clipboard.writeText(codeStr);
+      document.getElementById("copyMsg").textContent = "✓ Copied to clipboard! Paste this line directly into chat:";
+    } catch (_) {
+      document.getElementById("copyMsg").textContent = "Select & copy the line below and paste it into chat:";
+    }
+  });
+
+  document.getElementById("btnDownload").addEventListener("click", () => {
+    const payload = {
+      compact: buildVoteString(),
+      votes: DATA.map(c => ({
+        code: c.code,
+        vote: votes[c.code] || null,
+        epoch: c.epoch,
+        px: c.px,
+        py: c.py,
+        x_6676: c.x_6676,
+        y_6676: c.y_6676,
+        lat: c.lat,
+        lon: c.lon,
+        bucket: c.bucket
+      }))
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "torii_votes.json";
+    a.click();
+  });
+
+  document.getElementById("btnReset").addEventListener("click", () => {
+    if (confirm("Clear all votes?")) {
+      votes = {};
+      save();
+      cur = 0;
+      updateHeaderAndFocus();
+    }
+  });
+
+  window.addEventListener("keydown", (e) => {
+    if (e.target && (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT")) return;
+    const k = e.key.toLowerCase();
+    if (k === "y" || k === "1") { e.preventDefault(); castVote(cur, "Y", true); }
+    else if (k === "n" || k === "0") { e.preventDefault(); castVote(cur, "N", true); }
+    else if (k === "u" || k === " " || k === "?") { e.preventDefault(); castVote(cur, "U", true); }
+    else if (e.key === "ArrowLeft" || e.key === "Backspace") { e.preventDefault(); cur = (cur - 1 + DATA.length) % DATA.length; updateHeaderAndFocus(); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); cur = (cur + 1) % DATA.length; updateHeaderAndFocus(); }
+  });
+
+  updateHeaderAndFocus();
+})();
+</script>
+</body>
+</html>
