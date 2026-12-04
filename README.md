@@ -40,6 +40,16 @@ Each card pairs **`1 m` bare-earth airborne LiDAR shaded relief** (`dem1a_png@z1
 
 ---
 
+## Track T2 Steep-Ridge Mountain Castle Unlocks (8 Zero-Discovery Prefectures)
+
+Wave 5's `relief <= 17.5 m` flat-terrace gate skipped steep mountain ridges, leaving several forested prefectures with zero cataloged finds. Combining our new slope-aware **`t2_steep_yamajiro_v1`** detector (`experiments/shrines/t2_t3_detectors.py`) with **`precision_vetoes.py`** and the **Stage-1.5 5-panel VLM critic** (`experiments/shrines/stage15_vlm_critic.py`) across just `1,000` steep `1 m` cells (`t2-steep-p1` + `t2-steep-p2`) surfaced **`21` Stage-1.5-verified sub-canopy Sengoku mountain castles** across **8 previously zero-discovery prefectures** (**Kōchi `4`**, **Kyoto `4`**, **Tottori `4`**, **Akita `3`**, **Kagoshima `2`**, **Fukushima `2`**, **Aomori `1`**, **Mie `1`**; full exact coordinates in `data/output/t2_steep_yamajiro_stage15_discoveries.json`):
+
+![Track T2 Steep-Ridge Sub-Canopy Mountain Castle Unlocks](docs/figures/t2_steep_yamajiro_unlocks.jpg)
+
+*From top to bottom: Kōchi oval `honmaru` summit bailey (`1.34°` flat top, `+15 m` prominence), Kyoto polygonal *yamajiro* + lower terrace, Aomori northern Tōhoku *tate* (`館`) with deep NE *horikiri* trench, Akita multi-tiered *tate* baileys, Fukushima triangular promontory fort with laser-straight NW *horikiri* dry moat, and Tottori rectangular `432 m` *kuruwa* platform.*
+
+---
+
 ## Method & Pipeline Architecture
 
 ```mermaid
@@ -74,20 +84,25 @@ Evaluated with **5-fold `100 m` spatially-grouped cross-validation** (`982` exam
 - **Learned Modality Gate:** Automatically assigns `99.9–100%` map weight to symbol classes (`⛩`, `卍`, `文`, `⚒`) and `93.3–99.5%` bare-earth LiDAR weight to terrain classes (`∴ burial_mound`, `⛫ castle_ruin`).
 - **Wide-Area Hard-Negative Suppression:** **`213 / 232` (`91.8%`)** suppressed out-of-fold at sweep threshold (`100%` on `mine_quarry`, `shrine_torii`, `temple_manji`, `linear_earthwork`, `haison_industrial`, `school_bun`; `95.6%` on `burial_mound`; `72.2%` on `castle_ruin`).
 
+- **Round-11 (`R11`) Upgrade (`experiments/shrines/colab_outputs/multimodal_r11_eval_report.json`):** Trained on Colab T4 CUDA GPU across **`1,056` examples** (`658` pure human + `302` wide-area hard negatives including Wave 9 & `pilot1` + `96` QA positives) with `85-D` LiDAR + `0.5 m` specialist features:
+  - Strict human-only OOF **Macro PR-AUC** rose `0.8926 → 0.8963` (**Macro ROC-AUC `0.9806`**)
+  - Wide-area hard-negative suppression rose `91.8%` (`213/232`) → **`93.7%` (`283/302`)** at sweep threshold (`88.1%` at `p = 0.50`, up from `81.5%`)
+- **Two-Stage Precision Stack (`precision_vetoes.py` + `stage15_vlm_critic.py`):** Deterministic physics/GIS pre-vetoes (Hokkaidō anachronism, DEM upsampling/striping/seam checks, 16-spoke ridge-spine connectivity, D8 hydrological thalweg gully filter, exact point-to-segment `experimental_bvmap` road/powerline/trail/river checks) + parallel 5-panel VLM visual critic. On live blind runs (`pilot1` + Wave 9 hard negatives), rejected **`24 / 24` (`100%`)** false positives while preserving `100%` precision on surviving leads.
+
 ---
 
 ## National Coverage Ledger & Catalog Composition
 
 ![National Scan Coverage & Verified Discovery Catalog Breakdown](docs/figures/coverage_and_findings_breakdown.png)
 
-Built by `experiments/shrines/build_coverage_ledger.py` across all **`399,422`** land `z=15` cells (`371,674.7 km²`), including **`276,018`** forested cells (`257,163.7 km²`, tree-cover class `>= 2`):
+Built by `experiments/shrines/build_coverage_ledger.py` across all **`399,422`** land `z=15` cells (`371,674.7 km²`), including **`276,018`** forested cells (`257,163.7 km²`, tree-cover class `>= 2`). `viewer/public/japan_map.html` now includes a toggleable **Coverage** layer (`data/output/japan_coverage_overlay.json`):
 
 | Status | Cells (`z=15`) | Area (km²) | Share of Forest | Notes |
 |---|---:|---:|---:|---|
 | `scanned_1m_w5` | 59,636 | 54,940.3 | 21.4% | Wave 5 dense-forest `1 m` LiDAR pass |
-| `scanned_1m_cov` | 500 | 477.3 | 0.2% | `pilot1` stratified Colab shard pilot (47 prefectures, 0 failures, 11 verified candidates) |
-| `todo_lowland_1m` | 72,937 | 69,527.3 | 27.0% | Track T0: lighter forest with `1 m` LiDAR (`<= 550 m`) |
-| `todo_highland_1m` | 61,081 | 58,588.6 | 22.8% | Track T3: highland forest with `1 m` LiDAR (`> 550 m`) |
+| `scanned_1m_cov` | 5,847 | 5,715.7 | 2.2% | Colab shards: `pilot1` (`500`), `zero10-t0` (`4,000`), `t2-steep-p1/p2` (`1,000`), `t3-highland-p1` (`500`) |
+| `todo_lowland_1m` | 68,090 | 64,777.6 | 25.2% | Track T0: lighter forest with `1 m` LiDAR (`<= 550 m`) |
+| `todo_highland_1m` | 60,581 | 58,099.9 | 22.6% | Track T3: highland forest with `1 m` LiDAR (`> 550 m`) |
 | `todo_05m_portal` | 6,657 | 6,823.2 | 2.7% | Track T4: prefectural `0.5 m` open-LiDAR portals |
 | `todo_5m_only` | 75,207 | 66,807.1 | 26.0% | Track T5: forested ground with `5 m` DEM only |
 | `excluded_lowland` | 1,789 | 1,619.2 | — | Low-elevation coastal/floodplain exclusions |

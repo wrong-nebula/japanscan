@@ -73,10 +73,16 @@ def main() -> None:
     ap.add_argument("--cells", default=os.environ.get("COV_CELLS", ""))
     ap.add_argument("--out", default=os.environ.get("COV_OUT", ""))
     ap.add_argument("--threads", type=int, default=int(os.environ.get("COV_THREADS", "12")))
+    ap.add_argument("--detector", default=os.environ.get("COV_DETECTOR", DETECTOR))
     ap.add_argument("--no-precision-vetoes", action="store_true", help="Disable deterministic precision_vetoes stage")
     args = ap.parse_args([] if "ipykernel" in sys.modules else None)
     if not args.cells or not args.out:
         raise SystemExit("need --cells and --out (or COV_CELLS / COV_OUT)")
+
+    active_detector = args.detector or DETECTOR
+    is_t2_t3 = active_detector in ("t2_steep_yamajiro_v1", "t3_highland_haison_v1")
+    if is_t2_t3:
+        from t2_t3_detectors import scan_z15_cell_t2_t3, verify_t2_t3_candidate
 
     t0 = time.time()
     cells = [tuple(c) for c in json.loads(Path(args.cells).read_text())]
@@ -99,13 +105,15 @@ def main() -> None:
     known, veto = build_exclusions()
     kj_index = json.loads((HERE / "kjmap_index.json").read_text())
     todo = [c for c in cells if c not in done]
-    emit({"t": "start", "detector": DETECTOR, "cells": len(cells), "resumed": len(done), "todo": len(todo),
+    emit({"t": "start", "detector": active_detector, "cells": len(cells), "resumed": len(done), "todo": len(todo),
           "known_pts": len(known), "veto_pts": len(veto), "work_base": str(WORK_BASE)})
 
     peaks = list(prior_peaks)
 
     def _scan(xy):
         try:
+            if is_t2_t3:
+                return xy, scan_z15_cell_t2_t3(store, list(xy), known, veto, mode=active_detector), None
             return xy, scan_z15_cell(store, list(xy), known, veto), None
         except Exception as e:  # one bad tile must not kill the shard
             return xy, [], f"{type(e).__name__}: {e}"
@@ -124,16 +132,20 @@ def main() -> None:
                 emit({"t": "progress", "scanned": n, "of": len(todo), "peaks": len(peaks),
                       "http": store.http_requests, "elapsed_s": round(time.time() - t0, 1)})
 
-    # Same re-ranking as Wave 5 Stage 2 (scale window 2.0..7.2 m, Gaussian centred on 4.0 m), local NMS only
-    ranked = []
-    for p in peaks:
-        raw_s = float(p["score"])
-        if not (2.00 <= raw_s <= 7.20):
-            continue
-        pk = dict(p)
-        pk["score"] = round(raw_s * math.exp(-(((raw_s - 4.00) / 2.40) ** 2)), 4)
-        ranked.append(pk)
-    shortlist = spatial_nms(ranked, 240.0)
+    if is_t2_t3:
+        ranked = sorted(peaks, key=lambda p: -float(p["score"]))
+        shortlist = spatial_nms(ranked, 240.0)[:300]
+    else:
+        # Same re-ranking as Wave 5 Stage 2 (scale window 2.0..7.2 m, Gaussian centred on 4.0 m), local NMS only
+        ranked = []
+        for p in peaks:
+            raw_s = float(p["score"])
+            if not (2.00 <= raw_s <= 7.20):
+                continue
+            pk = dict(p)
+            pk["score"] = round(raw_s * math.exp(-(((raw_s - 4.00) / 2.40) ** 2)), 4)
+            ranked.append(pk)
+        shortlist = spatial_nms(ranked, 240.0)
     emit({"t": "stage", "name": "shortlist", "count": len(shortlist), "from_peaks": len(peaks)})
 
     def _forest(p):
@@ -154,6 +166,8 @@ def main() -> None:
 
     def _verify(p):
         try:
+            if is_t2_t3:
+                return verify_t2_t3_candidate(store, p, kj_index, mode=active_detector)
             return verify_mound_candidate(store, p, kj_index)
         except Exception:
             return None
@@ -181,8 +195,8 @@ def main() -> None:
         verified = kept_pv
         emit({"t": "stage", "name": "precision_veto", "count": len(verified), "rejected": pv_rejected})
     for v in verified:
-        emit({"t": "verified", "detector": DETECTOR, **v})
-    emit({"t": "done", "detector": DETECTOR, "cells": len(cells), "scanned_now": n, "peaks": len(peaks),
+        emit({"t": "verified", "detector": active_detector, **v})
+    emit({"t": "done", "detector": active_detector, "cells": len(cells), "scanned_now": n, "peaks": len(peaks),
           "shortlist": len(shortlist), "forest": len(f_kept), "map_veto": len(mvt_kept),
           "precision_veto_rejected": pv_rejected, "verified": len(verified),
           "http": store.http_requests, "elapsed_s": round(time.time() - t0, 1)})

@@ -1007,6 +1007,7 @@
             <button type="button" class="bm-btn active" data-bm="pale">Survey</button>
             <button type="button" class="bm-btn" data-bm="relief">Relief</button>
             <button type="button" class="bm-btn" data-bm="aerial">Aerial</button>
+            <button type="button" class="bm-btn" id="btn-coverage-toggle" title="Toggle national 1 m LiDAR forest coverage ledger">Coverage</button>
           </div>
         </div>
       </div>
@@ -1448,14 +1449,61 @@
     };
     baseLayers.pale.addTo(map);
 
-    document.querySelectorAll(".bm-btn").forEach(btn => {
+    document.querySelectorAll(".bm-btn[data-bm]").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".bm-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".bm-btn[data-bm]").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
         Object.values(baseLayers).forEach(l => map.removeLayer(l));
         baseLayers[btn.dataset.bm].addTo(map);
       });
     });
+
+    // National scan coverage ledger overlay (lazy-loaded on click)
+    const coverageRenderer = L.canvas({ padding: 0.5 });
+    const coverageLayer = L.layerGroup();
+    let coverageLoaded = false;
+    let coverageVisible = false;
+    const COV_COLORS = {
+      1: "#16a34a", // Scanned 1 m LiDAR
+      2: "#2563eb", // Todo T0: Lighter Forest 1 m
+      3: "#d97706", // Todo T3: Highland >550 m 1 m
+      4: "#7c3aed", // Todo T4: 0.5 m Open Portal
+      5: "#dc2626", // Todo T5: 5 m DEM Only
+    };
+    const covBtn = document.getElementById("btn-coverage-toggle");
+    if (covBtn) {
+      covBtn.addEventListener("click", async () => {
+        coverageVisible = !coverageVisible;
+        covBtn.classList.toggle("active", coverageVisible);
+        if (!coverageVisible) {
+          map.removeLayer(coverageLayer);
+          return;
+        }
+        if (!coverageLoaded) {
+          try {
+            const resp = await fetch("./data/japan_coverage_overlay.json");
+            if (resp.ok) {
+              const cov = await resp.json();
+              const half = (cov.step_deg || 0.06) / 2;
+              for (const [la, lo, code, pct] of cov.cells || []) {
+                const col = COV_COLORS[code] || "#94a3b8";
+                L.rectangle([[la - half, lo - half], [la + half, lo + half]], {
+                  renderer: coverageRenderer,
+                  stroke: false,
+                  fillColor: col,
+                  fillOpacity: code === 1 ? 0.38 : 0.22,
+                  interactive: false,
+                }).addTo(coverageLayer);
+              }
+              coverageLoaded = true;
+            }
+          } catch (e) {
+            console.warn("Coverage overlay load failed", e);
+          }
+        }
+        coverageLayer.addTo(map);
+      });
+    }
 
     const gratEl = document.getElementById("cursor-graticule");
     map.on("mousemove zoomend", (ev) => {

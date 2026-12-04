@@ -125,6 +125,7 @@ def build_or_sync_r11_bank() -> Path:
         "wave8_omnibus_detections.json",
         "wave9_hard_negatives_r1.json",
         "wave9_omnibus_detections.json",
+        "pilot1_hard_negatives.json",
     ]
     for fn in sweep_files:
         p = COLAB_OUT / fn
@@ -383,8 +384,8 @@ def main() -> None:
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     COLAB_OUT.mkdir(parents=True, exist_ok=True)
 
-    device = torch.device("cpu")
-    print("[Device R11] Gentle CPU-only mode (2 threads, 0 MB Metal wired)", flush=True)
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    print(f"[Device R11] Using {device}", flush=True)
 
     r11_bank_path = build_or_sync_r11_bank()
     ds_human = json.loads((SHRINES_DIR / "confirmed_human_dataset.json").read_text())
@@ -416,7 +417,7 @@ def main() -> None:
         flush=True,
     )
 
-    store = RAMTileStore(max_mem_items=24)
+    store = RAMTileStore(max_mem_items=400 if torch.cuda.is_available() else 24)
     kanji_stamps = build_kanji_veto_stamps(store)
 
     t0 = time.time()

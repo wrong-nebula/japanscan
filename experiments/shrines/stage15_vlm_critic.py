@@ -26,11 +26,13 @@ from __future__ import annotations
 
 import argparse
 import base64
+from concurrent.futures import ThreadPoolExecutor
 from io import BytesIO
 import json
 import os
 from pathlib import Path
 import sys
+import threading
 import time
 from typing import Any
 import urllib.request
@@ -50,9 +52,11 @@ CLASS_RUBRICS: dict[str, str] = {
     ),
     "castle_ruin": (
         "TARGET: Sub-canopy Sengoku mountain castle (yamajiro) earthwork.\n"
-        "PASS requires: (1) unmistakably flattened geometric summit pad (kuruwa) with sharp carved scarp (kirigishi) "
-        "or transverse ridge-cut trench (horikiri) / stepped terrace flight; (2) NOT an unmodified rounded peak, "
-        "modern forestry terrace, or graded tea/orchard plantation; (3) NO DEM scanline striping or upsampled 5 m ripples."
+        "PASS requires: (1) a distinct flattened or stepped summit/spur platform (kuruwa) with steep carved edge "
+        "scarps (kirigishi) OR transverse ridge-cut trench (horikiri) OR multi-tier stepped terrace flight visible in 1 m LiDAR; "
+        "note that small Sengoku fortresses often show a flat summit pad + sharp encircling scarp even if outer moats are subtle at 1 m; "
+        "(2) NOT an unmodified rounded peak, continuous sharp ridge crest, modern forestry road cut, or tea/orchard plantation; "
+        "(3) NO severe DEM scanline striping or upsampled 5 m ripples."
     ),
     "shrine_torii": (
         "TARGET: Vanished pre-war shrine (torii glyph on historical map, gone today).\n"
@@ -148,21 +152,26 @@ def _draw_reticle_and_label(im: Image.Image, label: str) -> Image.Image:
     return out
 
 
-def _lookup_kj_region_simple(kj_index: dict[str, Any], lat: float, lon: float) -> tuple[str, str]:
-    """Find best pre-war kjmapw region/epoch covering (lat, lon) using kjmap_index.json sheet bounds."""
+def _lookup_kj_candidates(kj_index: dict[str, Any], lat: float, lon: float) -> list[tuple[str, str]]:
+    """Return ordered list of pre-war kjmapw (region, epoch) pairs covering (lat, lon)."""
+    out: list[tuple[str, str]] = []
+    seen: set[tuple[str, str]] = set()
     if not isinstance(kj_index, dict):
-        return "gsi_std", "std"
+        return out
     for preferred in (("2man", "00"), ("01", "02")):
         for rf, eps in kj_index.items():
             if not isinstance(eps, list):
                 continue
             for e in eps:
-                if e.get("ep") in preferred:
+                ep = str(e.get("ep", ""))
+                if ep in preferred and (rf, ep) not in seen:
                     for sh in e.get("sheets", []):
                         _, la0, la1, lo0, lo1 = sh[:5]
                         if la0 <= lat <= la1 and lo0 <= lon <= lo1:
-                            return str(rf), str(e["ep"])
-    return "gsi_std", "std"
+                            out.append((str(rf), ep))
+                            seen.add((rf, ep))
+                            break
+    return out
 
 
 def _render_rrim_numpy(elev: np.ndarray, cell_m: float = 1.25) -> np.ndarray:
@@ -172,7 +181,6 @@ def _render_rrim_numpy(elev: np.ndarray, cell_m: float = 1.25) -> np.ndarray:
     z = np.asarray(elev, dtype=np.float64)
     gy, gx = np.gradient(gaussian_filter(z, 0.7), cell_m)
     slope_deg = np.degrees(np.arctan(np.hypot(gx, gy)))
-    # Multi-scale openness proxy (positive - negative relief vs Gaussian baseline)
     diff = (z - gaussian_filter(z, 3.0)) + 0.5 * (z - gaussian_filter(z, 9.0))
     gray = np.clip(0.56 + diff / 8.5, 0.08, 0.96)
     red_sat = np.clip(slope_deg / 42.0, 0.0, 1.0)
@@ -185,20 +193,24 @@ def _render_rrim_numpy(elev: np.ndarray, cell_m: float = 1.25) -> np.ndarray:
 def render_5panel_card(store: Any, cand: dict[str, Any], kj_index: dict[str, Any]) -> Image.Image:
     """Render a 1248x286 5-panel visual QA card purely from LightTileStore or RAMTileStore."""
     la, lo = float(cand["lat"]), float(cand["lon"])
-    rf, ep = _lookup_kj_region_simple(kj_index, la, lo)
 
-    # Panel 1: Historical map (kjmapw TMS or GSI std fallback)
-    if rf != "gsi_std" and ep != "std":
+    # Panel 1: Historical map with multi-epoch fallback (2man -> 00 -> 01 -> 02 -> GSI std)
+    hist_arr = None
+    p1_lbl = "1. No pre-war (GSI std)"
+    for rf, ep in _lookup_kj_candidates(kj_index, la, lo):
         def hist_url(z, x, y, _rf=rf, _ep=ep):
             tms_y = (1 << z) - y - 1
             return f"https://ktgis.net/kjmapw/kjtilemap/{_rf}/{_ep}/{z}/{x}/{tms_y}.png"
-        hist_arr = store.crop_xyz_rgb(hist_url, la, lo, 16, 240)
-        p1_lbl = f"1. Pre-war ({rf}/{ep})"
-    else:
+        arr = store.crop_xyz_rgb(hist_url, la, lo, 16, 240)
+        # Accept first epoch that actually returned non-blank pixels
+        if arr is not None and float(np.std(arr)) > 4.0 and float(np.mean(arr)) > 5.0:
+            hist_arr = arr
+            p1_lbl = f"1. Pre-war ({rf}/{ep})"
+            break
+    if hist_arr is None:
         hist_arr = store.crop_xyz_rgb(
             lambda z, x, y: f"https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png", la, lo, 16, 240
         )
-        p1_lbl = "1. No pre-war (GSI std)"
 
     # Panel 2: Modern GSI standard map (z=17 exposes dashed trails & buildings crisply)
     std_arr = store.crop_xyz_rgb(
@@ -339,6 +351,7 @@ def main() -> None:
     ap.add_argument("--model", default="gemini-2.5-flash")
     ap.add_argument("--openai-base-url", default=os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1"))
     ap.add_argument("--min-confidence", type=float, default=0.65, help="Minimum confidence required for PASS")
+    ap.add_argument("--threads", type=int, default=6, help="Parallel worker threads for card render + VLM calls")
     ap.add_argument("--render-only", action="store_true", help="Render 5-panel cards without calling VLM API")
     ap.add_argument("--skip-deterministic-veto", action="store_true", help="Do not run precision_vetoes pre-filter")
     ap.add_argument("--limit", type=int, default=0, help="Process at most N candidates (0 = all)")
@@ -355,7 +368,7 @@ def main() -> None:
     cards_dir.mkdir(exist_ok=True)
 
     kj_index = json.loads((HERE / "kjmap_index.json").read_text(encoding="utf-8"))
-    store = LightTileStore(max_items=1600)
+    store = LightTileStore(max_items=3200)
 
     api_key = ""
     if not args.render_only:
@@ -364,18 +377,17 @@ def main() -> None:
         if not api_key:
             raise SystemExit(f"Set {env_var} or pass --render-only")
 
-    passed: list[dict[str, Any]] = []
-    hard_negatives: list[dict[str, Any]] = []
+    print_lock = threading.Lock()
     t0 = time.time()
 
-    for idx, c in enumerate(cands, 1):
+    def _process_one(item: tuple[int, dict[str, Any]]) -> tuple[str, dict[str, Any]]:
+        idx, c = item
         rec = dict(c)
         la, lo = float(rec["lat"]), float(rec["lon"])
         cls = str(rec.get("predicted_class") or rec.get("prior_cls") or rec.get("kind") or "burial_mound")
         code = str(rec.get("code") or f"S15-{idx:04d}")
         rec["code"] = code
 
-        # 1. Deterministic physics/GIS pre-veto (saves VLM tokens on obvious rejects)
         if not args.skip_deterministic_veto:
             vres = run_live_precision_vetoes(
                 store, la, lo, cls, prefecture=rec.get("prefecture") or rec.get("pref")
@@ -384,27 +396,39 @@ def main() -> None:
             if not vres.passed:
                 rec["qa_status"] = "FAIL"
                 rec["qa_note"] = "Stage-1.5 deterministic veto: " + "; ".join(vres.reasons)
-                hard_negatives.append(rec)
-                print(f"[{idx}/{len(cands)}] VETO  {code} -> {rec['qa_note']}")
-                continue
+                with print_lock:
+                    print(f"[{idx}/{len(cands)}] VETO  {code} -> {rec['qa_note']}", flush=True)
+                return "FAIL", rec
 
-        # 2. Render 5-panel card
         card = render_5panel_card(store, rec, kj_index)
         card_path = cards_dir / f"{idx:04d}_{code.replace('/', '_')}.jpg"
         card.save(card_path, format="JPEG", quality=88)
         rec["stage15_card"] = card_path.name
 
         if args.render_only:
-            passed.append(rec)
-            print(f"[{idx}/{len(cands)}] RENDER {code} -> {card_path.name}")
-            continue
+            with print_lock:
+                print(f"[{idx}/{len(cands)}] RENDER {code} -> {card_path.name}", flush=True)
+            return "PASS", rec
 
-        # 3. Call VLM critic
         prompt = build_prompt(rec)
-        if args.provider == "gemini":
-            verdict = call_vlm_gemini(card, prompt, args.model, api_key)
-        else:
-            verdict = call_vlm_openai(card, prompt, args.model, api_key, args.openai_base_url)
+        verdict = None
+        last_err = None
+        for attempt in range(3):
+            try:
+                if args.provider == "gemini":
+                    verdict = call_vlm_gemini(card, prompt, args.model, api_key)
+                else:
+                    verdict = call_vlm_openai(card, prompt, args.model, api_key, args.openai_base_url)
+                break
+            except Exception as e:
+                last_err = e
+                time.sleep(1.5 * (attempt + 1))
+        if verdict is None:
+            rec["qa_status"] = "ERROR"
+            rec["qa_note"] = f"Stage-1.5 VLM error: {last_err}"
+            with print_lock:
+                print(f"[{idx}/{len(cands)}] ERR   {code} -> {last_err}", flush=True)
+            return "FAIL", rec
 
         rec["vlm_critic"] = verdict
         v_str = str(verdict.get("verdict", "FAIL")).upper()
@@ -421,13 +445,24 @@ def main() -> None:
         )
         if v_str == "PASS" and conf >= args.min_confidence and not any_bad_flag:
             rec["qa_status"] = "STAGE15_PASS"
-            passed.append(rec)
-            print(f"[{idx}/{len(cands)}] PASS  {code} (conf={conf:.2f}) -> {verdict.get('reason', '')}")
-        else:
-            rec["qa_status"] = "FAIL"
-            rec["qa_note"] = f"Stage-1.5 VLM FAIL (conf={conf:.2f}): {verdict.get('reason', '')}"
-            hard_negatives.append(rec)
-            print(f"[{idx}/{len(cands)}] FAIL  {code} (conf={conf:.2f}) -> {verdict.get('reason', '')}")
+            with print_lock:
+                print(f"[{idx}/{len(cands)}] PASS  {code} (conf={conf:.2f}) -> {verdict.get('reason', '')}", flush=True)
+            return "PASS", rec
+        rec["qa_status"] = "FAIL"
+        rec["qa_note"] = f"Stage-1.5 VLM FAIL (conf={conf:.2f}): {verdict.get('reason', '')}"
+        with print_lock:
+            print(f"[{idx}/{len(cands)}] FAIL  {code} (conf={conf:.2f}) -> {verdict.get('reason', '')}", flush=True)
+        return "FAIL", rec
+
+    indexed = list(enumerate(cands, 1))
+    if args.threads > 1:
+        with ThreadPoolExecutor(max_workers=args.threads) as ex:
+            results = list(ex.map(_process_one, indexed))
+    else:
+        results = [_process_one(it) for it in indexed]
+
+    passed = [r for status, r in results if status == "PASS"]
+    hard_negatives = [r for status, r in results if status != "PASS"]
 
     summary = {
         "input": str(args.input.name),

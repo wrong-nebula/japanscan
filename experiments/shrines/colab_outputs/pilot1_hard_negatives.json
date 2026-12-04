@@ -1,0 +1,115 @@
+{
+  "schema": "pilot1_stage15_hard_negatives_v1",
+  "hard_negatives": [
+    {
+      "code": "P1-HN-01",
+      "lat": 43.757658,
+      "lon": 141.790283,
+      "predicted_class": "burial_mound",
+      "region_folder": "gsi_std",
+      "epoch": "std",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 deterministic veto: geo_prior:anachronistic_kofun_in_hokkaido"
+    },
+    {
+      "code": "P1-HN-02",
+      "lat": 38.54164,
+      "lon": 140.749415,
+      "predicted_class": "burial_mound",
+      "region_folder": "gsi_std",
+      "epoch": "std",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 VLM FAIL (conf=0.68): The target is a natural hilltop knoll along a continuous ridge rather than an anthropogenic burial mound."
+    },
+    {
+      "code": "P1-HN-03",
+      "lat": 36.362419,
+      "lon": 136.500479,
+      "predicted_class": "burial_mound",
+      "region_folder": "gsi_std",
+      "epoch": "std",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 VLM FAIL (conf=0.95): The candidate is situated on a natural ridge crest crossed by a modern power transmission line corridor with no distinct circular mound visible in LiDAR."
+    },
+    {
+      "code": "P1-HN-04",
+      "lat": 42.726883,
+      "lon": 143.442047,
+      "predicted_class": "burial_mound",
+      "region_folder": "gsi_std",
+      "epoch": "std",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 deterministic veto: geo_prior:anachronistic_kofun_in_hokkaido"
+    },
+    {
+      "code": "P1-HN-05",
+      "lat": 39.672325,
+      "lon": 141.221189,
+      "predicted_class": "burial_mound",
+      "region_folder": "morioka",
+      "epoch": "00",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 VLM FAIL (conf=0.68): The target corresponds to a natural ridge crest showing no distinct anthropogenic mound morphology."
+    },
+    {
+      "code": "P1-HN-06",
+      "lat": 34.821586,
+      "lon": 134.052176,
+      "predicted_class": "burial_mound",
+      "region_folder": "gsi_std",
+      "epoch": "std",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 VLM FAIL (conf=0.95): The feature is a natural hilltop knoll along a dendritic mountain ridge without artificial burial mound morphology."
+    },
+    {
+      "code": "P1-HN-07",
+      "lat": 38.707376,
+      "lon": 140.911195,
+      "predicted_class": "burial_mound",
+      "region_folder": "gsi_std",
+      "epoch": "std",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 deterministic veto: ridge_connectivity:multi_arm_ridge_junction(arms=2,pad_deg=13.2)"
+    },
+    {
+      "code": "P1-HN-08",
+      "lat": 38.70679,
+      "lon": 140.920279,
+      "predicted_class": "burial_mound",
+      "region_folder": "gsi_std",
+      "epoch": "std",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 VLM FAIL (conf=0.68): The LiDAR imagery clearly indicates a natural dendritic ridge junction rather than a mound."
+    },
+    {
+      "code": "P1-HN-09",
+      "lat": 43.356481,
+      "lon": 144.353611,
+      "predicted_class": "burial_mound",
+      "region_folder": "gsi_std",
+      "epoch": "std",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 deterministic veto: geo_prior:anachronistic_kofun_in_hokkaido"
+    },
+    {
+      "code": "P1-HN-10",
+      "lat": 41.205839,
+      "lon": 141.047797,
+      "predicted_class": "burial_mound",
+      "region_folder": "gsi_std",
+      "epoch": "std",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 VLM FAIL (conf=0.70): The targeted topography is a continuous natural ridge crest lacking distinct artificial mounding."
+    },
+    {
+      "code": "P1-HN-11",
+      "lat": 42.994131,
+      "lon": 144.638326,
+      "predicted_class": "burial_mound",
+      "region_folder": "gsi_std",
+      "epoch": "std",
+      "qa_status": "FAIL",
+      "qa_note": "Stage-1.5 deterministic veto: geo_prior:anachronistic_kofun_in_hokkaido"
+    }
+  ]
+}

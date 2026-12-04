@@ -62,7 +62,8 @@ def cmd_plan(a) -> None:
     done = already_scanned()
     idx = [i for i, s in enumerate(t["status"]) if s == a.status and (t["x15"][i], t["y15"][i]) not in done]
     if a.pref:
-        idx = [i for i in idx if t["pref"][i] == a.pref]
+        want_prefs = {p.strip() for p in a.pref.split(",") if p.strip()}
+        idx = [i for i in idx if t["pref"][i] in want_prefs]
     rng = np.random.default_rng(a.seed)
     if a.n and a.n < len(idx):
         # stratified by prefecture, proportional to how many cells each has in this status
@@ -195,7 +196,8 @@ def cmd_launch(a) -> None:
         note(setup_r.stdout.strip().splitlines()[-1][:200])
 
         env = [f"COV_CELLS=/content/cells.json", "COV_OUT=/content/out/shard.jsonl",
-               f"COV_THREADS={a.threads}", f"PALIMPSEST_WORK_BASE={REMOTE_ROOT}/data/work"]
+               f"COV_THREADS={a.threads}", f"COV_DETECTOR={a.detector}",
+               f"PALIMPSEST_WORK_BASE={REMOTE_ROOT}/data/work"]
         cmd = [COLAB, "--config", str(cfg), "exec", "-s", name, "--timeout", "900"]
         for e in env:
             cmd += ["--env", e]
@@ -297,6 +299,7 @@ def main() -> None:
     l.add_argument("--run", required=True)
     l.add_argument("--shard", type=int, required=True)
     l.add_argument("--threads", type=int, default=12)
+    l.add_argument("--detector", default="w5s2_mound_bailey_v1")
     l.add_argument("--high-mem", action="store_true")
     m = sub.add_parser("merge")
     m.add_argument("--run", required=True)
