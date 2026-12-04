@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Palimpsest — Track T2 Mountain Castle Review Deck (21 Candidates)</title>
+<style>
+  :root {
+    --bg: #0c0f12; --panel: #141920; --hi: #1c2430; --border: #283342;
+    --text: #eef2f6; --muted: #93a1b2; --yes: #22c55e; --no: #ef4444;
+    --warn: #f59e0b; --accent: #38bdf8; --castle: #fb923c; --purple: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+  header {
+    position: sticky; top: 0; z-index: 20; background: rgba(12,15,18,.95); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border); padding: 12px 18px; display: flex; flex-wrap: wrap;
+    justify-content: space-between; align-items: center; gap: 10px;
+  }
+  h1 { margin: 0; font-size: 16px; }
+  .stats { display: flex; gap: 10px; flex-wrap: wrap; font-size: 12px; color: var(--muted); align-items: center; }
+  .pill { padding: 3px 9px; border-radius: 999px; border: 1px solid var(--border); background: var(--hi); font-weight: 600; }
+  .pill.yes { color: #86efac; border-color: rgba(34,197,94,.45); }
+  .pill.no { color: #fca5a5; border-color: rgba(239,68,68,.45); }
+  .pill.unrec { color: #e9d5ff; border-color: rgba(192,132,252,.45); }
+  .btn {
+    padding: 6px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--hi);
+    color: var(--text); font-size: 12px; font-weight: 600; cursor: pointer; text-decoration: none;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn.primary { background: rgba(56,189,248,.16); border-color: rgba(56,189,248,.5); color: #bae6fd; }
+  main { max-width: 1320px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow: hidden;
+    transition: border-color .15s;
+  }
+  .card.voted-yes { border-color: rgba(34,197,94,.65); }
+  .card.voted-no { border-color: rgba(239,68,68,.55); opacity: .72; }
+  .card-head {
+    padding: 10px 14px; display: flex; flex-wrap: wrap; justify-content: space-between;
+    align-items: center; gap: 10px; border-bottom: 1px solid var(--border); background: rgba(255,255,255,.02);
+  }
+  .title-block { display: flex; flex-direction: column; gap: 3px; }
+  .code-line { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; color: var(--castle); font-size: 13px; }
+  .tier { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 4px; }
+  .tier-A { background: rgba(34,197,94,.18); color: #86efac; }
+  .tier-B { background: rgba(56,189,248,.18); color: #bae6fd; }
+  .tier-C { background: rgba(239,68,68,.2); color: #fca5a5; }
+  .tag { font-size: 11px; padding: 2px 7px; border-radius: 4px; border: 1px solid var(--border); }
+  .tag.known { color: #fde68a; border-color: rgba(245,158,11,.45); }
+  .tag.unrec { color: #e9d5ff; border-color: rgba(192,132,252,.55); background: rgba(192,132,252,.12); }
+  .tag.caution { color: #fca5a5; border-color: rgba(239,68,68,.5); background: rgba(239,68,68,.12); }
+  .sub { font-size: 12px; color: var(--muted); }
+  .actions { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .vbtn {
+    padding: 6px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--hi);
+    color: var(--text); font-size: 12px; font-weight: 700; cursor: pointer;
+  }
+  .vbtn.active-yes { background: #16a34a; border-color: #22c55e; color: #fff; }
+  .vbtn.active-no { background: #dc2626; border-color: #ef4444; color: #fff; }
+  .vbtn.active-hold { background: #b45309; border-color: #f59e0b; color: #fff; }
+  .card img { width: 100%; display: block; background: #000; }
+  .card-foot { padding: 10px 14px; font-size: 12.5px; color: #cbd5e1; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .metrics { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Track T2 Mountain Castle Review Deck (21 Stage-1.5 Candidates · 8 Zero-Discovery Prefectures)</h1>
+    <div class="stats" id="stats">Loading…</div>
+  </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn" id="btnAllRec">Select All 18 Recommended</button>
+    <button class="btn" id="btnUnrecOnly">Select 6 Unrecorded Only</button>
+    <button class="btn primary" id="btnExport">Copy / Export Decisions JSON</button>
+    <a class="btn" href="./japan_map.html">Japan Map</a>
+  </div>
+</header>
+<main id="list"></main>
+<script>
+const LS_KEY = "palimpsest_t2_castle_votes_v1";
+let votes = JSON.parse(localStorage.getItem(LS_KEY) || "{}");
+let candidates = [];
+
+function defaultVote(c) {
+  return c.recommended_action === "PROMOTE" ? "YES" : "NO";
+}
+
+function saveVotes() {
+  localStorage.setItem(LS_KEY, JSON.stringify(votes));
+  renderStats();
+}
+
+function renderStats() {
+  let y = 0, n = 0, h = 0;
+  const prefs = new Set();
+  for (const c of candidates) {
+    const v = votes[c.code] || defaultVote(c);
+    if (v === "YES") { y++; prefs.add(c.prefecture_verified || c.prefecture); }
+    else if (v === "NO") n++;
+    else h++;
+  }
+  document.getElementById("stats").innerHTML = `
+    <span class="pill yes">Promote: ${y}</span>
+    <span class="pill no">Reject: ${n}</span>
+    <span class="pill">Hold: ${h}</span>
+    <span class="pill unrec">Prefectures unlocked: ${prefs.size}</span>
+  `;
+}
+
+function render() {
+  const root = document.getElementById("list");
+  root.innerHTML = "";
+  for (const c of candidates) {
+    const v = votes[c.code] || defaultVote(c);
+    const tierCls = c.visual_tier.startsWith("A") ? "tier-A" : c.visual_tier.startsWith("B") ? "tier-B" : "tier-C";
+    const isKnown = c.registry_status === "KNOWN_REGISTRY_BLIND_HIT";
+    const isCaution = c.registry_status.includes("CAUTION");
+    const tagCls = isCaution ? "caution" : (isKnown ? "known" : "unrec");
+    const tagTxt = isCaution ? "Caution / Probable FP" : (isKnown ? "Known Castle (Blind Hit)" : "Unrecorded Candidate");
+    const gsiUrl = `https://maps.gsi.go.jp/#16/${c.lat.toFixed(6)}/${c.lon.toFixed(6)}/&base=std&ls=std%7Crelief&disp=11&vs=c1g1j0h0k0l0u0t0z0r0s0m0f1`;
+    const gmUrl = `https://www.google.com/maps?q=${c.lat.toFixed(6)},${c.lon.toFixed(6)}&t=k`;
+
+    const el = document.createElement("section");
+    el.className = "card " + (v === "YES" ? "voted-yes" : v === "NO" ? "voted-no" : "");
+    el.innerHTML = `
+      <div class="card-head">
+        <div class="title-block">
+          <div class="code-line">
+            <span class="code">${c.code}</span>
+            <span class="tier ${tierCls}">Tier ${c.visual_tier}</span>
+            <span class="tag ${tagCls}">${tagTxt}</span>
+            <strong>${c.place_ja}</strong>
+            <span>— ${c.matched_castle_ja}</span>
+          </div>
+          <div class="sub">${c.matched_castle_en} · <code>${c.lat.toFixed(6)}, ${c.lon.toFixed(6)}</code></div>
+        </div>
+        <div class="actions">
+          <a class="btn" href="${gsiUrl}" target="_blank" rel="noopener">GSI Map</a>
+          <a class="btn" href="${gmUrl}" target="_blank" rel="noopener">Google Sat</a>
+          <button class="vbtn ${v==='YES'?'active-yes':''}" data-code="${c.code}" data-v="YES">PROMOTE</button>
+          <button class="vbtn ${v==='HOLD'?'active-hold':''}" data-code="${c.code}" data-v="HOLD">HOLD</button>
+          <button class="vbtn ${v==='NO'?'active-no':''}" data-code="${c.code}" data-v="NO">REJECT</button>
+        </div>
+      </div>
+      <img src="${c.card_rel}" alt="${c.code} 5-panel verification card" loading="lazy" />
+      <div class="card-foot">
+        <div>${c.audit_note}</div>
+        <div class="metrics">elev=${c.elev_m}m · pad=${c.pad_slope_deg}° · scarp=${c.ring_slope_p90_deg}° · prom=${c.prominence_m}m · vlm=${c.vlm_confidence}</div>
+      </div>
+    `;
+    root.appendChild(el);
+  }
+  root.querySelectorAll(".vbtn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      votes[btn.dataset.code] = btn.dataset.v;
+      saveVotes();
+      render();
+    });
+  });
+  renderStats();
+}
+
+document.getElementById("btnAllRec").onclick = () => {
+  for (const c of candidates) votes[c.code] = defaultVote(c);
+  saveVotes(); render();
+};
+document.getElementById("btnUnrecOnly").onclick = () => {
+  for (const c of candidates) {
+    votes[c.code] = c.registry_status.startsWith("UNRECORDED") && !c.registry_status.includes("CAUTION") ? "YES" : "NO";
+  }
+  saveVotes(); render();
+};
+document.getElementById("btnExport").onclick = async () => {
+  const payload = {};
+  for (const c of candidates) payload[c.code] = votes[c.code] || defaultVote(c);
+  const txt = JSON.stringify(payload, null, 2);
+  try { await navigator.clipboard.writeText(txt); alert("Copied vote JSON to clipboard!"); }
+  catch { prompt("Copy your decisions JSON:", txt); }
+};
+
+fetch("./data/t2_steep_yamajiro_crosscheck.json")
+  .then(r => r.json())
+  .then(d => { candidates = d.candidates; render(); });
+</script>
+</body>
+</html>

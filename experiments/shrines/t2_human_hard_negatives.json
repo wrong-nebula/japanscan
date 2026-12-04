@@ -1,0 +1,67 @@
+{
+  "schema": "palimpsest_t2_human_hard_negatives_v1",
+  "created_at_utc": "2026-12-04T16:54:26Z",
+  "count": 3,
+  "hard_negatives": [
+    {
+      "id": "T2HN-T2-P1-05",
+      "code": "T2-P1-05",
+      "source": "track_t2_human_review",
+      "false_positive_class": "castle_ruin",
+      "confirmed_class": "negative",
+      "is_positive": false,
+      "lat": 39.078292,
+      "lon": 140.718362,
+      "prefecture": "秋田県",
+      "place_ja": "秋田県東成瀬村椿川",
+      "reason": "Caution: narrow triangular spur clipped by Route 382 on west flank (vlm=0.65, lowest score). Likely road-cut river bluff rather than clear kuruwa.",
+      "metrics": {
+        "elev_m": 404.8,
+        "pad_slope_deg": 6.06,
+        "ring_slope_p90_deg": 45.06,
+        "prominence_m": 15.53,
+        "vlm_confidence": 0.65
+      }
+    },
+    {
+      "id": "T2HN-T2-P1-12",
+      "code": "T2-P1-12",
+      "source": "track_t2_human_review",
+      "false_positive_class": "castle_ruin",
+      "confirmed_class": "negative",
+      "is_positive": false,
+      "lat": 39.385977,
+      "lon": 140.129092,
+      "prefecture": "秋田県",
+      "place_ja": "秋田県由利本荘市北ノ股",
+      "reason": "Caution: steeper summit pad (8.48°) right beside a straight linear feature on GSI map (municipal Kitanomata cell-tower area); hold for closer check or reject.",
+      "metrics": {
+        "elev_m": 126.4,
+        "pad_slope_deg": 8.48,
+        "ring_slope_p90_deg": 37.51,
+        "prominence_m": 12.66,
+        "vlm_confidence": 0.88
+      }
+    },
+    {
+      "id": "T2HN-T2-P2-01",
+      "code": "T2-P2-01",
+      "source": "track_t2_human_review",
+      "false_positive_class": "castle_ruin",
+      "confirmed_class": "negative",
+      "is_positive": false,
+      "lat": 35.330689,
+      "lon": 133.491161,
+      "prefecture": "鳥取県",
+      "place_ja": "鳥取県大山山麓・大瀧付近",
+      "reason": "Caution: broad flat volcanic mesa extending north with 56° natural lava-flow cliff above a modern highway; no castle record. Likely geological mesa rim.",
+      "metrics": {
+        "elev_m": 431.8,
+        "pad_slope_deg": 2.88,
+        "ring_slope_p90_deg": 56.25,
+        "prominence_m": 12.42,
+        "vlm_confidence": 0.95
+      }
+    }
+  ]
+}

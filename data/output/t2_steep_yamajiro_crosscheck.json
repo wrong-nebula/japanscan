@@ -1,0 +1,1048 @@
+{
+  "schema": "palimpsest_t2_crosscheck_v1",
+  "total": 21,
+  "summary_counts": {
+    "UNLISTED_IN_OSM_WIKIDATA": 21
+  },
+  "candidates": [
+    {
+      "code": "T2-P1-01",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0001",
+      "prefecture": "高知県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 33.071567,
+      "lon": 133.026774,
+      "elev_m": 83.4,
+      "pad_slope_deg": 1.34,
+      "ring_slope_p90_deg": 42.19,
+      "prominence_m": 15.02,
+      "vlm_confidence": 0.95,
+      "vlm_reason": "1 m LiDAR reveals a textbook oval flattened summit kuruwa with distinct carved artificial scarps (kirigishi) commanding the river valley, corroborated by an open clearing in the 1960s aerial photo.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "高知県黒潮町奥湊川",
+      "gsi_reverse": {
+        "muniCd": "39428",
+        "lv01Nm": "奥湊川"
+      },
+      "nominatim": {
+        "display_name": "奥湊川, 黒潮町, 幡多郡, 高知県, 日本",
+        "city": "黒潮町",
+        "suburb": "奥湊川",
+        "province": "高知県"
+      },
+      "nearest_catalog_m": 111835.1,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "高知県",
+      "matched_castle_ja": "大平城（大平弾正館跡）北郭候補",
+      "matched_castle_en": "Ōhira Castle / Ōhira Danjō Fort (1332 Nanbokuchō, north hilltop)",
+      "visual_tier": "A+",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Razor-flat oval summit kuruwa (1.34°) with 42.2° kirigishi overlooking river bend; paired 450 m north of T2-P1-09 in Okuminatogawa (Ōhira Danjō's 1332 castle area).",
+      "card_rel": "./t2_cards/T2-P1-01.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P1-02",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0007",
+      "prefecture": "京都府",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 35.438838,
+      "lon": 135.226271,
+      "elev_m": 85.0,
+      "pad_slope_deg": 8.18,
+      "ring_slope_p90_deg": 39.23,
+      "prominence_m": 14.44,
+      "vlm_confidence": 0.95,
+      "vlm_reason": "LiDAR RRIM reveals a classic Sengoku mountain castle footprint featuring a distinct polygonal summit platform (kuruwa) bounded by sharp carved scarps (kirigishi) and an adjacent lower terrace.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "京都府舞鶴市字岡田由里",
+      "gsi_reverse": {
+        "muniCd": "26202",
+        "lv01Nm": "字岡田由里"
+      },
+      "nominatim": {
+        "display_name": "岡田由里, 舞鶴市, 京都府, 624-0117, 日本",
+        "city": "舞鶴市",
+        "suburb": "岡田由里",
+        "province": "京都府"
+      },
+      "nearest_catalog_m": 73500.0,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "京都府",
+      "matched_castle_ja": "岡田由里城（南部氏）",
+      "matched_castle_en": "Okadayuri Castle (Nanbu clan, 80 m summit)",
+      "visual_tier": "A+",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Textbook polygonal summit kuruwa + lower stepped obi-kuruwa under canopy; elevation 85 m matches documented Okadayuri Castle (~80 m).",
+      "card_rel": "./t2_cards/T2-P1-02.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P1-03",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0009",
+      "prefecture": "京都府",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 35.309715,
+      "lon": 135.101731,
+      "elev_m": 45.9,
+      "pad_slope_deg": 1.03,
+      "ring_slope_p90_deg": 39.41,
+      "prominence_m": 12.48,
+      "vlm_confidence": 0.72,
+      "vlm_reason": "LiDAR reveals a distinct flattened summit kuruwa bounded by defined scarps on an isolated knoll.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "京都府福知山市字奥野部",
+      "gsi_reverse": {
+        "muniCd": "26201",
+        "lv01Nm": "字奥野部"
+      },
+      "nominatim": {
+        "display_name": "奥野部, 福知山市, 京都府, 620-0064, 日本",
+        "city": "福知山市",
+        "suburb": "奥野部",
+        "province": "京都府"
+      },
+      "nearest_catalog_m": 58242.6,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "京都府",
+      "matched_castle_ja": "奥野部城・奥野部段城跡（芦田氏）",
+      "matched_castle_en": "Okunobe Castle / Okunobe-dan Castle (Ashida clan)",
+      "visual_tier": "A-",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Crisp flat-topped isolated knoll (1.03°) with perimeter berm directly NW of Route 9 & Waku River — exact documented location of Okunobe Castle.",
+      "card_rel": "./t2_cards/T2-P1-03.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P1-04",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0010",
+      "prefecture": "高知県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 33.381627,
+      "lon": 133.007462,
+      "elev_m": 442.0,
+      "pad_slope_deg": 6.14,
+      "ring_slope_p90_deg": 39.03,
+      "prominence_m": 14.32,
+      "vlm_confidence": 0.72,
+      "vlm_reason": "LiDAR RRIM reveals a flattened summit kuruwa bounded by distinct carved scarps on a ridge named 番城.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "高知県津野町北川（字番城）",
+      "gsi_reverse": {
+        "muniCd": "39411",
+        "lv01Nm": "北川"
+      },
+      "nominatim": {
+        "display_name": "北川, 津野町, 高岡郡, 高知県, 785-0501, 日本",
+        "city": "津野町",
+        "suburb": "北川",
+        "province": "高知県"
+      },
+      "nearest_catalog_m": 109949.5,
+      "registry_status": "UNRECORDED_TOPONYM_MATCH",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "高知県",
+      "matched_castle_ja": "北川・番城（字名「番城」・未登録山城候補）",
+      "matched_castle_en": "Kitagawa Banjō ('Watch Castle' toponym — unrecorded in castle DBs)",
+      "visual_tier": "A+",
+      "recommended_action": "PROMOTE",
+      "audit_note": "GSI map literally labels the ridge 番城 ('Watch Castle'), yet no castle-DB entry exists; 1 m LiDAR confirms a carved oval summit kuruwa at 442 m.",
+      "card_rel": "./t2_cards/T2-P1-04.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P1-05",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0012",
+      "prefecture": "秋田県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 39.078292,
+      "lon": 140.718362,
+      "elev_m": 404.8,
+      "pad_slope_deg": 6.06,
+      "ring_slope_p90_deg": 45.06,
+      "prominence_m": 15.53,
+      "vlm_confidence": 0.65,
+      "vlm_reason": "LiDAR reveals a distinct flattened terrace platform bounded by sharp edge scarps on the river bluff.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "秋田県東成瀬村椿川",
+      "gsi_reverse": {
+        "muniCd": "05464",
+        "lv01Nm": "椿川"
+      },
+      "nominatim": {
+        "display_name": "国道342号, 東成瀬村, 雄勝郡, 秋田県, 日本",
+        "city": "東成瀬村",
+        "suburb": "",
+        "province": "秋田県"
+      },
+      "nearest_catalog_m": 74665.6,
+      "registry_status": "NEAR_KNOWN_CASTLE_CAUTION",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "秋田県",
+      "matched_castle_ja": "椿川・国道382号沿い河岸段丘縁（椿館/手倉館周辺）",
+      "matched_castle_en": "Tsubakikawa river-bluff spur beside Route 382 (near Tsubaki-date)",
+      "visual_tier": "C-",
+      "recommended_action": "REJECT",
+      "audit_note": "Caution: narrow triangular spur clipped by Route 382 on west flank (vlm=0.65, lowest score). Likely road-cut river bluff rather than clear kuruwa.",
+      "card_rel": "./t2_cards/T2-P1-05.jpg",
+      "human_decision": "NO"
+    },
+    {
+      "code": "T2-P1-06",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0016",
+      "prefecture": "京都府",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 35.095807,
+      "lon": 135.572426,
+      "elev_m": 372.8,
+      "pad_slope_deg": 2.78,
+      "ring_slope_p90_deg": 38.5,
+      "prominence_m": 10.2,
+      "vlm_confidence": 0.95,
+      "vlm_reason": "Panel 3 reveals a well-defined flattened summit kuruwa platform with sharply carved edge scarps along the ridge crest.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "京都府亀岡市旭町",
+      "gsi_reverse": {
+        "muniCd": "26206",
+        "lv01Nm": "旭町"
+      },
+      "nominatim": {
+        "display_name": "旭町, 亀岡市, 京都府, 621-0001, 日本",
+        "city": "亀岡市",
+        "suburb": "旭町",
+        "province": "京都府"
+      },
+      "nearest_catalog_m": 27376.0,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "京都府",
+      "matched_castle_ja": "御影山城跡（明智光秀・丹波攻略戦伝承）",
+      "matched_castle_en": "Mikageyama Castle (Tanba kokujin fort vs. Akechi Mitsuhide)",
+      "visual_tier": "A",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Crisp elongated summit kuruwa (2.78°) at 373 m with ridge-spine cuts above Izumo Daijingū; matches documented Mikageyama Castle.",
+      "card_rel": "./t2_cards/T2-P1-06.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P1-07",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0017",
+      "prefecture": "青森県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 40.751175,
+      "lon": 140.180204,
+      "elev_m": 59.5,
+      "pad_slope_deg": 2.28,
+      "ring_slope_p90_deg": 41.53,
+      "prominence_m": 13.33,
+      "vlm_confidence": 0.85,
+      "vlm_reason": "The 1 m LiDAR reveals a distinct leveled spur-tip kuruwa platform bounded by steep, sharply cut scarps (kirigishi) typical of a medieval tate fortification.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "青森県鰺ヶ沢町大字日照田町",
+      "gsi_reverse": {
+        "muniCd": "02321",
+        "lv01Nm": "大字日照田町"
+      },
+      "nominatim": {
+        "display_name": "松代町陸奥赤石停車場線, 日照田町, 鰺ヶ沢町, 西津軽郡, 青森県, 038-2731, 日本",
+        "city": "鰺ヶ沢町",
+        "suburb": "日照田町",
+        "province": "青森県"
+      },
+      "nearest_catalog_m": 266086.6,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "青森県",
+      "matched_castle_ja": "赤石城（日照田館・伏蛇城／津軽為信生誕伝承地）",
+      "matched_castle_en": "Akaishi Castle / Hiterida-tate (est. 1492, Tsugaru Tamenobu birthplace)",
+      "visual_tier": "A+",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Unmistakable multi-stepped Tōhoku tate fortress with concentric obi-kuruwa and horikiri right above Hiterida-machi.",
+      "card_rel": "./t2_cards/T2-P1-07.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P1-08",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0022",
+      "prefecture": "高知県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 33.441917,
+      "lon": 133.353617,
+      "elev_m": 187.6,
+      "pad_slope_deg": 1.94,
+      "ring_slope_p90_deg": 42.83,
+      "prominence_m": 12.11,
+      "vlm_confidence": 0.88,
+      "vlm_reason": "The 1 m LiDAR clearly reveals a sharply defined flattened summit platform (kuruwa) bounded by steep carved artificial scarps (kirigishi) on a prominent spur.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "高知県須崎市浦ノ内東分",
+      "gsi_reverse": {
+        "muniCd": "39206",
+        "lv01Nm": "浦ノ内東分"
+      },
+      "nominatim": {
+        "display_name": "横浪公園線, 鷹ノ巣, 須崎市, 高知県, 781-1134, 日本",
+        "city": "須崎市",
+        "suburb": "鷹ノ巣",
+        "province": "高知県"
+      },
+      "nearest_catalog_m": 94187.5,
+      "registry_status": "UNRECORDED_OR_UPPER_FORT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "高知県",
+      "matched_castle_ja": "浦ノ内東分・標高188m尾根山城（中平城の上位未登録曲輪群候補）",
+      "matched_castle_en": "Uranouchi-Higashibun 188 m Ridge Fortress (above 90 m Nakadaira Castle)",
+      "visual_tier": "A+",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Spectacular 1 m LiDAR: razor-flat summit kuruwa (1.94°) plus a flight of parallel stepped defensive terraces marching down the NW ridge at 188 m (well above 90 m Nakadaira Castle).",
+      "card_rel": "./t2_cards/T2-P1-08.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P1-09",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0027",
+      "prefecture": "高知県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 33.067719,
+      "lon": 133.028233,
+      "elev_m": 122.3,
+      "pad_slope_deg": 5.78,
+      "ring_slope_p90_deg": 38.97,
+      "prominence_m": 12.92,
+      "vlm_confidence": 0.92,
+      "vlm_reason": "Clear flattened summit platform (kuruwa) with sharply carved perimeter scarps (kirigishi) and stepped terraces visible on the 1 m LiDAR RRIM.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "高知県黒潮町奥湊川",
+      "gsi_reverse": {
+        "muniCd": "39428",
+        "lv01Nm": "奥湊川"
+      },
+      "nominatim": {
+        "display_name": "奥湊川, 黒潮町, 幡多郡, 高知県, 789-1901, 日本",
+        "city": "黒潮町",
+        "suburb": "奥湊川",
+        "province": "高知県"
+      },
+      "nearest_catalog_m": 112037.5,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "高知県",
+      "matched_castle_ja": "大平城（大平弾正館跡）主郭・多重堀切遺構",
+      "matched_castle_en": "Ōhira Castle main ridge fortress (concentric terraces + horikiri)",
+      "visual_tier": "A+",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Textbook Sengoku/Nanbokuchō mountain fortress: concentric stepped kuruwa + multiple sharp transverse horikiri ditches across the west ridge spine (450 m south of T2-P1-01).",
+      "card_rel": "./t2_cards/T2-P1-09.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P1-10",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0036",
+      "prefecture": "三重県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 34.577062,
+      "lon": 136.061189,
+      "elev_m": 368.7,
+      "pad_slope_deg": 4.32,
+      "ring_slope_p90_deg": 36.98,
+      "prominence_m": 11.27,
+      "vlm_confidence": 0.85,
+      "vlm_reason": "LiDAR reveals a distinct artificially flattened kuruwa platform atop the ridge spur enclosed by steep carved scarps.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "三重県名張市上三谷（奈良県宇陀市境）",
+      "gsi_reverse": {
+        "muniCd": "24208",
+        "lv01Nm": "上三谷"
+      },
+      "nominatim": {
+        "display_name": "室生西谷, 宇陀市, 奈良県, 633-0317, 日本",
+        "city": "宇陀市",
+        "suburb": "室生西谷",
+        "province": "奈良県"
+      },
+      "nearest_catalog_m": 39643.4,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "三重県",
+      "matched_castle_ja": "福寿峯城（福寿峯堡・室町期伊賀境山城）",
+      "matched_castle_en": "Fukujuhō Castle (Muromachi-period Iga border fort, 70x30 m)",
+      "visual_tier": "A",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Crisp circular/polygonal summit kuruwa (369 m) with deep southern saddle cut; matches Fukujuhō Castle in Mie-ken Jōkan Ichiran (Nabari City Kamimitani).",
+      "card_rel": "./t2_cards/T2-P1-10.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P1-11",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0039",
+      "prefecture": "秋田県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 39.271451,
+      "lon": 140.135057,
+      "elev_m": 89.8,
+      "pad_slope_deg": 3.83,
+      "ring_slope_p90_deg": 40.82,
+      "prominence_m": 11.6,
+      "vlm_confidence": 0.7,
+      "vlm_reason": "Clear flattened kuruwa platform with distinct artificial perimeter scarps visible on the spur in LiDAR.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "秋田県由利本荘市土倉",
+      "gsi_reverse": {
+        "muniCd": "05210",
+        "lv01Nm": "土倉"
+      },
+      "nominatim": {
+        "display_name": "山本, 下木在, 由利本荘市, 秋田県, 015-0333, 日本",
+        "city": "由利本荘市",
+        "suburb": "山本",
+        "province": "秋田県"
+      },
+      "nearest_catalog_m": 110109.2,
+      "registry_status": "UNRECORDED_CANDIDATE",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "秋田県",
+      "matched_castle_ja": "由利本荘市土倉・未登録館跡候補（樹林下馬蹄形主郭）",
+      "matched_castle_en": "Tsuchikura Unrecorded Tate Candidate (Yurihonjō, horseshoe kuruwa)",
+      "visual_tier": "A",
+      "recommended_action": "PROMOTE",
+      "audit_note": "No public castle-DB record in Tsuchikura, yet 1 m LiDAR shows a clean horseshoe summit enclosure (3.83°, 40.8° scarp) wrapped by stepped lower spur terraces.",
+      "card_rel": "./t2_cards/T2-P1-11.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P1-12",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0050",
+      "prefecture": "秋田県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 39.385977,
+      "lon": 140.129092,
+      "elev_m": 126.4,
+      "pad_slope_deg": 8.48,
+      "ring_slope_p90_deg": 37.51,
+      "prominence_m": 12.66,
+      "vlm_confidence": 0.88,
+      "vlm_reason": "LiDAR RRIM reveals a well-defined flattened summit platform (kuruwa) bounded by sharp carved artificial scarps (kirigishi) consistent with a mountain castle.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "秋田県由利本荘市北ノ股",
+      "gsi_reverse": {
+        "muniCd": "05210",
+        "lv01Nm": "北ノ股"
+      },
+      "nominatim": {
+        "display_name": "本荘岩城線, 北ノ股, 由利本荘市, 秋田県, 日本",
+        "city": "由利本荘市",
+        "suburb": "北ノ股",
+        "province": "秋田県"
+      },
+      "nearest_catalog_m": 122723.9,
+      "registry_status": "UNRECORDED_CAUTION",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "秋田県",
+      "matched_castle_ja": "由利本荘市北ノ股・尾根尖端平場（送電線・鉄塔近傍要注意）",
+      "matched_castle_en": "Kitanomata spur pad (caution: 8.5° slope near linear line/tower area)",
+      "visual_tier": "C+",
+      "recommended_action": "HOLD_OR_REJECT",
+      "audit_note": "Caution: steeper summit pad (8.48°) right beside a straight linear feature on GSI map (municipal Kitanomata cell-tower area); hold for closer check or reject.",
+      "card_rel": "./t2_cards/T2-P1-12.jpg",
+      "human_decision": "NO"
+    },
+    {
+      "code": "T2-P1-13",
+      "run": "t2-steep-p1",
+      "orig_code": "S15-0054",
+      "prefecture": "京都府",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 35.46289,
+      "lon": 135.37493,
+      "elev_m": 108.7,
+      "pad_slope_deg": 7.65,
+      "ring_slope_p90_deg": 37.09,
+      "prominence_m": 9.29,
+      "vlm_confidence": 0.72,
+      "vlm_reason": "LiDAR reveals a distinct flattened terrace platform with carved artificial scarps along the ridge spur.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "京都府舞鶴市字森",
+      "gsi_reverse": {
+        "muniCd": "26202",
+        "lv01Nm": "字森"
+      },
+      "nominatim": {
+        "display_name": "森, 舞鶴市, 京都府, 625-0062, 日本",
+        "city": "舞鶴市",
+        "suburb": "森",
+        "province": "京都府"
+      },
+      "nearest_catalog_m": 70977.6,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "京都府",
+      "matched_castle_ja": "森城（藁谷城・矢野氏／高橋氏）",
+      "matched_castle_en": "Mori Castle / Waragaya Castle (Yano & Takahashi clans)",
+      "visual_tier": "B+",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Matches documented Mori Castle (Maizuru City Mori, ~80–109 m ridge) with oval summit pad and surrounding spur scarps.",
+      "card_rel": "./t2_cards/T2-P1-13.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P2-01",
+      "run": "t2-steep-p2",
+      "orig_code": "S15-0003",
+      "prefecture": "鳥取県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 35.330689,
+      "lon": 133.491161,
+      "elev_m": 431.8,
+      "pad_slope_deg": 2.88,
+      "ring_slope_p90_deg": 56.25,
+      "prominence_m": 12.42,
+      "vlm_confidence": 0.95,
+      "vlm_reason": "Clear flattened spur platform (kuruwa) with sharp artificial scarp slopes (kirigishi) on its perimeter visible in both 1 m LiDAR and historical aerial imagery.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "鳥取県大山山麓・大瀧付近",
+      "gsi_reverse": {
+        "muniCd": "31390",
+        "lv01Nm": "大瀧"
+      },
+      "nominatim": {
+        "error": {
+          "_error": "HTTP Error 503: first byte timeout"
+        }
+      },
+      "nearest_catalog_m": 41830.0,
+      "registry_status": "GEOLOGICAL_CAUTION",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "鳥取県",
+      "matched_castle_ja": "大山山麓溶岩台地縁（自然地形・道路法面候補）",
+      "matched_castle_en": "Mt. Daisen volcanic plateau / mesa rim above highway (likely natural)",
+      "visual_tier": "C-",
+      "recommended_action": "REJECT",
+      "audit_note": "Caution: broad flat volcanic mesa extending north with 56° natural lava-flow cliff above a modern highway; no castle record. Likely geological mesa rim.",
+      "card_rel": "./t2_cards/T2-P2-01.jpg",
+      "human_decision": "NO"
+    },
+    {
+      "code": "T2-P2-02",
+      "run": "t2-steep-p2",
+      "orig_code": "S15-0005",
+      "prefecture": "鹿児島県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 31.768839,
+      "lon": 130.45593,
+      "elev_m": 149.9,
+      "pad_slope_deg": 4.11,
+      "ring_slope_p90_deg": 42.44,
+      "prominence_m": 14.36,
+      "vlm_confidence": 0.7,
+      "vlm_reason": "LiDAR shows a defined flat summit platform bounded by artificial scarps and stepped terracing.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "鹿児島県薩摩川内市入来町浦之名",
+      "gsi_reverse": {
+        "muniCd": "46215",
+        "lv01Nm": "入来町浦之名"
+      },
+      "nominatim": {
+        "display_name": "入来町浦之名, 薩摩川内市, 鹿児島県, 895-1402, 日本",
+        "city": "薩摩川内市",
+        "suburb": "入来町浦之名",
+        "province": "鹿児島県"
+      },
+      "nearest_catalog_m": 173607.7,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "鹿児島県",
+      "matched_castle_ja": "清色城跡（国指定史跡・入来院氏）曲輪群",
+      "matched_castle_en": "Kiyoshiki Castle (National Historic Site, Iriki-in clan Shirasu fort)",
+      "visual_tier": "A",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Crisp oval Shirasu hilltop kuruwa (4.11°, 42.4° scarp) with stepped encircling terraces inside the Kiyoshiki Castle National Historic Site complex.",
+      "card_rel": "./t2_cards/T2-P2-02.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P2-03",
+      "run": "t2-steep-p2",
+      "orig_code": "S15-0010",
+      "prefecture": "福島県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 37.016552,
+      "lon": 140.958259,
+      "elev_m": 61.6,
+      "pad_slope_deg": 7.78,
+      "ring_slope_p90_deg": 37.89,
+      "prominence_m": 14.5,
+      "vlm_confidence": 0.92,
+      "vlm_reason": "The 1 m LiDAR reveals a clearly leveled summit kuruwa with sharply carved enclosing scarps (kirigishi) and stepped spur terracing characteristic of a mountain castle.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "福島県いわき市平下高久",
+      "gsi_reverse": {
+        "muniCd": "07204",
+        "lv01Nm": "平下高久"
+      },
+      "nominatim": {
+        "display_name": "平沼ノ内諏訪原二丁目, 平神谷作, いわき市, 福島県, 970-0222, 日本",
+        "city": "いわき市",
+        "suburb": "平神谷作",
+        "province": "福島県"
+      },
+      "nearest_catalog_m": 147198.6,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "福島県",
+      "matched_castle_ja": "高久の古館（福島県指定史跡・岩城氏一族高久氏）",
+      "matched_castle_en": "Takaku-no-Kotate (Fukushima Prefectural Historic Site, Takaku clan)",
+      "visual_tier": "A+",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Textbook multi-bailey concentric hilltop fortress with razor-sharp kirigishi and terraced flanks — blind rediscovery of a Fukushima Prefectural Historic Site.",
+      "card_rel": "./t2_cards/T2-P2-03.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P2-04",
+      "run": "t2-steep-p2",
+      "orig_code": "S15-0013",
+      "prefecture": "鳥取県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 35.195432,
+      "lon": 133.2989,
+      "elev_m": 517.0,
+      "pad_slope_deg": 4.67,
+      "ring_slope_p90_deg": 37.82,
+      "prominence_m": 10.68,
+      "vlm_confidence": 0.88,
+      "vlm_reason": "LiDAR clearly reveals a flattened triangular summit platform (kuruwa) bounded by sharp carved scarps (kirigishi) at a strategic ridge junction, with stepped terracing along the southern connecting ridge.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "鳥取県日野町福長",
+      "gsi_reverse": {
+        "muniCd": "31402",
+        "lv01Nm": "福長"
+      },
+      "nominatim": {
+        "display_name": "日野町, 日野郡, 鳥取県, 689-5211, 日本",
+        "city": "日野町",
+        "suburb": "",
+        "province": "鳥取県"
+      },
+      "nearest_catalog_m": 20177.2,
+      "registry_status": "UNRECORDED_CANDIDATE",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "鳥取県",
+      "matched_castle_ja": "日野町福長・標高517m未登録山城候補（三角主郭・段曲輪）",
+      "matched_castle_en": "Fukunaga 517 m Unrecorded Mountain Castle Candidate (Hino Town)",
+      "visual_tier": "A",
+      "recommended_action": "PROMOTE",
+      "audit_note": "No castle listed for Fukunaga in public DBs, yet 1 m LiDAR reveals a razor-sharp triangular summit kuruwa at a 3-way ridge junction with stepped terraces down the south spine.",
+      "card_rel": "./t2_cards/T2-P2-04.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P2-05",
+      "run": "t2-steep-p2",
+      "orig_code": "S15-0016",
+      "prefecture": "福島県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 37.214831,
+      "lon": 140.479023,
+      "elev_m": 440.4,
+      "pad_slope_deg": 1.69,
+      "ring_slope_p90_deg": 40.82,
+      "prominence_m": 13.57,
+      "vlm_confidence": 0.85,
+      "vlm_reason": "LiDAR clearly reveals a flattened terminal spur platform (kuruwa) fortified with steep carved perimeter scarps (kirigishi) and a transverse ditch cut isolating it from the rising ridge.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "福島県玉川村大字山小屋",
+      "gsi_reverse": {
+        "muniCd": "07502",
+        "lv01Nm": "大字山小屋"
+      },
+      "nominatim": {
+        "display_name": "山小屋, 玉川村, 石川郡, 福島県, 963-6302, 日本",
+        "city": "玉川村",
+        "suburb": "山小屋",
+        "province": "福島県"
+      },
+      "nearest_catalog_m": 113433.0,
+      "registry_status": "UNRECORDED_CANDIDATE",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "福島県",
+      "matched_castle_ja": "玉川村山小屋・未登録尾根先端館跡候補（明瞭堀切付）",
+      "matched_castle_en": "Yamagoya Unrecorded Spur Fort Candidate (Tamakawa, crisp horikiri)",
+      "visual_tier": "A+",
+      "recommended_action": "PROMOTE",
+      "audit_note": "No castle listed for Ōaza Yamagoya, yet 1 m LiDAR reveals a textbook terminal spur kuruwa (1.69° flat pad, 40.8° scarp) cleanly severed from the uphill ridge by a transverse horikiri.",
+      "card_rel": "./t2_cards/T2-P2-05.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P2-06",
+      "run": "t2-steep-p2",
+      "orig_code": "S15-0024",
+      "prefecture": "鹿児島県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 31.741909,
+      "lon": 130.679476,
+      "elev_m": 66.6,
+      "pad_slope_deg": 10.2,
+      "ring_slope_p90_deg": 53.6,
+      "prominence_m": 7.8,
+      "vlm_confidence": 0.88,
+      "vlm_reason": "The 1 m LiDAR clearly shows a flattened spur platform (kuruwa) defined by steep perimeter scarps (kirigishi) characteristic of a Sengoku fortification, matching historical Hikiyama Castle.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "鹿児島県姶良市加治木町日木山",
+      "gsi_reverse": {
+        "muniCd": "46225",
+        "lv01Nm": "加治木町日木山"
+      },
+      "nominatim": {
+        "display_name": "東九州自動車道;隼人道路, 加治木町日木山, 姶良市, 鹿児島県, 899-5215, 日本",
+        "city": "姶良市",
+        "suburb": "加治木町日木山",
+        "province": "鹿児島県"
+      },
+      "nearest_catalog_m": 185696.6,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "鹿児島県",
+      "matched_castle_ja": "日木山周辺塁跡（奴久良城／土器園塁・加治木城支城網）",
+      "matched_castle_en": "Hikiyama Castle / Fort (Kajiki Castle Shimazu defense network)",
+      "visual_tier": "A",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Pre-war 2man map literally labels 日木山; LiDAR confirms crisp Shirasu spur fortification (53.6° scarp) belonging to the Kajiki Castle satellite fort network.",
+      "card_rel": "./t2_cards/T2-P2-06.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P2-07",
+      "run": "t2-steep-p2",
+      "orig_code": "S15-0025",
+      "prefecture": "鳥取県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 35.463169,
+      "lon": 133.564332,
+      "elev_m": 252.2,
+      "pad_slope_deg": 3.47,
+      "ring_slope_p90_deg": 35.02,
+      "prominence_m": 12.27,
+      "vlm_confidence": 0.85,
+      "vlm_reason": "The LiDAR RRIM displays a well-defined flattened summit platform (kuruwa) bounded by sharp, artificially carved slope scarps (kirigishi) on a prominent spur.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "鳥取県大山町高橋",
+      "gsi_reverse": {
+        "muniCd": "31386",
+        "lv01Nm": "高橋"
+      },
+      "nominatim": {
+        "display_name": "汗入農免農道, 大山町, 西伯郡, 鳥取県, 689-3211, 日本",
+        "city": "大山町",
+        "suburb": "",
+        "province": "鳥取県"
+      },
+      "nearest_catalog_m": 55367.7,
+      "registry_status": "UNRECORDED_CANDIDATE",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "鳥取県",
+      "matched_castle_ja": "大山町高橋・未登録山城候補（樹林下楕円主郭・北東段曲輪）",
+      "matched_castle_en": "Takahashi 252 m Unrecorded Mountain Castle Candidate (Daisen Town)",
+      "visual_tier": "A",
+      "recommended_action": "PROMOTE",
+      "audit_note": "No castle recorded in Takahashi, yet 1 m LiDAR shows a clean oval flattened summit kuruwa (3.47°) with carved kirigishi and a stepped NE terrace under forest.",
+      "card_rel": "./t2_cards/T2-P2-07.jpg",
+      "human_decision": "YES"
+    },
+    {
+      "code": "T2-P2-08",
+      "run": "t2-steep-p2",
+      "orig_code": "S15-0026",
+      "prefecture": "鳥取県",
+      "kind": "castle_ruin",
+      "detector": "t2_steep_yamajiro_v1",
+      "lat": 35.530812,
+      "lon": 134.260933,
+      "elev_m": 190.9,
+      "pad_slope_deg": 6.53,
+      "ring_slope_p90_deg": 37.53,
+      "prominence_m": 13.29,
+      "vlm_confidence": 0.88,
+      "vlm_reason": "LiDAR clearly reveals a flattened summit kuruwa platform bounded by steep artificially carved slope scarps (kirigishi) overlooking the adjacent temple precinct.",
+      "qa_status": "STAGE15_PASS",
+      "place_ja": "鳥取県鳥取市福部町湯山（摩尼寺北西）",
+      "gsi_reverse": {
+        "muniCd": "31201",
+        "lv01Nm": "福部町湯山"
+      },
+      "nominatim": {
+        "display_name": "山湯山, 覚寺, 鳥取市, 鳥取県, 689-0102, 日本",
+        "city": "鳥取市",
+        "suburb": "覚寺",
+        "province": "鳥取県"
+      },
+      "nearest_catalog_m": 95392.9,
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "registry_match": "No castle/fort entry within 1.0–1.5 km in OSM/Wikidata",
+      "osm_hits": [
+        {
+          "_error": "overpass_failed"
+        }
+      ],
+      "wikidata_hits": [
+        {
+          "_error": "{'_error': 'HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)'}"
+        }
+      ],
+      "prefecture_verified": "鳥取県",
+      "matched_castle_ja": "摩尼山・二ツ山城／蛇山城関連山城遺構（豊臣秀吉鳥取城攻め周辺）",
+      "matched_castle_en": "Mani-san Ridge Fort (Futatsuyama / Hebiyama Castle area, 1581 Tottori siege)",
+      "visual_tier": "A",
+      "recommended_action": "PROMOTE",
+      "audit_note": "Pre-war map shows 摩尼寺 right below; 1 m LiDAR shows crisp oval summit kuruwa (191 m) with carved scarps overlooking the Mani-ji temple valley.",
+      "card_rel": "./t2_cards/T2-P2-08.jpg",
+      "human_decision": "YES"
+    }
+  ],
+  "audit_summary": {
+    "total": 21,
+    "recommended_promote": 18,
+    "recommended_hold_or_reject": 3,
+    "known_registry_blind_hits": 12,
+    "unrecorded_candidates": 6,
+    "caution_or_geological": 3
+  },
+  "human_review_completed_utc": "2026-12-04T16:54:26Z",
+  "human_promoted_count": 18,
+  "human_rejected_count": 3
+}

@@ -8,9 +8,9 @@ Research repository containing the Japan-wide archaeological and historical-site
 
 ## Map of Verified Findings
 
-![Geographic Map of 161 Verified Archaeological & Historical Discoveries Across Japan](docs/figures/japan_findings_map.png)
+![Geographic Map of 179 Verified Archaeological & Historical Discoveries Across Japan](docs/figures/japan_findings_map.png)
 
-*`161` double-QA-verified vanished and sub-canopy sites across `24` prefectures and `9` classes overlaid on the `399,422`-cell national coverage ledger (`55,418 km²` scanned at `1 m` bare-earth LiDAR so far, with zoomed insets for Shizuoka/Enshū, Northern Kyūshū/Chikuhō, and Okinawa). Note: the high count in Shizuoka (`82`) and Fukuoka (`29`) reflects early exhaustive symbol-labeling rounds (R1–R6) focused in those two training regions rather than higher true site density; see `docs/japan_full_coverage_plan.md` for nationwide scaling.*
+*`179` verified vanished and sub-canopy sites across `32` prefectures and `9` classes overlaid on the `399,422`-cell national coverage ledger (`60,656 km²` / `23.6%` of Japan's forest scanned at `1 m` bare-earth LiDAR so far, with zoomed insets for Shizuoka/Enshū, Northern Kyūshū/Chikuhō, and Okinawa). Note: the high count in Shizuoka (`82`) and Fukuoka (`29`) reflects early exhaustive symbol-labeling rounds (R1–R6) focused in those two training regions rather than higher true site density; see `docs/japan_full_coverage_plan.md` for nationwide scaling.*
 
 ---
 
@@ -40,13 +40,17 @@ Each card pairs **`1 m` bare-earth airborne LiDAR shaded relief** (`dem1a_png@z1
 
 ---
 
-## Track T2 Steep-Ridge Mountain Castle Unlocks (8 Zero-Discovery Prefectures)
+## Track T2 Steep-Ridge Mountain Castle Unlocks (8 Zero-Discovery Prefectures → 32 / 47 Covered)
 
-Wave 5's `relief <= 17.5 m` flat-terrace gate skipped steep mountain ridges, leaving several forested prefectures with zero cataloged finds. Combining our new slope-aware **`t2_steep_yamajiro_v1`** detector (`experiments/shrines/t2_t3_detectors.py`) with **`precision_vetoes.py`** and the **Stage-1.5 5-panel VLM critic** (`experiments/shrines/stage15_vlm_critic.py`) across just `1,000` steep `1 m` cells (`t2-steep-p1` + `t2-steep-p2`) surfaced **`21` Stage-1.5-verified sub-canopy Sengoku mountain castles** across **8 previously zero-discovery prefectures** (**Kōchi `4`**, **Kyoto `4`**, **Tottori `4`**, **Akita `3`**, **Kagoshima `2`**, **Fukushima `2`**, **Aomori `1`**, **Mie `1`**; full exact coordinates in `data/output/t2_steep_yamajiro_stage15_discoveries.json`):
+Wave 5's `relief <= 17.5 m` flat-terrace gate skipped steep mountain ridges, leaving several forested prefectures with zero cataloged finds. Combining our slope-aware **`t2_steep_yamajiro_v1`** detector (`experiments/shrines/t2_t3_detectors.py`) with **`precision_vetoes.py`** and the **Stage-1.5 5-panel VLM critic** (`experiments/shrines/stage15_vlm_critic.py`) across just `1,000` steep `1 m` cells (`t2-steep-p1` + `t2-steep-p2`) surfaced `21` Stage-1.5 candidates, of which **`18 / 21` (`85.7%` real-world precision)** were **human-verified and promoted** into `data/output/historical_kyuhanzu_catalog.json` (`161 → 179` sites; **`24 → 32` prefectures**):
+
+- **12 Historically Documented Medieval Castles Rediscovered 100% Blind:** including **Kiyoshiki Castle** (National Historic Site, Kagoshima), **Takaku-no-Kotate** (Fukushima Prefectural Historic Site), **Akaishi Castle / Hiterida-tate** (est. 1492, legendary birthplace of Tsugaru Tamenobu, Aomori), **Mikageyama Castle** (Tanba stronghold vs. Akechi Mitsuhide, Kyoto), **Ōhira Castle** (1332 Nanbokuchō exile fortress, Kōchi), **Okadayuri**, **Okunobe**, and **Mori** Castles (Kyoto), **Fukujuhō Castle** (Mie/Iga border), **Hikiyama / Kajiki** satellite fort (Kagoshima), and **Mani-san** ridge fort (Tottori).
+- **6 Unrecorded *Yamajiro* / *Tate* Candidates Not in Public Castle Databases:** Kitagawa **番城** ("Watch Castle" toponym, Kōchi), Uranouchi 188 m multi-terrace ridge fort (Kōchi), Yamagoya *horikiri* spur fort (Fukushima), Tsuchikura horseshoe *tate* (Akita), Fukunaga 517 m 3-way ridge fort (Tottori), and Takahashi 252 m oval *kuruwa* (Tottori).
+- **3 Human-Rejected Caution Sites** (`T2-P1-05`, `T2-P1-12`, `T2-P2-01`) exported to `experiments/shrines/t2_human_hard_negatives.json` for R12 training. Full cross-check ledger in `data/output/t2_steep_yamajiro_crosscheck.json` and interactive review deck in `viewer/public/t2_castle_review.html`.
 
 ![Track T2 Steep-Ridge Sub-Canopy Mountain Castle Unlocks](docs/figures/t2_steep_yamajiro_unlocks.jpg)
 
-*From top to bottom: Kōchi oval `honmaru` summit bailey (`1.34°` flat top, `+15 m` prominence), Kyoto polygonal *yamajiro* + lower terrace, Aomori northern Tōhoku *tate* (`館`) with deep NE *horikiri* trench, Akita multi-tiered *tate* baileys, Fukushima triangular promontory fort with laser-straight NW *horikiri* dry moat, and Tottori rectangular `432 m` *kuruwa* platform.*
+*From top to bottom: Kōchi Ōhira Castle oval summit bailey (`1.34°` flat top, `+15 m` prominence), Kyoto Okadayuri Castle polygonal *yamajiro* + lower terrace, Aomori Akaishi Castle (`日照田館`) with stepped *obi-kuruwa* & NE *horikiri*, Akita Tsuchikura unrecorded horseshoe *tate*, Fukushima Yamagoya unrecorded promontory fort with razor-straight *horikiri* dry moat, and Tottori steep-ridge *kuruwa*.*
 
 ---
 
@@ -61,7 +65,7 @@ flowchart LR
     D --> F
     F --> G["Stage-1 Automated Funnel<br/>& Multi-Panel Contact Sheets"]
     G --> H["Stage-2 Human Visual QA<br/>(symbol_labeler_r6.html)"]
-    H -->|PASS| I["Verified Exact-Coord Catalog<br/>(161 Sites, 24 Prefectures)"]
+    H -->|PASS| I["Verified Exact-Coord Catalog<br/>(179 Sites, 32 Prefectures)"]
     H -->|FAIL| J["Hard-Negative Bank<br/>(232 Wide-Area Rejects)"]
     J -.->|Active Learning R5→R11| F
 ```

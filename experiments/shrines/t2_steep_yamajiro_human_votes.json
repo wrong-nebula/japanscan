@@ -1,0 +1,31 @@
+{
+  "schema": "palimpsest_t2_human_votes_v1",
+  "reviewed_at_utc": "2026-12-04T16:54:26Z",
+  "source_deck": "viewer/public/t2_castle_review.html",
+  "total_reviewed": 21,
+  "promoted_count": 18,
+  "rejected_count": 3,
+  "decisions": {
+    "T2-P1-01": "YES",
+    "T2-P1-02": "YES",
+    "T2-P1-03": "YES",
+    "T2-P1-04": "YES",
+    "T2-P1-05": "NO",
+    "T2-P1-06": "YES",
+    "T2-P1-07": "YES",
+    "T2-P1-08": "YES",
+    "T2-P1-09": "YES",
+    "T2-P1-10": "YES",
+    "T2-P1-11": "YES",
+    "T2-P1-12": "NO",
+    "T2-P1-13": "YES",
+    "T2-P2-01": "NO",
+    "T2-P2-02": "YES",
+    "T2-P2-03": "YES",
+    "T2-P2-04": "YES",
+    "T2-P2-05": "YES",
+    "T2-P2-06": "YES",
+    "T2-P2-07": "YES",
+    "T2-P2-08": "YES"
+  }
+}

@@ -55,6 +55,9 @@ PREF_EN = {
     "岡山県": "Okayama", "福井県": "Fukui", "大分県": "Oita",
     "北海道": "Hokkaido", "群馬県": "Gunma", "埼玉県": "Saitama",
     "神奈川県": "Kanagawa", "広島県": "Hiroshima", "新潟県": "Niigata",
+    "高知県": "Kochi", "京都府": "Kyoto", "鳥取県": "Tottori",
+    "秋田県": "Akita", "鹿児島県": "Kagoshima", "福島県": "Fukushima",
+    "青森県": "Aomori", "三重県": "Mie",
 }
 
 
@@ -207,9 +210,16 @@ def make_findings_map():
         sp.set_edgecolor("#0f172a")
         sp.set_linewidth(1.0)
 
+    cov_sum = json.loads((REPO_ROOT / "data/work/coverage/coverage_summary.json").read_text())
+    bs_map = cov_sum["by_status"]
+    scanned_km2 = bs_map["scanned_1m_w5"]["km2"] + bs_map["scanned_1m_cov"]["km2"]
+    rem_1m_km2 = bs_map["todo_lowland_1m"]["km2"] + bs_map["todo_highland_1m"]["km2"] + bs_map["todo_05m_portal"]["km2"]
+    n_sites = len(vc)
+    n_prefs = len({x.get("prefecture") for x in vc if x.get("prefecture")})
+
     handles = [
-        mpatches.Patch(fc="#6bb88a", ec="none", label="Scanned 1 m LiDAR forest (55,418 km²)"),
-        mpatches.Patch(fc="#c5d7e8", ec="none", label="Remaining 1 m / 0.5 m forest (134,939 km²)"),
+        mpatches.Patch(fc="#6bb88a", ec="none", label=f"Scanned 1 m LiDAR forest ({scanned_km2:,.0f} km²)"),
+        mpatches.Patch(fc="#c5d7e8", ec="none", label=f"Remaining 1 m / 0.5 m forest ({rem_1m_km2:,.0f} km²)"),
         mpatches.Patch(fc="#d7dee6", ec="none", label="5 m-only forest / non-forest land"),
     ]
     for kind, (label, color, marker) in CLASS_META.items():
@@ -224,10 +234,10 @@ def make_findings_map():
                     ncol=2, columnspacing=1.0, handletextpad=0.5)
     leg.get_title().set_fontweight("bold")
 
-    fig.suptitle("Japan Scan — Geographic Map of 161 Verified Archaeological & Historical Discoveries",
+    fig.suptitle(f"Japan Scan — Geographic Map of {n_sites} Verified Archaeological & Historical Discoveries",
                  fontsize=14.5, fontweight="bold", color="#0f172a", y=0.968)
     fig.text(0.5, 0.935,
-             "161 double-QA-verified sites across 24 prefectures and 9 classes overlaid on the 399,422-cell national coverage ledger",
+             f"{n_sites} verified sites across {n_prefs} prefectures and 9 classes overlaid on the 399,422-cell national coverage ledger",
              ha="center", fontsize=10, color="#475569")
 
     out = FIG_DIR / "japan_findings_map.png"
@@ -389,7 +399,7 @@ def make_coverage_and_findings_breakdown():
     bs = cov["by_status"]
     cov_rows = [
         ("Scanned: Wave 5 (1 m)",       bs["scanned_1m_w5"]["km2"],   "#15803d"),
-        ("Scanned: Colab Pilot1 (1 m)", bs["scanned_1m_cov"]["km2"],  "#22c55e"),
+        ("Scanned: Colab Shards (1 m)", bs["scanned_1m_cov"]["km2"],  "#22c55e"),
         ("T0: Lighter Forest 1 m",      bs["todo_lowland_1m"]["km2"], "#2563eb"),
         ("T3: Highland >550 m 1 m",     bs["todo_highland_1m"]["km2"],"#f59e0b"),
         ("T4: 0.5 m Open Portals",      bs["todo_05m_portal"]["km2"], "#7c3aed"),
@@ -430,8 +440,9 @@ def make_coverage_and_findings_breakdown():
     ax.set_yticklabels(l2, fontsize=8.4)
     ax.invert_yaxis()
     ax.set_xlim(0, 52)
+    n_sites = len(vc)
     ax.set_xlabel("Verified Sites", fontsize=9)
-    ax.set_title("B. Verified Findings by Class (n = 161)", fontsize=10, fontweight="bold", color="#0f172a", pad=8)
+    ax.set_title(f"B. Verified Findings by Class (n = {n_sites})", fontsize=10, fontweight="bold", color="#0f172a", pad=8)
     ax.grid(axis="x", linestyle="--", alpha=0.55)
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
@@ -439,9 +450,11 @@ def make_coverage_and_findings_breakdown():
     # --- Panel C: Top Prefectures by Verified Findings ---
     ax = axes[2]
     pcnt = Counter(x.get("prefecture", "Unknown") for x in vc)
+    n_prefs = len(pcnt)
     top_p = pcnt.most_common(12)
     other_n = sum(v for _, v in pcnt.most_common()[12:])
-    p_rows = [(PREF_EN.get(k, k), v) for k, v in top_p] + [(f"12 Other Prefectures", other_n)]
+    other_k = max(0, n_prefs - 12)
+    p_rows = [(PREF_EN.get(k, k), v) for k, v in top_p] + ([(f"{other_k} Other Prefectures", other_n)] if other_k else [])
     y3 = np.arange(len(p_rows))
     v3 = [v for _, v in p_rows]
     c3 = ["#0f766e" if i < 2 else ("#3b82f6" if i < 12 else "#94a3b8") for i in range(len(p_rows))]
@@ -454,15 +467,17 @@ def make_coverage_and_findings_breakdown():
     ax.invert_yaxis()
     ax.set_xlim(0, 96)
     ax.set_xlabel("Verified Sites", fontsize=9)
-    ax.set_title("C. Distribution Across 24 Prefectures", fontsize=10, fontweight="bold", color="#0f172a", pad=8)
+    ax.set_title(f"C. Distribution Across {n_prefs} Prefectures", fontsize=10, fontweight="bold", color="#0f172a", pad=8)
     ax.grid(axis="x", linestyle="--", alpha=0.55)
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
 
+    scanned_km2 = bs["scanned_1m_w5"]["km2"] + bs["scanned_1m_cov"]["km2"]
+    scanned_pct = scanned_km2 / total_forest * 100.0
     fig.suptitle("National Scan Coverage & Verified Discovery Catalog Breakdown",
                  fontsize=13.8, fontweight="bold", color="#0f172a", y=0.96)
     fig.text(0.5, 0.895,
-             "21.5% of Japan's forest scanned so far (55,418 / 257,164 km²) · 161 verified discoveries across 24 prefectures · 863 human ground-truth votes",
+             f"{scanned_pct:.1f}% of Japan's forest scanned so far ({scanned_km2:,.0f} / {total_forest:,.0f} km²) · {n_sites} verified discoveries across {n_prefs} prefectures · 884 human ground-truth votes",
              ha="center", fontsize=9.4, color="#475569")
 
     out = FIG_DIR / "coverage_and_findings_breakdown.png"
