@@ -73,6 +73,7 @@ def main() -> None:
     ap.add_argument("--cells", default=os.environ.get("COV_CELLS", ""))
     ap.add_argument("--out", default=os.environ.get("COV_OUT", ""))
     ap.add_argument("--threads", type=int, default=int(os.environ.get("COV_THREADS", "12")))
+    ap.add_argument("--no-precision-vetoes", action="store_true", help="Disable deterministic precision_vetoes stage")
     args = ap.parse_args([] if "ipykernel" in sys.modules else None)
     if not args.cells or not args.out:
         raise SystemExit("need --cells and --out (or COV_CELLS / COV_OUT)")
@@ -160,10 +161,30 @@ def main() -> None:
     with ThreadPoolExecutor(max_workers=args.threads) as ex:
         verified = [r for r in ex.map(_verify, mvt_kept) if r is not None]
     verified = vet_candidates_gsi_mvt_wave5(verified, store) if verified else []
+    pv_rejected = 0
+    if verified and not args.no_precision_vetoes:
+        from precision_vetoes import run_live_precision_vetoes
+
+        def _pveto(v):
+            cls = str(v.get("prior_cls") or "burial_mound")
+            res = run_live_precision_vetoes(store, float(v["lat"]), float(v["lon"]), cls)
+            return v, res
+
+        kept_pv = []
+        with ThreadPoolExecutor(max_workers=args.threads) as ex:
+            for v, res in ex.map(_pveto, verified):
+                if res.passed:
+                    v["precision_veto_metrics"] = res.metrics
+                    kept_pv.append(v)
+                else:
+                    pv_rejected += 1
+        verified = kept_pv
+        emit({"t": "stage", "name": "precision_veto", "count": len(verified), "rejected": pv_rejected})
     for v in verified:
         emit({"t": "verified", "detector": DETECTOR, **v})
     emit({"t": "done", "detector": DETECTOR, "cells": len(cells), "scanned_now": n, "peaks": len(peaks),
-          "shortlist": len(shortlist), "forest": len(f_kept), "map_veto": len(mvt_kept), "verified": len(verified),
+          "shortlist": len(shortlist), "forest": len(f_kept), "map_veto": len(mvt_kept),
+          "precision_veto_rejected": pv_rejected, "verified": len(verified),
           "http": store.http_requests, "elapsed_s": round(time.time() - t0, 1)})
     _OUT_FH.close()
 

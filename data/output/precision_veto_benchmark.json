@@ -1,0 +1,449 @@
+{
+  "mode": "live",
+  "terrain_only": true,
+  "verified_positives": {
+    "total": 45,
+    "passed": 27,
+    "vetoed": 18,
+    "pass_rate": 0.6,
+    "veto_rate": 0.4,
+    "reasons_breakdown": {
+      "ridge_connectivity:multi_arm_ridge_junction": 2,
+      "ort_old10:open_floodplain_or_cleared_1960s": 2,
+      "bvmap_segment:modern_road_within_11.4m": 1,
+      "bvmap_segment:modern_road_within_6.3m": 1,
+      "bvmap_segment:mapped_footpath_within_7.7m": 1,
+      "bvmap_segment:river_or_floodplain_within_6.2m": 1,
+      "bvmap_segment:modern_building_within_17.4m": 1,
+      "bvmap_segment:mapped_footpath_within_5.9m": 1,
+      "bvmap_segment:modern_building_within_9.7m": 1,
+      "bvmap_segment:modern_road_within_4.3m": 1,
+      "ridge_connectivity:unmodified_3way_ridge_knob": 1,
+      "hydro_thalweg:natural_drainage_gully": 1,
+      "bvmap_segment:mapped_footpath_within_4.1m": 1,
+      "bvmap_segment:modern_building_within_17.1m": 1,
+      "bvmap_segment:modern_road_within_6.5m": 1,
+      "bvmap_segment:mapped_footpath_within_7.0m": 1,
+      "bvmap_segment:river_or_floodplain_within_4.2m": 1,
+      "ridge_connectivity:smooth_knoll_not_rock_tor": 1,
+      "bvmap_segment:modern_building_within_10.8m": 1,
+      "bvmap_segment:modern_road_within_9.9m": 1,
+      "bvmap_segment:modern_building_within_11.1m": 1,
+      "bvmap_segment:modern_road_within_7.5m": 1,
+      "bvmap_segment:mapped_footpath_within_3.6m": 1,
+      "bvmap_segment:modern_building_within_13.2m": 1,
+      "dem_quality:grid_seam_discontinuity": 1
+    },
+    "vetoed_sample": [
+      {
+        "code": "M659",
+        "cls": "burial_mound",
+        "reasons": [
+          "ridge_connectivity:multi_arm_ridge_junction(arms=2,pad_deg=21.0)"
+        ]
+      },
+      {
+        "code": "M635",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:modern_road_within_11.4m"
+        ]
+      },
+      {
+        "code": "TD1-002",
+        "cls": "linear_earthwork",
+        "reasons": [
+          "bvmap_segment:modern_road_within_6.3m",
+          "bvmap_segment:mapped_footpath_within_7.7m",
+          "bvmap_segment:river_or_floodplain_within_6.2m"
+        ]
+      },
+      {
+        "code": "POS-083",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:modern_building_within_17.4m"
+        ]
+      },
+      {
+        "code": "POS-084",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:mapped_footpath_within_5.9m",
+          "bvmap_segment:modern_building_within_9.7m"
+        ]
+      },
+      {
+        "code": "POS-086",
+        "cls": "castle_ruin",
+        "reasons": [
+          "bvmap_segment:modern_road_within_4.3m"
+        ]
+      },
+      {
+        "code": "POS-093",
+        "cls": "castle_ruin",
+        "reasons": [
+          "ridge_connectivity:unmodified_3way_ridge_knob(arms=3,pad_deg=12.8)"
+        ]
+      },
+      {
+        "code": "POS-100",
+        "cls": "haison_industrial",
+        "reasons": [
+          "hydro_thalweg:natural_drainage_gully(drain_area=6199m2,ratio=253.9x,concav=-6.69m)"
+        ]
+      },
+      {
+        "code": "POS-103",
+        "cls": "megalith_iwakura",
+        "reasons": [
+          "bvmap_segment:mapped_footpath_within_4.1m"
+        ]
+      },
+      {
+        "code": "POS-105",
+        "cls": "haison_industrial",
+        "reasons": [
+          "bvmap_segment:modern_building_within_17.1m"
+        ]
+      },
+      {
+        "code": "POS-106",
+        "cls": "megalith_iwakura",
+        "reasons": [
+          "bvmap_segment:modern_road_within_6.5m",
+          "bvmap_segment:mapped_footpath_within_7.0m"
+        ]
+      },
+      {
+        "code": "POS-114",
+        "cls": "haison_industrial",
+        "reasons": [
+          "bvmap_segment:river_or_floodplain_within_4.2m",
+          "ort_old10:open_floodplain_or_cleared_1960s(bright=1.00,luma=255)"
+        ]
+      },
+      {
+        "code": "POS-116",
+        "cls": "megalith_iwakura",
+        "reasons": [
+          "ridge_connectivity:smooth_knoll_not_rock_tor(p95_slope=30.8deg)",
+          "bvmap_segment:modern_building_within_10.8m"
+        ]
+      },
+      {
+        "code": "POS-117",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:modern_road_within_9.9m",
+          "bvmap_segment:modern_building_within_11.1m"
+        ]
+      },
+      {
+        "code": "POS-121",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:modern_road_within_7.5m",
+          "bvmap_segment:mapped_footpath_within_3.6m",
+          "bvmap_segment:modern_building_within_13.2m"
+        ]
+      }
+    ]
+  },
+  "wave9_hard_negatives": {
+    "total": 42,
+    "passed": 30,
+    "vetoed": 12,
+    "pass_rate": 0.7143,
+    "veto_rate": 0.2857,
+    "reasons_breakdown": {
+      "hydro_thalweg:natural_drainage_gully": 6,
+      "dem_quality:upsampled_low_sharpness": 2,
+      "ridge_connectivity:multi_arm_ridge_junction": 2,
+      "ridge_connectivity:attached_ridge_spur": 1,
+      "ort_old10:open_floodplain_or_cleared_1960s": 1
+    },
+    "vetoed_sample": [
+      {
+        "code": "W9-001",
+        "cls": "linear_earthwork",
+        "reasons": [
+          "hydro_thalweg:natural_drainage_gully(drain_area=23706m2,ratio=1078.9x,concav=-4.70m)"
+        ]
+      },
+      {
+        "code": "W9-002",
+        "cls": "linear_earthwork",
+        "reasons": [
+          "hydro_thalweg:natural_drainage_gully(drain_area=10820m2,ratio=554.0x,concav=-6.23m)"
+        ]
+      },
+      {
+        "code": "W9-004",
+        "cls": "linear_earthwork",
+        "reasons": [
+          "dem_quality:upsampled_low_sharpness(d2_d1=0.177)"
+        ]
+      },
+      {
+        "code": "W9-R2-W9-004",
+        "cls": "haison_industrial",
+        "reasons": [
+          "hydro_thalweg:natural_drainage_gully(drain_area=8892m2,ratio=364.2x,concav=-6.04m)"
+        ]
+      },
+      {
+        "code": "W9-R2-W9-005",
+        "cls": "haison_industrial",
+        "reasons": [
+          "hydro_thalweg:natural_drainage_gully(drain_area=18604m2,ratio=1088.6x,concav=-5.59m)"
+        ]
+      },
+      {
+        "code": "W9-R2-W9-006",
+        "cls": "haison_industrial",
+        "reasons": [
+          "hydro_thalweg:natural_drainage_gully(drain_area=8225m2,ratio=336.9x,concav=-5.63m)"
+        ]
+      },
+      {
+        "code": "W9-R2-W9-008",
+        "cls": "haison_industrial",
+        "reasons": [
+          "hydro_thalweg:natural_drainage_gully(drain_area=3506m2,ratio=110.5x,concav=-2.50m)"
+        ]
+      },
+      {
+        "code": "W9-R2-W9-010",
+        "cls": "haison_industrial",
+        "reasons": [
+          "dem_quality:upsampled_low_sharpness(d2_d1=0.167)"
+        ]
+      },
+      {
+        "code": "W9-R3-W9-002",
+        "cls": "burial_mound",
+        "reasons": [
+          "ridge_connectivity:multi_arm_ridge_junction(arms=2,pad_deg=13.9)"
+        ]
+      },
+      {
+        "code": "W9-R3-W9-006",
+        "cls": "burial_mound",
+        "reasons": [
+          "ridge_connectivity:attached_ridge_spur(upslope=+16.7m,saddle=1.3m)"
+        ]
+      },
+      {
+        "code": "W9-R3-W9-008",
+        "cls": "burial_mound",
+        "reasons": [
+          "ridge_connectivity:multi_arm_ridge_junction(arms=2,pad_deg=13.0)"
+        ]
+      },
+      {
+        "code": "W9-S2-W9-001",
+        "cls": "haison_industrial",
+        "reasons": [
+          "ort_old10:open_floodplain_or_cleared_1960s(bright=0.71,luma=196)"
+        ]
+      }
+    ]
+  },
+  "r10_hard_negatives": {
+    "total": 60,
+    "passed": 45,
+    "vetoed": 15,
+    "pass_rate": 0.75,
+    "veto_rate": 0.25,
+    "reasons_breakdown": {
+      "geo_prior:anachronistic_kofun_in_hokkaido": 3,
+      "dem_quality:upsampled_low_sharpness": 2,
+      "bvmap_segment:modern_road_within_3.8m": 1,
+      "bvmap_segment:mapped_footpath_within_2.2m": 1,
+      "bvmap_segment:modern_road_within_2.2m": 1,
+      "bvmap_segment:mapped_footpath_within_1.9m": 1,
+      "bvmap_segment:mapped_footpath_within_6.0m": 1,
+      "hydro_thalweg:natural_drainage_gully": 1,
+      "bvmap_segment:modern_road_within_3.4m": 1,
+      "bvmap_segment:mapped_footpath_within_8.0m": 1,
+      "bvmap_segment:modern_road_within_11.7m": 1,
+      "bvmap_segment:modern_building_within_9.0m": 1,
+      "bvmap_segment:modern_building_within_4.5m": 1,
+      "bvmap_segment:modern_building_within_9.1m": 1,
+      "bvmap_segment:modern_road_within_4.0m": 1,
+      "bvmap_segment:mapped_footpath_within_5.0m": 1,
+      "bvmap_segment:mapped_footpath_within_2.0m": 1,
+      "ridge_connectivity:multi_arm_ridge_junction": 1
+    },
+    "vetoed_sample": [
+      {
+        "code": "MM6-017",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:modern_road_within_3.8m",
+          "bvmap_segment:mapped_footpath_within_2.2m"
+        ]
+      },
+      {
+        "code": "MM6-020",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:modern_road_within_2.2m",
+          "bvmap_segment:mapped_footpath_within_1.9m"
+        ]
+      },
+      {
+        "code": "MM6-025",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:mapped_footpath_within_6.0m"
+        ]
+      },
+      {
+        "code": "TD1-006",
+        "cls": "linear_earthwork",
+        "reasons": [
+          "hydro_thalweg:natural_drainage_gully(drain_area=18655m2,ratio=955.1x,concav=-4.15m)",
+          "bvmap_segment:modern_road_within_3.4m",
+          "bvmap_segment:mapped_footpath_within_8.0m"
+        ]
+      },
+      {
+        "code": "TD3-005",
+        "cls": "linear_earthwork",
+        "reasons": [
+          "bvmap_segment:modern_road_within_11.7m",
+          "bvmap_segment:modern_building_within_9.0m"
+        ]
+      },
+      {
+        "code": "W2-011",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:modern_building_within_4.5m"
+        ]
+      },
+      {
+        "code": "W2-014",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:modern_building_within_9.1m"
+        ]
+      },
+      {
+        "code": "W2-020",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:modern_road_within_4.0m",
+          "bvmap_segment:mapped_footpath_within_5.0m"
+        ]
+      },
+      {
+        "code": "W3-016",
+        "cls": "castle_ruin",
+        "reasons": [
+          "dem_quality:upsampled_low_sharpness(d2_d1=0.181)"
+        ]
+      },
+      {
+        "code": "W3-022",
+        "cls": "burial_mound",
+        "reasons": [
+          "bvmap_segment:mapped_footpath_within_2.0m"
+        ]
+      },
+      {
+        "code": "W4-052",
+        "cls": "castle_ruin",
+        "reasons": [
+          "dem_quality:upsampled_low_sharpness(d2_d1=0.159)"
+        ]
+      },
+      {
+        "code": "W4-062",
+        "cls": "burial_mound",
+        "reasons": [
+          "ridge_connectivity:multi_arm_ridge_junction(arms=2,pad_deg=28.4)"
+        ]
+      },
+      {
+        "code": "W5-015",
+        "cls": "burial_mound",
+        "reasons": [
+          "geo_prior:anachronistic_kofun_in_hokkaido"
+        ]
+      },
+      {
+        "code": "W5-025",
+        "cls": "burial_mound",
+        "reasons": [
+          "geo_prior:anachronistic_kofun_in_hokkaido"
+        ]
+      },
+      {
+        "code": "W8-012",
+        "cls": "burial_mound",
+        "reasons": [
+          "geo_prior:anachronistic_kofun_in_hokkaido"
+        ]
+      }
+    ]
+  },
+  "pilot1_candidates": {
+    "total": 11,
+    "passed": 6,
+    "vetoed": 5,
+    "pass_rate": 0.5455,
+    "veto_rate": 0.4545,
+    "reasons_breakdown": {
+      "geo_prior:anachronistic_kofun_in_hokkaido": 4,
+      "ridge_connectivity:multi_arm_ridge_junction": 1
+    },
+    "vetoed_sample": [
+      {
+        "code": "P1-01",
+        "cls": "burial_mound",
+        "reasons": [
+          "geo_prior:anachronistic_kofun_in_hokkaido"
+        ]
+      },
+      {
+        "code": "P1-04",
+        "cls": "burial_mound",
+        "reasons": [
+          "geo_prior:anachronistic_kofun_in_hokkaido"
+        ]
+      },
+      {
+        "code": "P1-07",
+        "cls": "burial_mound",
+        "reasons": [
+          "ridge_connectivity:multi_arm_ridge_junction(arms=2,pad_deg=13.2)"
+        ]
+      },
+      {
+        "code": "P1-09",
+        "cls": "burial_mound",
+        "reasons": [
+          "geo_prior:anachronistic_kofun_in_hokkaido"
+        ]
+      },
+      {
+        "code": "P1-11",
+        "cls": "burial_mound",
+        "reasons": [
+          "geo_prior:anachronistic_kofun_in_hokkaido"
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "positive_recall_preserved": 0.6,
+    "combined_hn_veto_rate": 0.2647,
+    "fp_survival_rate": 0.7353,
+    "estimated_precision_multiplier_at_low_base_rate": 0.82,
+    "elapsed_s": 124.7
+  }
+}
