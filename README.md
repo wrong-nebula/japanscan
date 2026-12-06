@@ -8,9 +8,9 @@ Research repository containing the Japan-wide archaeological and historical-site
 
 ## Map of Verified Findings
 
-![Geographic Map of 208 Verified Archaeological & Historical Discoveries Across All 47 Prefectures of Japan](docs/figures/japan_findings_map.png)
+![Geographic Map of 213 Verified Archaeological & Historical Discoveries Across All 47 Prefectures of Japan](docs/figures/japan_findings_map.png)
 
-*`208` verified vanished and sub-canopy sites across **all `47 / 47` prefectures (`100%` of Japan)** and `9` classes (`63` mountain castles) overlaid on the `399,422`-cell national coverage ledger (`72,746 km²` / `28.3%` of Japan's forest scanned at `1 m` bare-earth LiDAR so far, with zoomed insets for Shizuoka/Enshū, Northern Kyūshū/Chikuhō, and Okinawa). Note: the high count in Shizuoka (`82`) and Fukuoka (`29`) reflects early exhaustive symbol-labeling rounds (R1–R6) focused in those two training regions rather than higher true site density; see `docs/japan_full_coverage_plan.md` for nationwide scaling.*
+*`213` verified vanished and sub-canopy sites across **all `47 / 47` prefectures (`100%` of Japan)** and `9` classes (`68` mountain castles) overlaid on the `399,422`-cell national coverage ledger (`75,751 km²` / `29.5%` of Japan's forest scanned at `1 m` bare-earth LiDAR so far, with zoomed insets for Shizuoka/Enshū, Northern Kyūshū/Chikuhō, and Okinawa). Note: the high count in Shizuoka (`82`) and Fukuoka (`29`) reflects early exhaustive symbol-labeling rounds (R1–R6) focused in those two training regions rather than higher true site density; see `docs/japan_full_coverage_plan.md` for nationwide scaling.*
 
 ---
 
@@ -65,7 +65,7 @@ flowchart LR
     D --> F
     F --> G["Stage-1 Automated Funnel<br/>& Multi-Panel Contact Sheets"]
     G --> H["Stage-2 Human Visual QA<br/>(symbol_labeler_r6.html)"]
-    H -->|PASS| I["Verified Exact-Coord Catalog<br/>(208 Sites, 47/47 Prefectures)"]
+    H -->|PASS| I["Verified Exact-Coord Catalog<br/>(213 Sites, 47/47 Prefectures)"]
     H -->|FAIL| J["Hard-Negative Bank<br/>(232 Wide-Area Rejects)"]
     J -.->|Active Learning R5→R11| F
 ```
@@ -105,10 +105,10 @@ Built by `experiments/shrines/build_coverage_ledger.py` across all **`399,422`**
 | Status | Cells (`z=15`) | Area (km²) | Share of Forest | Notes |
 |---|---:|---:|---:|---|
 | `scanned_1m_w5` | 56,636 | 51,950.7 | 20.2% | Wave 5 dense-forest `1 m` LiDAR pass |
-| `scanned_1m_cov` | 20,847 | 20,795.6 | 8.1% | Colab shards: `pilot1` (`500`), `zero10-t0` (`4,000`), `t2-steep-p1/p2` (`1,000`), `t3-highland-p1` (`500`), `t2-zero15/12/9` (`9,000`), `t2-w5steep` (`3,000`), `t2-lowsteep` (`3,000`) |
-| `todo_lowland_1m` | 62,476 | 59,127.1 | 23.0% | Track T0: lighter forest with `1 m` LiDAR (`<= 550 m`) |
+| `scanned_1m_cov` | 23,847 | 23,800.5 | 9.3% | Colab shards: `pilot1` (`500`), `zero10-t0` (`4,000`), `t2-steep-p1/p2` (`1,000`), `t3-highland-p1` (`500`), `t2-zero15/12/9` (`9,000`), `t2-w5steep` (`3,000`), `t2-lowsteep` (`3,000`), `t2-lowsteep2` (`3,000`) |
+| `todo_lowland_1m` | 59,758 | 56,409.5 | 21.9% | Track T0: lighter forest with `1 m` LiDAR (`<= 550 m`) |
 | `todo_highland_1m` | 55,479 | 53,007.0 | 20.6% | Track T3: highland forest with `1 m` LiDAR (`> 550 m`) |
-| `todo_05m_portal` | 5,373 | 5,476.2 | 2.1% | Track T4: prefectural `0.5 m` open-LiDAR portals |
+| `todo_05m_portal` | 5,091 | 5,188.8 | 2.0% | Track T4: prefectural `0.5 m` open-LiDAR portals |
 | `todo_5m_only` | 75,207 | 66,807.1 | 26.0% | Track T5: forested ground with `5 m` DEM only |
 | `excluded_lowland` | 1,789 | 1,619.2 | — | Low-elevation coastal/floodplain exclusions |
 | `excluded_nonforest` | 121,615 | 112,891.8 | — | Non-forest land cover |
