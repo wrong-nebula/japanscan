@@ -1,6 +1,6 @@
 {
   "schema": "palimpsest_coverage_ledger_v1",
-  "built_at": "2026-12-06 23:52:37",
+  "built_at": "2026-12-07 00:29:50",
   "forest_min_class": 2,
   "w5_forest_min_class": 4,
   "steep_relief_m": 150.0,
@@ -25,20 +25,20 @@
       "km2": 51950.7
     },
     "scanned_1m_cov": {
-      "cells": 23847,
-      "km2": 23800.5
+      "cells": 26847,
+      "km2": 26793.8
     },
     "todo_lowland_1m": {
-      "cells": 59758,
-      "km2": 56409.5
+      "cells": 57912,
+      "km2": 54552.3
     },
     "todo_highland_1m": {
-      "cells": 55479,
-      "km2": 53007.0
+      "cells": 54425,
+      "km2": 51970.4
     },
     "todo_05m_portal": {
-      "cells": 5091,
-      "km2": 5188.8
+      "cells": 4991,
+      "km2": 5089.4
     },
     "todo_5m_only": {
       "cells": 75207,
@@ -61,8 +61,8 @@
     "cells": 66972,
     "km2": 65522.4
   },
-  "finds_in_ledger": 210,
-  "finds_in_catalog": 213,
+  "finds_in_ledger": 216,
+  "finds_in_catalog": 219,
   "by_prefecture": {
     "北海道": {
       "land_km2": 81863.0,
@@ -106,23 +106,23 @@
     "青森県": {
       "land_km2": 9303.0,
       "forest_km2": 6410.4,
-      "scanned_forest_pct": 43.0,
+      "scanned_forest_pct": 43.4,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 2251,
         "km2": 1931.1
       },
       "scanned_1m_cov": {
-        "cells": 963,
-        "km2": 826.7
+        "cells": 992,
+        "km2": 851.7
       },
       "todo_lowland_1m": {
         "cells": 1335,
         "km2": 1146.8
       },
       "todo_highland_1m": {
-        "cells": 1003,
-        "km2": 865.7
+        "cells": 974,
+        "km2": 840.6
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -145,23 +145,23 @@
     "岩手県": {
       "land_km2": 15286.3,
       "forest_km2": 12368.2,
-      "scanned_forest_pct": 18.9,
+      "scanned_forest_pct": 19.1,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 1723,
         "km2": 1532.5
       },
       "scanned_1m_cov": {
-        "cells": 901,
-        "km2": 802.0
+        "cells": 937,
+        "km2": 833.9
       },
       "todo_lowland_1m": {
-        "cells": 2644,
-        "km2": 2353.8
+        "cells": 2637,
+        "km2": 2347.6
       },
       "todo_highland_1m": {
-        "cells": 1265,
-        "km2": 1119.6
+        "cells": 1236,
+        "km2": 1093.9
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -184,23 +184,23 @@
     "宮城県": {
       "land_km2": 7191.2,
       "forest_km2": 4447.4,
-      "scanned_forest_pct": 32.8,
+      "scanned_forest_pct": 33.2,
       "finds": 3,
       "scanned_1m_w5": {
         "cells": 1397,
         "km2": 1280.1
       },
       "scanned_1m_cov": {
-        "cells": 194,
-        "km2": 177.9
+        "cells": 216,
+        "km2": 198.1
       },
       "todo_lowland_1m": {
         "cells": 2435,
         "km2": 2234.6
       },
       "todo_highland_1m": {
-        "cells": 740,
-        "km2": 679.8
+        "cells": 718,
+        "km2": 659.6
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -223,23 +223,23 @@
     "秋田県": {
       "land_km2": 11438.0,
       "forest_km2": 8658.7,
-      "scanned_forest_pct": 24.1,
+      "scanned_forest_pct": 24.3,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 1686,
         "km2": 1494.6
       },
       "scanned_1m_cov": {
-        "cells": 668,
-        "km2": 591.9
+        "cells": 691,
+        "km2": 612.3
       },
       "todo_lowland_1m": {
         "cells": 919,
         "km2": 814.6
       },
       "todo_highland_1m": {
-        "cells": 785,
-        "km2": 693.6
+        "cells": 762,
+        "km2": 673.2
       },
       "todo_05m_portal": {
         "cells": 93,
@@ -262,27 +262,27 @@
     "山形県": {
       "land_km2": 9390.5,
       "forest_km2": 6541.1,
-      "scanned_forest_pct": 34.7,
+      "scanned_forest_pct": 37.6,
       "finds": 4,
       "scanned_1m_w5": {
         "cells": 2156,
         "km2": 1977.2
       },
       "scanned_1m_cov": {
-        "cells": 319,
-        "km2": 291.8
+        "cells": 523,
+        "km2": 479.1
       },
       "todo_lowland_1m": {
-        "cells": 1510,
-        "km2": 1384.0
+        "cells": 1395,
+        "km2": 1278.4
       },
       "todo_highland_1m": {
-        "cells": 1944,
-        "km2": 1792.0
+        "cells": 1869,
+        "km2": 1723.0
       },
       "todo_05m_portal": {
-        "cells": 278,
-        "km2": 252.1
+        "cells": 264,
+        "km2": 239.4
       },
       "todo_5m_only": {
         "cells": 919,
@@ -301,23 +301,23 @@
     "福島県": {
       "land_km2": 13717.6,
       "forest_km2": 10498.2,
-      "scanned_forest_pct": 18.4,
+      "scanned_forest_pct": 19.1,
       "finds": 5,
       "scanned_1m_w5": {
         "cells": 1626,
         "km2": 1534.5
       },
       "scanned_1m_cov": {
-        "cells": 421,
-        "km2": 397.2
+        "cells": 497,
+        "km2": 468.9
       },
       "todo_lowland_1m": {
-        "cells": 2628,
-        "km2": 2480.0
+        "cells": 2619,
+        "km2": 2471.5
       },
       "todo_highland_1m": {
-        "cells": 4101,
-        "km2": 3875.8
+        "cells": 4034,
+        "km2": 3812.6
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -418,23 +418,23 @@
     "群馬県": {
       "land_km2": 6396.2,
       "forest_km2": 4427.0,
-      "scanned_forest_pct": 8.4,
+      "scanned_forest_pct": 9.0,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 201,
         "km2": 195.1
       },
       "scanned_1m_cov": {
-        "cells": 183,
-        "km2": 177.6
+        "cells": 209,
+        "km2": 202.8
       },
       "todo_lowland_1m": {
         "cells": 362,
         "km2": 351.2
       },
       "todo_highland_1m": {
-        "cells": 2362,
-        "km2": 2282.5
+        "cells": 2336,
+        "km2": 2257.2
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -457,23 +457,23 @@
     "埼玉県": {
       "land_km2": 3741.9,
       "forest_km2": 1335.2,
-      "scanned_forest_pct": 28.5,
+      "scanned_forest_pct": 29.7,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 266,
         "km2": 260.5
       },
       "scanned_1m_cov": {
-        "cells": 122,
-        "km2": 119.4
+        "cells": 139,
+        "km2": 136.1
       },
       "todo_lowland_1m": {
         "cells": 345,
         "km2": 337.8
       },
       "todo_highland_1m": {
-        "cells": 601,
-        "km2": 589.1
+        "cells": 584,
+        "km2": 572.5
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -535,23 +535,23 @@
     "東京都": {
       "land_km2": 2128.7,
       "forest_km2": 860.8,
-      "scanned_forest_pct": 35.0,
+      "scanned_forest_pct": 36.5,
       "finds": 7,
       "scanned_1m_w5": {
         "cells": 162,
         "km2": 162.1
       },
       "scanned_1m_cov": {
-        "cells": 138,
-        "km2": 139.1
+        "cells": 151,
+        "km2": 152.0
       },
       "todo_lowland_1m": {
         "cells": 203,
         "km2": 203.5
       },
       "todo_highland_1m": {
-        "cells": 305,
-        "km2": 300.7
+        "cells": 292,
+        "km2": 287.8
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -574,23 +574,23 @@
     "神奈川県": {
       "land_km2": 2399.1,
       "forest_km2": 1078.3,
-      "scanned_forest_pct": 31.0,
+      "scanned_forest_pct": 32.2,
       "finds": 0,
       "scanned_1m_w5": {
         "cells": 174,
         "km2": 172.9
       },
       "scanned_1m_cov": {
-        "cells": 163,
-        "km2": 161.9
+        "cells": 176,
+        "km2": 174.8
       },
       "todo_lowland_1m": {
         "cells": 370,
         "km2": 367.8
       },
       "todo_highland_1m": {
-        "cells": 310,
-        "km2": 308.1
+        "cells": 297,
+        "km2": 295.2
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -613,23 +613,23 @@
     "新潟県": {
       "land_km2": 12297.9,
       "forest_km2": 7790.5,
-      "scanned_forest_pct": 16.3,
+      "scanned_forest_pct": 17.2,
       "finds": 3,
       "scanned_1m_w5": {
         "cells": 1076,
         "km2": 1007.0
       },
       "scanned_1m_cov": {
-        "cells": 285,
-        "km2": 266.3
+        "cells": 359,
+        "km2": 335.8
       },
       "todo_lowland_1m": {
-        "cells": 1166,
-        "km2": 1096.6
+        "cells": 1131,
+        "km2": 1063.9
       },
       "todo_highland_1m": {
-        "cells": 1305,
-        "km2": 1236.4
+        "cells": 1266,
+        "km2": 1199.6
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -652,23 +652,23 @@
     "富山県": {
       "land_km2": 4208.6,
       "forest_km2": 2349.4,
-      "scanned_forest_pct": 44.6,
+      "scanned_forest_pct": 45.4,
       "finds": 3,
       "scanned_1m_w5": {
         "cells": 268,
         "km2": 257.9
       },
       "scanned_1m_cov": {
-        "cells": 819,
-        "km2": 789.9
+        "cells": 838,
+        "km2": 808.2
       },
       "todo_lowland_1m": {
         "cells": 279,
         "km2": 268.2
       },
       "todo_highland_1m": {
-        "cells": 562,
-        "km2": 542.8
+        "cells": 543,
+        "km2": 524.4
       },
       "todo_05m_portal": {
         "cells": 6,
@@ -691,23 +691,23 @@
     "石川県": {
       "land_km2": 4048.7,
       "forest_km2": 2921.8,
-      "scanned_forest_pct": 41.5,
+      "scanned_forest_pct": 41.9,
       "finds": 3,
       "scanned_1m_w5": {
         "cells": 916,
         "km2": 873.8
       },
       "scanned_1m_cov": {
-        "cells": 349,
-        "km2": 338.9
+        "cells": 361,
+        "km2": 350.5
       },
       "todo_lowland_1m": {
         "cells": 1225,
         "km2": 1168.1
       },
       "todo_highland_1m": {
-        "cells": 350,
-        "km2": 340.5
+        "cells": 338,
+        "km2": 328.8
       },
       "todo_05m_portal": {
         "cells": 35,
@@ -730,23 +730,23 @@
     "福井県": {
       "land_km2": 4068.1,
       "forest_km2": 3054.7,
-      "scanned_forest_pct": 17.6,
+      "scanned_forest_pct": 18.0,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 295,
         "km2": 291.2
       },
       "scanned_1m_cov": {
-        "cells": 249,
-        "km2": 246.0
+        "cells": 263,
+        "km2": 259.8
       },
       "todo_lowland_1m": {
         "cells": 155,
         "km2": 153.0
       },
       "todo_highland_1m": {
-        "cells": 363,
-        "km2": 357.2
+        "cells": 349,
+        "km2": 343.4
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -769,23 +769,23 @@
     "山梨県": {
       "land_km2": 4392.0,
       "forest_km2": 3530.4,
-      "scanned_forest_pct": 19.0,
+      "scanned_forest_pct": 20.1,
       "finds": 2,
       "scanned_1m_w5": {
         "cells": 147,
         "km2": 145.8
       },
       "scanned_1m_cov": {
-        "cells": 532,
-        "km2": 526.6
+        "cells": 569,
+        "km2": 563.2
       },
       "todo_lowland_1m": {
         "cells": 138,
         "km2": 136.6
       },
       "todo_highland_1m": {
-        "cells": 2421,
-        "km2": 2392.5
+        "cells": 2384,
+        "km2": 2355.9
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -808,23 +808,23 @@
     "長野県": {
       "land_km2": 13640.1,
       "forest_km2": 10426.8,
-      "scanned_forest_pct": 4.5,
+      "scanned_forest_pct": 4.9,
       "finds": 2,
       "scanned_1m_w5": {
         "cells": 108,
         "km2": 104.3
       },
       "scanned_1m_cov": {
-        "cells": 373,
-        "km2": 364.8
+        "cells": 417,
+        "km2": 407.8
       },
       "todo_lowland_1m": {
         "cells": 218,
         "km2": 211.2
       },
       "todo_highland_1m": {
-        "cells": 9362,
-        "km2": 9148.1
+        "cells": 9318,
+        "km2": 9105.1
       },
       "todo_05m_portal": {
         "cells": 175,
@@ -847,23 +847,23 @@
     "岐阜県": {
       "land_km2": 10700.6,
       "forest_km2": 8781.0,
-      "scanned_forest_pct": 22.8,
+      "scanned_forest_pct": 23.3,
       "finds": 2,
       "scanned_1m_w5": {
         "cells": 713,
         "km2": 705.3
       },
       "scanned_1m_cov": {
-        "cells": 1317,
-        "km2": 1298.4
+        "cells": 1364,
+        "km2": 1344.7
       },
       "todo_lowland_1m": {
         "cells": 413,
         "km2": 409.4
       },
       "todo_highland_1m": {
-        "cells": 2877,
-        "km2": 2820.8
+        "cells": 2830,
+        "km2": 2774.5
       },
       "todo_05m_portal": {
         "cells": 274,
@@ -886,27 +886,27 @@
     "静岡県": {
       "land_km2": 7657.9,
       "forest_km2": 5557.3,
-      "scanned_forest_pct": 34.4,
+      "scanned_forest_pct": 37.6,
       "finds": 82,
       "scanned_1m_w5": {
         "cells": 1584,
         "km2": 1591.6
       },
       "scanned_1m_cov": {
-        "cells": 321,
-        "km2": 322.1
+        "cells": 495,
+        "km2": 496.6
       },
       "todo_lowland_1m": {
-        "cells": 1365,
-        "km2": 1371.6
+        "cells": 1240,
+        "km2": 1246.2
       },
       "todo_highland_1m": {
-        "cells": 1874,
-        "km2": 1872.0
+        "cells": 1829,
+        "km2": 1826.9
       },
       "todo_05m_portal": {
-        "cells": 177,
-        "km2": 176.6
+        "cells": 173,
+        "km2": 172.6
       },
       "todo_5m_only": {
         "cells": 223,
@@ -925,27 +925,27 @@
     "愛知県": {
       "land_km2": 5088.2,
       "forest_km2": 2233.1,
-      "scanned_forest_pct": 18.9,
+      "scanned_forest_pct": 21.0,
       "finds": 3,
       "scanned_1m_w5": {
         "cells": 153,
         "km2": 153.3
       },
       "scanned_1m_cov": {
-        "cells": 267,
-        "km2": 267.8
+        "cells": 314,
+        "km2": 314.9
       },
       "todo_lowland_1m": {
-        "cells": 291,
-        "km2": 291.8
+        "cells": 286,
+        "km2": 286.8
       },
       "todo_highland_1m": {
-        "cells": 542,
-        "km2": 542.0
+        "cells": 531,
+        "km2": 531.0
       },
       "todo_05m_portal": {
-        "cells": 975,
-        "km2": 978.3
+        "cells": 944,
+        "km2": 947.2
       },
       "todo_5m_only": {
         "cells": 0,
@@ -964,23 +964,23 @@
     "三重県": {
       "land_km2": 5765.8,
       "forest_km2": 4025.3,
-      "scanned_forest_pct": 49.9,
+      "scanned_forest_pct": 50.8,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 1349,
         "km2": 1375.4
       },
       "scanned_1m_cov": {
-        "cells": 621,
-        "km2": 632.0
+        "cells": 656,
+        "km2": 667.7
       },
       "todo_lowland_1m": {
-        "cells": 461,
-        "km2": 467.6
+        "cells": 456,
+        "km2": 462.5
       },
       "todo_highland_1m": {
-        "cells": 647,
-        "km2": 658.5
+        "cells": 617,
+        "km2": 628.0
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -1003,23 +1003,23 @@
     "滋賀県": {
       "land_km2": 3335.3,
       "forest_km2": 2071.3,
-      "scanned_forest_pct": 46.5,
+      "scanned_forest_pct": 47.5,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 537,
         "km2": 535.8
       },
       "scanned_1m_cov": {
-        "cells": 430,
-        "km2": 428.1
+        "cells": 449,
+        "km2": 447.0
       },
       "todo_lowland_1m": {
         "cells": 641,
         "km2": 641.1
       },
       "todo_highland_1m": {
-        "cells": 421,
-        "km2": 419.6
+        "cells": 402,
+        "km2": 400.7
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -1042,23 +1042,23 @@
     "京都府": {
       "land_km2": 4606.0,
       "forest_km2": 3567.9,
-      "scanned_forest_pct": 58.1,
+      "scanned_forest_pct": 60.2,
       "finds": 4,
       "scanned_1m_w5": {
         "cells": 1093,
         "km2": 1089.6
       },
       "scanned_1m_cov": {
-        "cells": 985,
-        "km2": 981.7
+        "cells": 1062,
+        "km2": 1058.5
       },
       "todo_lowland_1m": {
-        "cells": 1098,
-        "km2": 1094.8
+        "cells": 1042,
+        "km2": 1039.0
       },
       "todo_highland_1m": {
-        "cells": 367,
-        "km2": 366.1
+        "cells": 346,
+        "km2": 345.1
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -1081,23 +1081,23 @@
     "大阪府": {
       "land_km2": 1891.4,
       "forest_km2": 583.9,
-      "scanned_forest_pct": 32.1,
+      "scanned_forest_pct": 33.5,
       "finds": 3,
       "scanned_1m_w5": {
         "cells": 103,
         "km2": 104.3
       },
       "scanned_1m_cov": {
-        "cells": 82,
-        "km2": 83.1
+        "cells": 90,
+        "km2": 91.2
       },
       "todo_lowland_1m": {
         "cells": 275,
         "km2": 278.5
       },
       "todo_highland_1m": {
-        "cells": 85,
-        "km2": 86.4
+        "cells": 77,
+        "km2": 78.3
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -1120,23 +1120,23 @@
     "兵庫県": {
       "land_km2": 8341.1,
       "forest_km2": 5466.7,
-      "scanned_forest_pct": 30.9,
-      "finds": 2,
+      "scanned_forest_pct": 40.0,
+      "finds": 3,
       "scanned_1m_w5": {
         "cells": 1205,
         "km2": 1203.4
       },
       "scanned_1m_cov": {
-        "cells": 487,
-        "km2": 486.7
+        "cells": 986,
+        "km2": 985.6
       },
       "todo_lowland_1m": {
-        "cells": 2695,
-        "km2": 2700.7
+        "cells": 2241,
+        "km2": 2246.6
       },
       "todo_highland_1m": {
-        "cells": 865,
-        "km2": 863.0
+        "cells": 820,
+        "km2": 818.1
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -1159,23 +1159,23 @@
     "奈良県": {
       "land_km2": 3649.8,
       "forest_km2": 3005.2,
-      "scanned_forest_pct": 46.5,
+      "scanned_forest_pct": 47.4,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 486,
         "km2": 495.8
       },
       "scanned_1m_cov": {
-        "cells": 881,
-        "km2": 902.2
+        "cells": 908,
+        "km2": 929.8
       },
       "todo_lowland_1m": {
         "cells": 501,
         "km2": 508.6
       },
       "todo_highland_1m": {
-        "cells": 1044,
-        "km2": 1067.8
+        "cells": 1017,
+        "km2": 1040.1
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -1237,27 +1237,27 @@
     "鳥取県": {
       "land_km2": 3376.5,
       "forest_km2": 2615.8,
-      "scanned_forest_pct": 32.1,
-      "finds": 3,
+      "scanned_forest_pct": 35.0,
+      "finds": 4,
       "scanned_1m_w5": {
         "cells": 521,
         "km2": 518.3
       },
       "scanned_1m_cov": {
-        "cells": 323,
-        "km2": 321.3
+        "cells": 398,
+        "km2": 396.0
       },
       "todo_lowland_1m": {
-        "cells": 842,
-        "km2": 837.4
+        "cells": 806,
+        "km2": 801.6
       },
       "todo_highland_1m": {
-        "cells": 869,
-        "km2": 866.2
+        "cells": 831,
+        "km2": 828.3
       },
       "todo_05m_portal": {
-        "cells": 73,
-        "km2": 72.5
+        "cells": 72,
+        "km2": 71.5
       },
       "todo_5m_only": {
         "cells": 0,
@@ -1276,27 +1276,27 @@
     "島根県": {
       "land_km2": 6494.7,
       "forest_km2": 5406.6,
-      "scanned_forest_pct": 26.4,
+      "scanned_forest_pct": 29.0,
       "finds": 3,
       "scanned_1m_w5": {
         "cells": 1119,
         "km2": 1119.9
       },
       "scanned_1m_cov": {
-        "cells": 307,
-        "km2": 307.8
+        "cells": 447,
+        "km2": 448.3
       },
       "todo_lowland_1m": {
-        "cells": 1635,
-        "km2": 1636.3
+        "cells": 1537,
+        "km2": 1538.0
       },
       "todo_highland_1m": {
-        "cells": 654,
-        "km2": 658.5
+        "cells": 640,
+        "km2": 644.4
       },
       "todo_05m_portal": {
-        "cells": 411,
-        "km2": 411.6
+        "cells": 383,
+        "km2": 383.5
       },
       "todo_5m_only": {
         "cells": 1264,
@@ -1315,27 +1315,27 @@
     "岡山県": {
       "land_km2": 7073.2,
       "forest_km2": 4827.7,
-      "scanned_forest_pct": 19.0,
+      "scanned_forest_pct": 23.9,
       "finds": 2,
       "scanned_1m_w5": {
         "cells": 549,
         "km2": 551.1
       },
       "scanned_1m_cov": {
-        "cells": 365,
-        "km2": 366.8
+        "cells": 599,
+        "km2": 602.1
       },
       "todo_lowland_1m": {
-        "cells": 2727,
-        "km2": 2745.3
+        "cells": 2526,
+        "km2": 2543.1
       },
       "todo_highland_1m": {
-        "cells": 990,
-        "km2": 989.3
+        "cells": 967,
+        "km2": 966.3
       },
       "todo_05m_portal": {
-        "cells": 161,
-        "km2": 162.1
+        "cells": 151,
+        "km2": 152.0
       },
       "todo_5m_only": {
         "cells": 13,
@@ -1354,27 +1354,27 @@
     "広島県": {
       "land_km2": 8409.6,
       "forest_km2": 6179.7,
-      "scanned_forest_pct": 21.8,
-      "finds": 1,
+      "scanned_forest_pct": 26.4,
+      "finds": 3,
       "scanned_1m_w5": {
         "cells": 959,
         "km2": 971.5
       },
       "scanned_1m_cov": {
-        "cells": 371,
-        "km2": 376.6
+        "cells": 653,
+        "km2": 662.8
       },
       "todo_lowland_1m": {
-        "cells": 3012,
-        "km2": 3053.1
+        "cells": 2768,
+        "km2": 2805.4
       },
       "todo_highland_1m": {
-        "cells": 1677,
-        "km2": 1692.6
+        "cells": 1640,
+        "km2": 1655.2
       },
       "todo_05m_portal": {
-        "cells": 73,
-        "km2": 74.5
+        "cells": 72,
+        "km2": 73.5
       },
       "todo_5m_only": {
         "cells": 11,
@@ -1393,27 +1393,27 @@
     "山口県": {
       "land_km2": 5972.4,
       "forest_km2": 4569.9,
-      "scanned_forest_pct": 30.1,
+      "scanned_forest_pct": 30.9,
       "finds": 2,
       "scanned_1m_w5": {
         "cells": 1071,
         "km2": 1094.0
       },
       "scanned_1m_cov": {
-        "cells": 274,
-        "km2": 279.9
+        "cells": 313,
+        "km2": 319.7
       },
       "todo_lowland_1m": {
-        "cells": 1453,
-        "km2": 1485.9
+        "cells": 1425,
+        "km2": 1457.3
       },
       "todo_highland_1m": {
-        "cells": 222,
-        "km2": 226.5
+        "cells": 212,
+        "km2": 216.3
       },
       "todo_05m_portal": {
-        "cells": 10,
-        "km2": 10.3
+        "cells": 9,
+        "km2": 9.3
       },
       "todo_5m_only": {
         "cells": 1439,
@@ -1432,23 +1432,23 @@
     "徳島県": {
       "land_km2": 4160.1,
       "forest_km2": 3380.4,
-      "scanned_forest_pct": 51.6,
+      "scanned_forest_pct": 52.0,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 659,
         "km2": 680.4
       },
       "scanned_1m_cov": {
-        "cells": 1033,
-        "km2": 1063.4
+        "cells": 1048,
+        "km2": 1078.8
       },
       "todo_lowland_1m": {
         "cells": 342,
         "km2": 351.9
       },
       "todo_highland_1m": {
-        "cells": 470,
-        "km2": 484.4
+        "cells": 455,
+        "km2": 468.9
       },
       "todo_05m_portal": {
         "cells": 294,
@@ -1471,23 +1471,23 @@
     "香川県": {
       "land_km2": 1762.3,
       "forest_km2": 792.2,
-      "scanned_forest_pct": 31.7,
+      "scanned_forest_pct": 32.5,
       "finds": 3,
       "scanned_1m_w5": {
         "cells": 44,
         "km2": 44.9
       },
       "scanned_1m_cov": {
-        "cells": 202,
-        "km2": 206.5
+        "cells": 208,
+        "km2": 212.6
       },
       "todo_lowland_1m": {
         "cells": 406,
         "km2": 415.1
       },
       "todo_highland_1m": {
-        "cells": 75,
-        "km2": 76.8
+        "cells": 69,
+        "km2": 70.6
       },
       "todo_05m_portal": {
         "cells": 28,
@@ -1510,23 +1510,23 @@
     "愛媛県": {
       "land_km2": 5409.7,
       "forest_km2": 4372.5,
-      "scanned_forest_pct": 44.5,
-      "finds": 1,
+      "scanned_forest_pct": 46.4,
+      "finds": 2,
       "scanned_1m_w5": {
         "cells": 783,
         "km2": 814.5
       },
       "scanned_1m_cov": {
-        "cells": 1090,
-        "km2": 1131.5
+        "cells": 1169,
+        "km2": 1213.4
       },
       "todo_lowland_1m": {
-        "cells": 1103,
-        "km2": 1144.9
+        "cells": 1048,
+        "km2": 1087.9
       },
       "todo_highland_1m": {
-        "cells": 1135,
-        "km2": 1175.4
+        "cells": 1111,
+        "km2": 1150.6
       },
       "todo_05m_portal": {
         "cells": 54,
@@ -1549,27 +1549,27 @@
     "高知県": {
       "land_km2": 7115.3,
       "forest_km2": 6466.2,
-      "scanned_forest_pct": 49.6,
-      "finds": 5,
+      "scanned_forest_pct": 55.7,
+      "finds": 6,
       "scanned_1m_w5": {
         "cells": 1988,
         "km2": 2077.1
       },
       "scanned_1m_cov": {
-        "cells": 1086,
-        "km2": 1133.0
+        "cells": 1464,
+        "km2": 1526.6
       },
       "todo_lowland_1m": {
-        "cells": 976,
-        "km2": 1019.3
+        "cells": 698,
+        "km2": 729.5
       },
       "todo_highland_1m": {
-        "cells": 2036,
-        "km2": 2111.4
+        "cells": 1945,
+        "km2": 2017.0
       },
       "todo_05m_portal": {
-        "cells": 76,
-        "km2": 79.0
+        "cells": 67,
+        "km2": 69.7
       },
       "todo_5m_only": {
         "cells": 44,
@@ -1588,23 +1588,23 @@
     "福岡県": {
       "land_km2": 4882.1,
       "forest_km2": 2380.0,
-      "scanned_forest_pct": 31.4,
+      "scanned_forest_pct": 31.9,
       "finds": 29,
       "scanned_1m_w5": {
         "cells": 465,
         "km2": 484.0
       },
       "scanned_1m_cov": {
-        "cells": 253,
-        "km2": 263.3
+        "cells": 265,
+        "km2": 275.8
       },
       "todo_lowland_1m": {
         "cells": 907,
         "km2": 943.9
       },
       "todo_highland_1m": {
-        "cells": 230,
-        "km2": 240.1
+        "cells": 218,
+        "km2": 227.6
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -1666,23 +1666,23 @@
     "長崎県": {
       "land_km2": 3829.9,
       "forest_km2": 2638.9,
-      "scanned_forest_pct": 45.1,
+      "scanned_forest_pct": 45.3,
       "finds": 5,
       "scanned_1m_w5": {
         "cells": 915,
         "km2": 952.2
       },
       "scanned_1m_cov": {
-        "cells": 228,
-        "km2": 238.6
+        "cells": 232,
+        "km2": 242.8
       },
       "todo_lowland_1m": {
         "cells": 1089,
         "km2": 1139.1
       },
       "todo_highland_1m": {
-        "cells": 78,
-        "km2": 82.3
+        "cells": 74,
+        "km2": 78.1
       },
       "todo_05m_portal": {
         "cells": 0,
@@ -1705,23 +1705,23 @@
     "熊本県": {
       "land_km2": 7334.2,
       "forest_km2": 5149.2,
-      "scanned_forest_pct": 39.0,
+      "scanned_forest_pct": 39.5,
       "finds": 2,
       "scanned_1m_w5": {
         "cells": 991,
         "km2": 1056.1
       },
       "scanned_1m_cov": {
-        "cells": 896,
-        "km2": 954.3
+        "cells": 916,
+        "km2": 975.6
       },
       "todo_lowland_1m": {
         "cells": 1143,
         "km2": 1212.7
       },
       "todo_highland_1m": {
-        "cells": 973,
-        "km2": 1033.9
+        "cells": 953,
+        "km2": 1012.6
       },
       "todo_05m_portal": {
         "cells": 811,
@@ -1744,27 +1744,27 @@
     "大分県": {
       "land_km2": 6265.7,
       "forest_km2": 4887.4,
-      "scanned_forest_pct": 23.8,
+      "scanned_forest_pct": 26.1,
       "finds": 4,
       "scanned_1m_w5": {
         "cells": 798,
         "km2": 836.9
       },
       "scanned_1m_cov": {
-        "cells": 312,
-        "km2": 326.9
+        "cells": 421,
+        "km2": 441.1
       },
       "todo_lowland_1m": {
-        "cells": 1968,
-        "km2": 2059.9
+        "cells": 1873,
+        "km2": 1960.4
       },
       "todo_highland_1m": {
-        "cells": 879,
-        "km2": 921.9
+        "cells": 866,
+        "km2": 908.2
       },
       "todo_05m_portal": {
-        "cells": 65,
-        "km2": 68.2
+        "cells": 64,
+        "km2": 67.1
       },
       "todo_5m_only": {
         "cells": 643,
@@ -1783,23 +1783,23 @@
     "宮崎県": {
       "land_km2": 7706.1,
       "forest_km2": 6259.9,
-      "scanned_forest_pct": 32.4,
+      "scanned_forest_pct": 32.5,
       "finds": 1,
       "scanned_1m_w5": {
         "cells": 631,
         "km2": 682.0
       },
       "scanned_1m_cov": {
-        "cells": 1255,
-        "km2": 1344.2
+        "cells": 1262,
+        "km2": 1351.7
       },
       "todo_lowland_1m": {
         "cells": 397,
         "km2": 428.4
       },
       "todo_highland_1m": {
-        "cells": 306,
-        "km2": 327.7
+        "cells": 299,
+        "km2": 320.2
       },
       "todo_05m_portal": {
         "cells": 904,
@@ -1822,23 +1822,23 @@
     "鹿児島県": {
       "land_km2": 8875.8,
       "forest_km2": 6639.9,
-      "scanned_forest_pct": 32.1,
+      "scanned_forest_pct": 32.2,
       "finds": 2,
       "scanned_1m_w5": {
         "cells": 1124,
         "km2": 1249.9
       },
       "scanned_1m_cov": {
-        "cells": 799,
-        "km2": 882.1
+        "cells": 807,
+        "km2": 890.9
       },
       "todo_lowland_1m": {
         "cells": 946,
         "km2": 1038.0
       },
       "todo_highland_1m": {
-        "cells": 338,
-        "km2": 372.7
+        "cells": 330,
+        "km2": 363.8
       },
       "todo_05m_portal": {
         "cells": 118,
