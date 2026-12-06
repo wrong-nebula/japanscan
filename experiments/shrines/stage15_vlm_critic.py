@@ -299,10 +299,17 @@ def call_vlm_gemini(im: Image.Image, prompt: str, model: str, api_key: str) -> d
     return _parse_json_lenient(txt)
 
 
-def call_vlm_openai(im: Image.Image, prompt: str, model: str, api_key: str, base_url: str) -> dict[str, Any]:
+def call_vlm_openai(
+    im: Image.Image,
+    prompt: str,
+    model: str,
+    api_key: str,
+    base_url: str,
+    reasoning_effort: str = "",
+) -> dict[str, Any]:
     url = base_url.rstrip("/") + "/chat/completions"
     b64 = _image_to_b64_jpeg(im)
-    payload = {
+    payload: dict[str, Any] = {
         "model": model,
         "temperature": 0.0,
         "response_format": {"type": "json_object"},
@@ -317,6 +324,8 @@ def call_vlm_openai(im: Image.Image, prompt: str, model: str, api_key: str, base
             },
         ],
     }
+    if reasoning_effort:
+        payload["reasoning"] = {"effort": reasoning_effort}
     req = urllib.request.Request(
         url,
         data=json.dumps(payload).encode("utf-8"),
@@ -327,9 +336,13 @@ def call_vlm_openai(im: Image.Image, prompt: str, model: str, api_key: str, base
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    timeout_s = 180 if reasoning_effort else 60
+    with urllib.request.urlopen(req, timeout=timeout_s) as resp:
         body = json.loads(resp.read().decode("utf-8"))
-    txt = body["choices"][0]["message"]["content"]
+    msg = body["choices"][0]["message"]
+    txt = msg.get("content") or ""
+    if not txt.strip() and msg.get("reasoning"):
+        txt = str(msg["reasoning"])
     return _parse_json_lenient(txt)
 
 
@@ -350,6 +363,7 @@ def main() -> None:
     ap.add_argument("--provider", choices=("gemini", "openai"), default="gemini")
     ap.add_argument("--model", default="gemini-2.5-flash")
     ap.add_argument("--openai-base-url", default=os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1"))
+    ap.add_argument("--reasoning-effort", default="", help="Optional OpenRouter/OpenAI reasoning effort (e.g. high, xhigh)")
     ap.add_argument("--min-confidence", type=float, default=0.65, help="Minimum confidence required for PASS")
     ap.add_argument("--threads", type=int, default=6, help="Parallel worker threads for card render + VLM calls")
     ap.add_argument("--render-only", action="store_true", help="Render 5-panel cards without calling VLM API")
@@ -418,7 +432,10 @@ def main() -> None:
                 if args.provider == "gemini":
                     verdict = call_vlm_gemini(card, prompt, args.model, api_key)
                 else:
-                    verdict = call_vlm_openai(card, prompt, args.model, api_key, args.openai_base_url)
+                    verdict = call_vlm_openai(
+                        card, prompt, args.model, api_key, args.openai_base_url,
+                        reasoning_effort=args.reasoning_effort,
+                    )
                 break
             except Exception as e:
                 last_err = e

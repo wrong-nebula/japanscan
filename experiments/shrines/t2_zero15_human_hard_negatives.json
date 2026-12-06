@@ -1,0 +1,55 @@
+{
+  "schema": "palimpsest_t2_zero15_hn_v1",
+  "created_at_utc": "2026-12-06T09:23:59Z",
+  "count": 4,
+  "hard_negatives": [
+    {
+      "id": "T2Z15HN-S15-0033",
+      "code": "S15-0033",
+      "source": "track_t2_zero15_visual_audit",
+      "false_positive_class": "castle_ruin",
+      "confirmed_class": "negative",
+      "is_positive": false,
+      "lat": 36.220405,
+      "lon": 136.54815,
+      "prefecture": "石川県",
+      "reason": "Rejected/held during t2-zero15 visual audit (geological cliff, natural peak, or powerline spur)"
+    },
+    {
+      "id": "T2Z15HN-S15-0038",
+      "code": "S15-0038",
+      "source": "track_t2_zero15_visual_audit",
+      "false_positive_class": "castle_ruin",
+      "confirmed_class": "negative",
+      "is_positive": false,
+      "lat": 35.909439,
+      "lon": 137.332814,
+      "prefecture": "岐阜県",
+      "reason": "Rejected/held during t2-zero15 visual audit (geological cliff, natural peak, or powerline spur)"
+    },
+    {
+      "id": "T2Z15HN-S15-0058",
+      "code": "S15-0058",
+      "source": "track_t2_zero15_visual_audit",
+      "false_positive_class": "castle_ruin",
+      "confirmed_class": "negative",
+      "is_positive": false,
+      "lat": 36.573164,
+      "lon": 139.511068,
+      "prefecture": "栃木県",
+      "reason": "Rejected/held during t2-zero15 visual audit (geological cliff, natural peak, or powerline spur)"
+    },
+    {
+      "id": "T2Z15HN-S15-0089",
+      "code": "S15-0089",
+      "source": "track_t2_zero15_visual_audit",
+      "false_positive_class": "castle_ruin",
+      "confirmed_class": "negative",
+      "is_positive": false,
+      "lat": 35.63611,
+      "lon": 138.880041,
+      "prefecture": "山梨県",
+      "reason": "Rejected/held during t2-zero15 visual audit (geological cliff, natural peak, or powerline spur)"
+    }
+  ]
+}
