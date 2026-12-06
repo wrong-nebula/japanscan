@@ -1,0 +1,43 @@
+{
+  "schema": "palimpsest_t2_zero12_hn_v1",
+  "created_at_utc": "2026-12-06T09:41:07Z",
+  "count": 3,
+  "hard_negatives": [
+    {
+      "id": "T2Z12HN-S15-0008",
+      "code": "S15-0008",
+      "source": "track_t2_zero12_visual_audit",
+      "false_positive_class": "castle_ruin",
+      "confirmed_class": "negative",
+      "is_positive": false,
+      "lat": 36.495061,
+      "lon": 137.446926,
+      "prefecture": "富山県",
+      "reason": "Rejected during t2-zero12 visual audit (geological plateau rim, alpine peak, or suburban cut)"
+    },
+    {
+      "id": "T2Z12HN-S15-0037",
+      "code": "S15-0037",
+      "source": "track_t2_zero12_visual_audit",
+      "false_positive_class": "castle_ruin",
+      "confirmed_class": "negative",
+      "is_positive": false,
+      "lat": 36.771566,
+      "lon": 137.53207,
+      "prefecture": "富山県",
+      "reason": "Rejected during t2-zero12 visual audit (geological plateau rim, alpine peak, or suburban cut)"
+    },
+    {
+      "id": "T2Z12HN-S15-0080",
+      "code": "S15-0080",
+      "source": "track_t2_zero12_visual_audit",
+      "false_positive_class": "castle_ruin",
+      "confirmed_class": "negative",
+      "is_positive": false,
+      "lat": 36.564961,
+      "lon": 140.610945,
+      "prefecture": "茨城県",
+      "reason": "Rejected during t2-zero12 visual audit (geological plateau rim, alpine peak, or suburban cut)"
+    }
+  ]
+}

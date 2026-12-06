@@ -59,6 +59,7 @@ PREF_EN = {
     "秋田県": "Akita", "鹿児島県": "Kagoshima", "福島県": "Fukushima",
     "青森県": "Aomori", "三重県": "Mie",
     "石川県": "Ishikawa", "山梨県": "Yamanashi", "滋賀県": "Shiga",
+    "茨城県": "Ibaraki", "岩手県": "Iwate", "富山県": "Toyama",
 }
 
 

@@ -12092,6 +12092,93 @@
       "ocr_kanji_nearby": [],
       "qa_note": "[HUMAN VERIFIED · UNRECORDED CANDIDATE] Crisp triangular flat summit platform (3.77°, 46.1° scarp) overlooking the Nakamiya gorge, 1.8 km from T2-Z15-02. · 1mLiDAR elev=753.2m pad=3.77° scarp=46.09° prom=10.36m vlm=0.85",
       "prefecture": "石川県"
+    },
+    {
+      "discovery_id": "T2-Z12-01",
+      "model_source": "TrackT2-SteepYamajiro (t2-zero12 + Nemotron-3.5-Super-VL)",
+      "corridor_id": "t2-zero12",
+      "region_folder": "track_t2",
+      "in100km2": false,
+      "kind": "castle_ruin",
+      "secondary_classes": [],
+      "human_verified": true,
+      "human_code": "T2-Z12-01",
+      "human_confirmed_label": "Castle / Fortification (⛫)",
+      "registry_status": "KNOWN_REGISTRY_BLIND_HIT",
+      "lat": 36.348712,
+      "lon": 140.123985,
+      "epochs_present": [
+        "dem1a_1m"
+      ],
+      "consensus_score": 0.9,
+      "branch_a_prob": 0.0,
+      "branch_b_prob": 0.9,
+      "dist_nearest_modern_shrine_m": 999.0,
+      "dist_nearest_modern_temple_m": 999.0,
+      "dist_gsi_bldg_m": 120.0,
+      "wikidata_name": "茨城県桜川市上城 · 橋本城跡（標高227m峰・樹林下主郭）",
+      "title_en": "Hashimoto Castle (Sakuragawa Kamijō, exact 227 m ridge blind hit)",
+      "ocr_kanji_nearby": [],
+      "qa_note": "[HUMAN VERIFIED · KNOWN CASTLE · BLIND HIT] Blind LiDAR hit on documented Hashimoto Castle (.227 m peak in Kamijō): razor-flat circular kuruwa (2.21°, 37.2° scarp). · 1mLiDAR elev=208.1m pad=2.21° scarp=37.15° prom=12.04m vlm=0.9",
+      "prefecture": "茨城県"
+    },
+    {
+      "discovery_id": "T2-Z12-02",
+      "model_source": "TrackT2-SteepYamajiro (t2-zero12 + Nemotron-3.5-Super-VL)",
+      "corridor_id": "t2-zero12",
+      "region_folder": "track_t2",
+      "in100km2": false,
+      "kind": "castle_ruin",
+      "secondary_classes": [],
+      "human_verified": true,
+      "human_code": "T2-Z12-02",
+      "human_confirmed_label": "Castle / Fortification (⛫)",
+      "registry_status": "UNRECORDED_CANDIDATE",
+      "lat": 39.801332,
+      "lon": 141.682112,
+      "epochs_present": [
+        "dem1a_1m"
+      ],
+      "consensus_score": 0.8,
+      "branch_a_prob": 0.0,
+      "branch_b_prob": 0.8,
+      "dist_nearest_modern_shrine_m": 999.0,
+      "dist_nearest_modern_temple_m": 999.0,
+      "dist_gsi_bldg_m": 120.0,
+      "wikidata_name": "岩手県岩泉町大川 · 岩泉町大川・未登録館跡候補（大川氏領内尾根尖端主郭）",
+      "title_en": "Ōkawa Unrecorded Tate Candidate (Iwaizumi, Ōkawa clan territory)",
+      "ocr_kanji_nearby": [],
+      "qa_note": "[HUMAN VERIFIED · UNRECORDED CANDIDATE] Unrecorded Iwate tate candidate in historic Ōkawa clan territory: crisp flat spur-tip platform (4.22°, 48.0° scarp) under dense forest. · 1mLiDAR elev=333.2m pad=4.22° scarp=47.98° prom=11.81m vlm=0.8",
+      "prefecture": "岩手県"
+    },
+    {
+      "discovery_id": "T2-Z12-03",
+      "model_source": "TrackT2-SteepYamajiro (t2-zero12 + Nemotron-3.5-Super-VL)",
+      "corridor_id": "t2-zero12",
+      "region_folder": "track_t2",
+      "in100km2": false,
+      "kind": "castle_ruin",
+      "secondary_classes": [],
+      "human_verified": true,
+      "human_code": "T2-Z12-03",
+      "human_confirmed_label": "Castle / Fortification (⛫)",
+      "registry_status": "UNRECORDED_CANDIDATE",
+      "lat": 36.525519,
+      "lon": 137.387531,
+      "epochs_present": [
+        "dem1a_1m"
+      ],
+      "consensus_score": 0.9,
+      "branch_a_prob": 0.0,
+      "branch_b_prob": 0.9,
+      "dist_nearest_modern_shrine_m": 999.0,
+      "dist_nearest_modern_temple_m": 999.0,
+      "dist_gsi_bldg_m": 120.0,
+      "wikidata_name": "富山県富山市中地山 · 中地山・標高714m上位望楼曲輪候補（中地山城・うれ往来背稜）",
+      "title_en": "Nakachiyama 714 m Upper Watch-Fort Candidate (above Nakachiyama Castle)",
+      "ocr_kanji_nearby": [],
+      "qa_note": "[HUMAN VERIFIED · UNRECORDED CANDIDATE] Crisp flat oval promontory platform (49.9° scarp) overlooking the Ure-ōrai pass above Toyama City Historic Site Nakachiyama Castle. · 1mLiDAR elev=713.9m pad=6.96° scarp=49.9° prom=13.15m vlm=0.9",
+      "prefecture": "富山県"
     }
   ],
   "human_ground_truth_summary": {
@@ -12652,7 +12739,7 @@
     }
   },
   "prefecture_coverage_summary": {
-    "covered_prefectures_count": 35,
+    "covered_prefectures_count": 38,
     "total_prefectures": 47,
     "counts_by_prefecture": {
       "静岡県": 82,
@@ -12689,7 +12776,10 @@
       "青森県": 1,
       "三重県": 1,
       "秋田県": 1,
-      "滋賀県": 1
+      "滋賀県": 1,
+      "茨城県": 1,
+      "岩手県": 1,
+      "富山県": 1
     }
   },
   "track_t2_promotion_summary": {
