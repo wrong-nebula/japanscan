@@ -60,6 +60,9 @@ PREF_EN = {
     "青森県": "Aomori", "三重県": "Mie",
     "石川県": "Ishikawa", "山梨県": "Yamanashi", "滋賀県": "Shiga",
     "茨城県": "Ibaraki", "岩手県": "Iwate", "富山県": "Toyama",
+    "奈良県": "Nara", "宮崎県": "Miyazaki", "熊本県": "Kumamoto",
+    "徳島県": "Tokushima", "愛媛県": "Ehime", "岐阜県": "Gifu",
+    "栃木県": "Tochigi", "佐賀県": "Saga", "和歌山県": "Wakayama",
 }
 
 
@@ -441,7 +444,7 @@ def make_coverage_and_findings_breakdown():
     ax.set_yticks(y2)
     ax.set_yticklabels(l2, fontsize=8.4)
     ax.invert_yaxis()
-    ax.set_xlim(0, 52)
+    ax.set_xlim(0, max(v2) + 10)
     n_sites = len(vc)
     ax.set_xlabel("Verified Sites", fontsize=9)
     ax.set_title(f"B. Verified Findings by Class (n = {n_sites})", fontsize=10, fontweight="bold", color="#0f172a", pad=8)
